@@ -1,0 +1,126 @@
+{
+    "type": "course",
+    "title": "Courses",
+    "cards": [
+        {
+            "header": {
+                "title": "Grammar Basic"
+            },
+            "body": {
+                "text": [
+                    "Key Grammar",
+                    "Unlimited Video Lessons",
+                    "Hundreds Of Exercises",
+                    "Final Quiz",
+                    "702 points / Month"
+                ]
+            },
+            "footer": {
+                "buttons": [
+                    "trial",
+                    "cart"
+                ]
+            }
+        },
+        {
+            "header": {
+                "title": "Grammar Advanced"
+            },
+            "body": {
+                "text": [
+                    "IELTS Exam Review",
+                    "Unlimited Video Lessons",
+                    "2000 IELTS Essential Words",
+                    "Final Quiz",
+                    "702 points / Month"
+                ]
+            },
+            "footer": {
+                "buttons": [
+                    "trial",
+                    "cart"
+                ]
+            }
+        },
+        {
+            "header": {
+                "title": "IELTS Basic"
+            },
+            "body": {
+                "text": [
+                    "IELTS Exam Review",
+                    "Unlimited Video Lessons",
+                    "2000 IELTS Essential Words",
+                    "Final Quiz",
+                    "702 points / Month"
+                ]
+            },
+            "footer": {
+                "buttons": [
+                    "trial",
+                    "cart"
+                ]
+            }
+        },
+        {
+            "header": {
+                "title": "IELTS Advanced"
+            },
+            "body": {
+                "text": [
+                    "IELTS Exam Review",
+                    "Unlimited Video Lessons",
+                    "Hundreds Of Exercises",
+                    "Final Quiz",
+                    "702 points / Month"
+                ]
+            },
+            "footer": {
+                "buttons": [
+                    "trial",
+                    "cart"
+                ]
+            }
+        },
+        {
+            "header": {
+                "title": "Scored Speaking"
+            },
+            "body": {
+                "text": [
+                    "Speaking Exercises",
+                    "Speaking Party",
+                    "Teacher Assistance",
+                    "Personalized Feedback",
+                    "176 Points / Test"
+                ]
+            },
+            "footer": {
+                "buttons": [
+                    "cart",
+                    "more"
+                ]
+            }
+        },
+        {
+            "header": {
+                "title": "Scored Essay"
+            },
+            "body": {
+                "icons": [
+                    "IELTS Essays Best Practice",
+                    "Scored Essays",
+                    "Teacher Assistance",
+                    "Personalized Feedback",
+                    "176 Points / Test"
+                ]
+            },
+            "footer": {
+                "buttons": [
+                    "cart",
+                    "more"
+                ]
+            }
+        }
+    ]
+}

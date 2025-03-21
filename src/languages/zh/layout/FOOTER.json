@@ -1,0 +1,42 @@
+{
+  "information": {
+    "title": "IELTS7 online",
+    "items": [
+      {
+        "text": "聯絡我們",
+        "url": "../contact"
+      },
+      {
+        "text": "關於我們",
+        "url": "../about"
+      },
+      {
+        "text": "常見問題",
+        "url": "../faq"
+      },
+      {
+        "text": "條款與條件",
+        "url": "../terms"
+      },
+      {
+        "text": "隱私權政策",
+        "url": "../privacy"
+      },
+      {
+        "text": "人才招募",
+        "url": "../careers"
+      },
+      {
+        "text": "網站地圖",
+        "url": "../map"
+      }
+    ]
+  },
+  "social": {
+    "title": "關注我們"
+  },
+  "connect": {
+    "title": "保持聯繫",
+    "text": "訂閱我們的電子報，獲取最新活動資訊！"
+  }
+}

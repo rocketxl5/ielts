@@ -1,0 +1,48 @@
+{
+    "type": "teacher",
+    "title": "Our Teachers",
+    "cards": [
+    {
+        "body": {
+            "text": "Steven is a veteran teacher with over 30 years of experience teaching and preparing students for IELTS tests...",
+            "rate": {
+                "title": "Rate",
+                "text": "1755 points / 30 minutes"
+            }
+        },
+        "footer": {
+            "buttons": [
+                "booking"
+            ]
+        }
+    },
+    {
+        "body": {
+            "text": "Shad is a senior teacher with over 20 years experience teaching in the United States, China and Taiwan...",
+            "rate": {
+                "title": "Rate",
+                "text": "1755 points / 30 minutes"
+            }
+        },
+        "footer": {
+            "buttons": [
+                "booking"
+            ]
+        }
+    },
+    {
+        "body": {
+            "text": "Kate has TESOL certificate in English teaching...",
+            "rate": {
+                "title": "Rate",
+                "text": "264 points / 30 minutes"
+            }
+        },
+        "footer": {
+            "buttons": [
+                "booking"
+            ]
+        }
+    }
+]
+}

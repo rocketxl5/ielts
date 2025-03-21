@@ -1,0 +1,42 @@
+{
+    "information": {
+        "title": "IELTS7 online",
+        "items": [
+            {
+                "text": "Contact",
+                "url": "../contact"
+            },
+            {
+                "text": "About",
+                "url": "../about"
+            },
+            {
+                "text": "FAQ",
+                "url": "../faq"
+            },
+            {
+                "text": "Terms & Conditions",
+                "url": "../terms"
+            },
+            {
+                "text": "Privacy Policy",
+                "url": "../privacy"
+            },
+            {
+                "text": "Careers",
+                "url": "../careers"
+            },
+            {
+                "text": "Site Map",
+                "url": "../map"
+            }
+        ]
+    },
+    "social": {
+        "title": "Follow Us"
+    },
+    "connect": {
+        "title": "Stay Connected",
+        "text": "Subscribe to our newsletter to get the latest information on upcoming events!"
+    }
+}
