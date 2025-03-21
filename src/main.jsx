@@ -35,7 +35,7 @@ const app = (
 );
 
 // Check environment based on `VITE_ENV` or `import.meta.env.MODE`
-if (import.meta.env.MODE === 'development') {
+if (import.meta.env.VITE_APP_ENV === 'development') {
   root.render(<StrictMode>{app}</StrictMode>);
 } else {
   root.render(app);
