@@ -1,17 +1,17 @@
 import { useState, useEffect, useMemo, useRef } from 'react';
 
-const useCarousel = (elements) => {
+export const useCarousel = (elements) => {
   const containerRef = useRef(null);
   const leftArrowRef = useRef(null);
   const rightArrowRef = useRef(null);
   const intervalRef = useRef(null);
-  
+
   const [currentIndex, setCurrentIndex] = useState(1);
   const [translateX, setTranslateX] = useState(0);
 
   const slideHandler = (slide) => {
     containerRef.current.style.transitionDuration = '300ms';
-    
+
     // Left arrow
     if (slide === 'previous') {
       if (currentIndex <= 1) {
@@ -102,5 +102,3 @@ const useCarousel = (elements) => {
     slides,
   };
 };
-
-export default useCarousel;

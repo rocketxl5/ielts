@@ -1,5 +1,6 @@
 import { Route, Routes, Navigate } from 'react-router-dom';
 // Layouts
+import { PublicLayout } from './layouts/PublicLayout';
 import { RootLayout } from './layouts/RootLayout';
 // Routes
 import { AuthRoutes } from './routes/AuthRoutes';
@@ -13,8 +14,10 @@ export function App() {
     <Routes>
       <Route path="/" element={<RootLayout />}>
         <Route element={<PublicRoutes />}>
-          <Route index element={<Home />} />
-          <Route path="login" element={<Login />} />
+          <Route element={<PublicLayout />}>
+            <Route index element={<Home />} />
+            <Route path="login" element={<Login />} />
+          </Route>
         </Route>
       </Route>
       <Route element={<AuthRoutes />}></Route>
