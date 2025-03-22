@@ -1,13 +1,13 @@
 import React from 'react';
 // import { useNavigate } from 'react-router-dom';
-import useCarousel from './hooks/useCarousel'; // Adjust the import path
-import Picture from '../../components/Picture';
-import Button from '../../components/Button';
+import { useCarousel } from './hooks/useCarousel'; // Adjust the import path
+import { Picture } from '../../components/Picture';
+import { Button } from '../../components/Button';
 // import { useTranslationContext } from '../contexts/hooks/useTranslationContext';
 import { TfiAngleLeft, TfiAngleRight } from 'react-icons/tfi';
 
-const Carousel = ({ elements }) => {
-    // const { translate } = useTranslationContext();
+export const Carousel = ({ elements }) => {
+  // const { translate } = useTranslationContext();
   // Use the custom hook
   const {
     containerRef,
@@ -46,5 +46,3 @@ const Carousel = ({ elements }) => {
     </section>
   );
 };
-
-export default Carousel;
