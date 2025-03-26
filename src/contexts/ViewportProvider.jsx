@@ -4,7 +4,7 @@ import { ViewportContext } from './ViewportContext';
 export const ViewportProvider = ({ children }) => {
   const [isMobile, setIsMobile] = useState(false);
   const [isTouch, setIsTouch] = useState(false);
-  const [viewportWidth, setViewportWidth] = useState(window.innerWidth);
+  const [viewportWidth, setViewportWidth] = useState(0);
 
   useEffect(() => {
     // Detect if the device supports touch events
@@ -20,8 +20,11 @@ export const ViewportProvider = ({ children }) => {
   }, []);
 
   useEffect(() => {
-    // Set the isMobile state based on the viewportWidth
-    setIsMobile(viewportWidth <= 775);
+    if (viewportWidth <= 775) {
+      setIsMobile(true);
+    } else {
+      setIsMobile(false);
+    }
   }, [viewportWidth]);
 
   return (

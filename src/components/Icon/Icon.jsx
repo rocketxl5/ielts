@@ -1,9 +1,7 @@
 import { IconContext } from 'react-icons';
-import { icons } from './buttons/iconRegistry';
+import { icons } from './iconRegistry';
 
-export const Icon = (props) => {
-  const { type, value } = props;
-
+export const Icon = ({ type, value }) => {
   return (
     <IconContext.Provider value={{ ...value }}>
       {icons[type]}

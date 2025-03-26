@@ -1,23 +1,26 @@
+
 import { Button } from '../Button';
-import { useMenu } from '../../contexts/hooks/useMenu';
-import { useMenuContext } from '../../contexts/hooks/useMenuContext';
+// import { useMenu } from '../../contexts/hooks/useMenu';
+// import { useMenuContext } from '../../../contexts/hooks/useMenuContext';
+import { useMobileMenu } from '../../../hooks/useMobileMenu';
+// import styles from './HamburgerBtn.module.css';
 
 export const HamburgerBtn = () => {
-  const { hamburgerRef } = useMenu();
-  const { toggleMenu } = useMenuContext();
+  // const { hamburgerRef } = useMenu();
+  const { hamburgerRef, toggleMenu } = useMobileMenu();
 
   return (
     <Button
-      style='hamburger'
-      name='hamburger'
-      title='Menu'
+      className='hamburgerBtn'
+      variant="headerIconBtn"
+      name="hamburger"
       aria-expanded="false"
       aria-label="open menu"
       aria-controls="navigation"
-      onClick={() => toggleMenu()}
+      handleClick={() => toggleMenu()}
       ref={hamburgerRef}
     >
-      {
+      
         <svg viewBox="0 0 100 100" fill="#F1F5F9" width="30">
           <rect
             className="line top"
@@ -44,7 +47,7 @@ export const HamburgerBtn = () => {
             rx="5"
           ></rect>
         </svg>
-      }
+      
     </Button>
   );
 };

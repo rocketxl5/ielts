@@ -1,0 +1,15 @@
+.btn {
+    color: #F1F5F9;
+    background: transparent;
+    cursor: pointer;
+}
+
+.headerIconBtn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    height: 100%;
+    background-color: transparent;
+    border: none;
+}

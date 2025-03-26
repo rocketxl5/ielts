@@ -1,0 +1,42 @@
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-width: 360px;
+  height: 100%;
+  overflow-x: hidden;
+}
+
+/* source @ https://www.youtube.com/watch?v=R00QiudbD4Y&t=3167s */
+.hamburgerBtn .line {
+  transition: y 100ms ease-in 100ms, transform 100ms ease-in, opacity 0ms 100ms;
+  transform-origin: center;
+}
+
+/* Open Menu/Searchbar hamburgerBtn [X] animation rules */
+.hamburgerBtn[aria-expanded='true'] .line {
+  transition: y 100ms ease-in, transform 100ms ease-in 100ms, opacity 0ms 100ms;
+}
+
+.hamburgerBtn[aria-expanded='true'] :is(.top, .bottom) {
+  y: 45px;
+}
+
+.hamburgerBtn[aria-expanded='true'] .top {
+  transform: rotate(45deg);
+  -webkit-transform: rotate(45deg);
+}
+
+.hamburgerBtn[aria-expanded='true'] .middle {
+  opacity: 0;
+}
+
+.hamburgerBtn[aria-expanded='true'] .bottom {
+  transform: rotate(-45deg);
+  -webkit-transform: rotate(-45deg);
+}
