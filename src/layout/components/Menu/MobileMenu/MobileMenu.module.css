@@ -9,4 +9,14 @@
     background-color: #f1f5f9; /* Equivalent to bg-slate-100 */
     border-top: 1px solid #f1f5f9; /* Equivalent to border-t border-slate-100 */
   }
+
+  .navLink {
+    flex-grow: 1; /* Equivalent to flex-1 */
+    height: 3rem; /* Equivalent to h-12 */
+    font-size: 1.25rem; /* Equivalent to text-xl */
+    font-weight: 300; /* Equivalent to font-light */
+    padding-left: 1.5rem; /* Equivalent to pl-6 */
+    line-height: 3rem; /* Equivalent to leading-[3rem] */
+    border-bottom: 1px solid #e2e8f0; /* Equivalent to border-b border-slate-200 */
+  }
   

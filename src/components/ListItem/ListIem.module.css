@@ -1,0 +1,11 @@
+.mobileMenu {
+    position: relative;
+    display: flex;
+    align-items: center;
+    min-height: 12px;
+    background-color: #F1F5F9;
+}
+
+.desktopMenu {
+
+}

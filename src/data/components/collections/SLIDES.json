@@ -1,0 +1,104 @@
+[
+    {
+        "sources": [
+            {
+                "type": "image/webp",
+                "media": "(max-width: 576px)",
+                "srcset": "https://storage.ieltstaipei.com/public/images/home/IELTS_online_home_im_02_mobile.webp"
+            },
+            {
+                "type": "image/webp",
+                "media": "(min-width: 577px)",
+                "srcset": "https://storage.ieltstaipei.com/public/images/home/IELTS_online_home_im_02.webp"
+            },
+            {
+                "type": "image/jpeg",
+                "media": "(max-width: 576px)",
+                "srcset": "https://storage.ieltstaipei.com/public/images/home/IELTS_online_home_im_02_mobile.jpg"
+            },
+            {
+                "type": "image/jpeg",
+                "media": "(min-width: 577px)",
+                "srcset": "https://storage.ieltstaipei.com/public/images/home/IELTS_online_home_im_02.jpg"
+            }
+        ],
+        "image": {
+            "src": "https://storage.ieltstaipei.com/public/images/home/IELTS_online_home_im_02.jpg",
+            "alt": "Test Your Skills Slide"
+        },
+        "button": {
+            "style": "sm_secondary",
+            "name": "trial",
+            "value": "trial",
+            "url": "./tests"
+        }
+    },
+    {
+        "sources": [
+            {
+                "type": "image/webp",
+                "media": "(max-width: 576px)",
+                "srcset": "https://storage.ieltstaipei.com/public/images/home/IELTS_online_home_im_01_mobile.webp"
+            },
+            {
+                "type": "image/webp",
+                "media": "(min-width: 577px)",
+                "srcset": "https://storage.ieltstaipei.com/public/images/home/IELTS_online_home_im_01.webp"
+            },
+            {
+                "type": "image/jpeg",
+                "media": "(max-width: 576px)",
+                "srcset": "https://storage.ieltstaipei.com/public/images/home/IELTS_online_home_im_01_mobile.jpg"
+            },
+            {
+                "type": "image/jpeg",
+                "media": "(min-width: 577px)",
+                "srcset": "https://storage.ieltstaipei.com/public/images/home/IELTS_online_home_im_01.jpg"
+            }
+        ],
+        "image": {
+            "src": "https://storage.ieltstaipei.com/public/images/home/IELTS_online_home_im_01.jpg",
+            "alt": "Flexibility To Fit Your Needs Slide"
+        },
+        "button": {
+            "style": "sm_secondary",
+            "name": "more",
+            "value": "more",
+            "url": "./courses"
+        }
+    },
+    {
+        "sources": [
+            {
+                "type": "image/webp",
+                "media": "(max-width: 576px)",
+                "imageset": "https://storage.ieltstaipei.com/public/images/home/IELTS_online_home_im_03_mobile.webp"
+            },
+            {
+                "type": "image/webp",
+                "media": "(min-width: 577px)",
+                "srcset": "https://storage.ieltstaipei.com/public/images/home/IELTS_online_home_im_03.webp"
+            },
+            {
+                "type": "image/jpeg",
+                "media": "(max-width: 576px)",
+                "srcset": "https://storage.ieltstaipei.com/public/images/home/IELTS_online_home_im_03_mobile.jpg"
+            },
+            {
+                "type": "image/jpeg",
+                "media": "(min-width: 577px)",
+                "srcset": "https://storage.ieltstaipei.com/public/images/home/IELTS_online_home_im_03.jpg"
+            }
+        ],
+        "image": {
+            "src": "https://storage.ieltstaipei.com/public/images/home/IELTS_online_home_im_03.jpg",
+            "alt": "Everything You Need To Succeed Slide"
+        },
+        "button": {
+            "style": "sm_primary",
+            "name": "signup",
+            "value": "signup",
+            "url": "./signup"
+        }
+    }
+]

@@ -1,0 +1,28 @@
+{
+    "information": {
+
+    },
+    "social": {
+        "icons": [
+            {
+              "icon": "Facebook",
+              "url": "https://www.facebook.com/"
+            },
+            {
+              "icon": "Instagram",
+              "url": "https://www.instagram.com"
+            },
+            {
+              "icon": "LinkedIn",
+              "url": "https://www.linkedin.com"
+            },
+            {
+              "icon": "Youtube",
+              "url": "https://www.youtube.com"
+            }
+          ]
+    },
+    "connect": {
+        
+    }
+}

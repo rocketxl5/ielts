@@ -1,0 +1,79 @@
+ [
+    {
+      "type": "course",
+      "url": "../courses",
+      "submenu": [
+        {
+          "url": "./courses/ielts-grammar-basics"
+        },
+        {
+          "url": "./courses/ielts-grammar-advanced"
+        },
+        {
+          "url": "./courses/ielts-basics"
+        },
+        {
+          "url": "./courses/ielts-advanced"
+        },
+        {
+          "url": "./courses/ielts-scored-speaking"
+        },
+        {
+          "url": "./courses/ielts-scored-essay"
+        }
+      ]
+    },
+    {
+      "type": "mocktest",
+      "url": "../mocktests",
+      "submenu": [
+        {
+          "url": "./mocktests/free-trial"
+        },
+        {
+          "url": "./mocktests/basic-account"
+        },
+        {
+          "url": "./mocktests/premium-account"
+        }
+      ]
+    },
+    {
+      "type": "teacher",
+      "url": "../teachers",
+      "submenu": [
+        {
+          "text": "Steven",
+          "url": "./teachers/steven-tessier",
+          "image": {
+            "src": "https://storage-school.ieltstaipei.com/ielts-dojo/production/user/ZDaTNQdqBQWPQVUS.png?t=0f58c8a",
+            "alt": "Steven Tessier image"
+          }
+        },
+        {
+          "text": "Shad",
+          "url": "./teachers/shad-gilbert",
+          "image": {
+            "src": "https://storage-school.ieltstaipei.com/ielts-dojo/production/user/5QXZ7HiiF7ER3rLM.png?t=0f58c8a",
+            "alt": "Shad Gilbert image"
+          }
+        },
+        {
+          "text": "Kate",
+          "url": "./teachers/kate-licup",
+          "image": {
+            "src": "https://storage-school.ieltstaipei.com/ielts-dojo/production/user/D4nrCI0kapCx2FOk.jpg?t=0f58c8a",
+            "alt": "Kate Licup image"
+          }
+        }
+      ]
+    },
+    {
+      "type": "about",
+      "url": "/about"
+    },
+    {
+      "type": "contact",
+      "url": "/contact"
+    }
+  ]

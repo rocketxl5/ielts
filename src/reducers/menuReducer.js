@@ -1,6 +1,6 @@
 import { INIT_MENU, TOGGLE_MOBILE_MENU, UPDATE_INDEX, RESET_MENU } from '../actions/menuActionTypes';
 
-const menuReducer = (state, action) => {
+export const menuReducer = (state, action) => {
 
   switch (action.type) {
     case INIT_MENU:
@@ -31,5 +31,3 @@ const menuReducer = (state, action) => {
       }
   }
 };
-
-export default menuReducer;

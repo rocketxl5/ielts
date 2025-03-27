@@ -1,0 +1,84 @@
+{
+    "type": "mocktest",
+    "style": "media-element label",
+    "cards": [
+        {
+            "type": "free",
+            "color": "rgb(68, 64, 59)",
+            "header": {
+                "image": {
+                    "src": "https://images.unsplash.com/photo-1513258496099-48168024aec0?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+                    "alt": "Man watching laptop with headphones"
+                },
+                "link": "./mocktests"
+            },
+            "body": {
+                "icons": [
+                    "unregistered",
+                    "single",
+                    "writing",
+                    "comprehension"
+                ]
+            },
+            "footer": {
+                "buttons": {
+                    "cta": {
+                        "url": "https://www.ielts7.online/processDoTest/204/597/1/1/listening"
+                    }
+                }
+            }
+        },
+        {
+            "type": "basic",
+            "color": "rgb(16, 78, 100)",
+            "header": {
+                "image": {
+                    "src": "https://images.unsplash.com/photo-1565598621680-94ac0c22b148?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+                    "alt": "Two young women watching computer screen"
+                },
+                "link": "./mocktests"
+            },
+            "body": {
+                "icons": [
+                    "registered",
+                    "many",
+                    "results",
+                    "comprehension"
+                ]
+            },
+            "footer": {
+                "buttons": {
+                    "signup": {
+                        "url": "./signup"
+                    }
+                }
+            }
+        },
+        {
+            "type": "premium",
+            "color": "rgb(13, 84, 43)",
+            "header": {
+                "image": {
+                    "src": "https://images.unsplash.com/photo-1579389082289-3d6922d506c4?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+                    "alt": "Man sitting at a table wathicng his phone"
+                },
+                "link": "./mocktests"
+            },
+            "body": {
+                "icons": [
+                    "premium",
+                    "many",
+                    "score",
+                    "score"
+                ]
+            },
+            "footer": {
+                "buttons": {
+                    "signup": {
+                        "url": "./signup"
+                    }
+                }
+            }
+        }
+    ]
+}

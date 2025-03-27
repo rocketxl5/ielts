@@ -1,16 +1,16 @@
 import { useEffect } from 'react';
 import { Outlet, useLocation } from 'react-router-dom';
-import { ScrollToTop } from '../features/ScrollToTop';
-
+import { HideMobileMenu } from '../utils/HideMobileMenu';
+import { ScrollToTop } from '../utils/ScrollToTop';
 export const RootLayout = () => {
   const pathname = useLocation();
 
-  useEffect(() => {
-    <ScrollToTop />;
-  }, [pathname]);
+  useEffect(() => {}, [pathname]);
 
   return (
     <div className="min-h-screen w-full">
+      <HideMobileMenu />
+      <ScrollToTop />
       <Outlet />
     </div>
   );

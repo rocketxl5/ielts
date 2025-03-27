@@ -1,5 +1,5 @@
 import { NavLink } from 'react-router-dom';
-import { ListItem } from '../../../../components/ListItem';
+import { ListItem } from '../../../../components/ListItem/ListItem';
 import { Submenu } from '../Submenu';
 import { useMenuContext } from '../../../../contexts/hooks/useMenuContext';
 

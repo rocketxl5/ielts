@@ -1,12 +1,14 @@
 import { NavLink } from 'react-router-dom';
 import { Submenu } from '../Submenu';
-import { ListItem } from '../../../../components/ListItem';
+import { ListItem } from '../../../../components/ListItem/ListItem';
 import { useMenuContext } from '../../../../contexts/hooks/useMenuContext';
 import styles from './MobileMenu.module.css';
 
 export const MobileMenu = ({ options }) => {
     console.log(options);
-  const { menuRef, submenuRefs, displayMobileMenu } = useMenuContext();
+    
+  // const { menuRef, submenuRefs, displayMobileMenu } = useMenuContext();
+  const { menuRef, displayMobileMenu } = useMenuContext();
 
     return (
       <ul
@@ -19,16 +21,16 @@ export const MobileMenu = ({ options }) => {
             <ListItem
               key={i}
               index={i}
-              style="relative flex items-center bg-slate-100 h-12"
-            //   submenu={option.submenu ? option.submenu : null}
+              variant='mobileMenu'
+              // submenu={option.submenu ? option.submenu : null}
             >
               <NavLink
-                className="flex-1 h-12 text-xl font-light pl-6 leading-[3rem] border-b border-slate-200"
+                className={styles.navLink}
                 to={option.url}
               >
                 {option.text}
               </NavLink>
-               {option.submenu && <Submenu options={option.submenu} ref={submenuRefs.current[i]}/>}
+               {/* {option.submenu && <Submenu options={option.submenu} ref={submenuRefs.current[i]}/>} */}
             </ListItem>
           );
         })}

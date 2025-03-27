@@ -1,6 +1,6 @@
 import { useReducer, useRef } from 'react';
 import { MenuContext } from './MenuContext';
-import menuReducer from '../reducers/menuReducer';
+import { menuReducer } from '../reducers/menuReducer';
 
 const initialState = {
   currentIndex: -1,

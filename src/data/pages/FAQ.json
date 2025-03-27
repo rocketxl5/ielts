@@ -1,0 +1,13 @@
+{
+    "appointement": [
+        "After purchasing the course, you can reserve the course according to the time on the teacher's calendar.",
+        "If the teacher shows \"available to teach immediately\", you can immediately reserve the teacher's time for the meeting.",
+        "If the teacher is not online, you can make a reservation for a class as soon as 48 hours later."
+    ],
+    "fee": "The course duration is 30 minutes per unit",
+    "intructions": [
+        "Enter the website 10 minutes before the class starts, select \"My Courses\" to find the class and click \"Enter Classroom\" to open the ZOOM classroom and start class.",
+        "ZOOM classes can be used on mobile phones and computers (please download the ZOOM app on mobile phones first)."
+    ],
+    "question": "Contact us as soon as possible if there is a problem with the course."
+}
