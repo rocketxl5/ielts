@@ -1,15 +1,16 @@
-import { ListItem } from '../../components/ListItem'; // Assuming ListItem is used for individual items
 import { NavLink } from 'react-router-dom';
-import { Submenu } from './Submenu'; // Assuming Submenu handles submenu items
-// import { useMenuContext } from '../../contexts/hooks/useMenuContext';
+import { ListItem } from '../../../../components/ListItem';
+import { Submenu } from '../Submenu';
+import { useMenuContext } from '../../../../contexts/hooks/useMenuContext';
 
 export const DesktopMenu = ({ options }) => {
-  console.log(options);
+  const { menuRef } = useMenuContext();
 
   return (
     <ul
       id="menu"
       className="menu w-full bg-slate-100 border-t border-slate-100"
+      ref={menuRef}
     >
       {options.map((option, i) => (
         <ListItem key={i} style="relative flex items-center bg-slate-100 h-12">

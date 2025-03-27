@@ -1,16 +1,17 @@
-import { ListItem } from '../../components/ListItem'; // Assuming ListItem is used for individual items
 import { NavLink } from 'react-router-dom';
-import { Submenu } from './Submenu'; // Assuming Submenu handles submenu items
-// import { useMenuContext } from '../../contexts/hooks/useMenuContext';
-import { useMobileMenu } from '../../hooks/useMobileMenu';
+import { Submenu } from '../Submenu';
+import { ListItem } from '../../../../components/ListItem';
+import { useMenuContext } from '../../../../contexts/hooks/useMenuContext';
+import styles from './MobileMenu.module.css';
 
 export const MobileMenu = ({ options }) => {
-    // console.log(options);
-  const { menuRef, submenuRefs} = useMobileMenu();
+    console.log(options);
+  const { menuRef, submenuRefs, displayMobileMenu } = useMenuContext();
+
     return (
       <ul
         id="menu"
-        className="fixed left-full flex flex-col min-h-[calc(100vh-48px)] overflow-y-hidden transition-all duration-200 ease-linear w-full bg-slate-100 border-t border-slate-100"
+        className={`${styles.mobileMenu} ${!displayMobileMenu ? 'left-full' : 'left-[0]'}`}
         ref={menuRef}
       >
         {options.map((option, i) => {
