@@ -1,5 +1,5 @@
-import { DesktopMenu } from './DesktopMenu';
-import { MobileMenu } from './MobileMenu';
+import { DesktopMenu } from './Menu/DesktopMenu/DesktopMenu';
+import { MobileMenu } from './Menu/MobileMenu/MobileMenu';
 import { AuthBtn } from '../../components/Button/AuthBtn/AuthBtn';
 import { CartBtn } from '../../components/Button/CartBtn/CartBtn';
 import { HamburgerBtn } from '../../components/Button/HamburgerBtn/HamburgerBtn';
@@ -7,7 +7,6 @@ import { TranslationBtn } from '../../components/Button/TranslationBtn/Translati
 
 export const Navbar = ({ auth, isMobile, translate }) => {
   const options = translate(!auth ? 'publicNav' : 'authNav');
-  console.log(isMobile);
 
   return (
     <div className="ml-auto h-full">

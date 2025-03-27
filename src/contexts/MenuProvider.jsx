@@ -6,16 +6,17 @@ const initialState = {
   currentIndex: -1,
   previousIndex: -1,
   delay: 500,
-  displayMenu: false,
-  displaySubmenu: false,
+  displayMobileMenu: false,
 };
 
 export const MenuProvider = ({ children }) => {
   const btnRefs = useRef([]);
   const submenuRefs = useRef([]);
+  const hamburgerRef = useRef(null);
+  const menuRef = useRef(null);
+
   const [state, dispatch] = useReducer(menuReducer, initialState);
-  const { currentIndex, previousIndex, delay, displayMenu, displaySubmenu } =
-    state;
+  const { currentIndex, previousIndex, delay, displayMobileMenu } = state;
 
   // Add resetMenu function
   const resetMenu = () => {
@@ -31,8 +32,9 @@ export const MenuProvider = ({ children }) => {
 
   // Add toggleMenu function
   const toggleMenu = () => {
-    // Dispatch the TOGGLE_MENU action
-    dispatch({ type: 'TOGGLE_MENU' });
+    // Dispatch the TOGGLE_MOBILE_MENU action
+    document.body.classList.toggle('scroll-none');
+    dispatch({ type: 'TOGGLE_MOBILE_MENU' });
   };
 
   return (
@@ -41,11 +43,12 @@ export const MenuProvider = ({ children }) => {
         currentIndex,
         previousIndex,
         delay,
-        displayMenu,
-        displaySubmenu,
+        displayMobileMenu,
         resetMenu,
         toggleMenu,
         updateIndex,
+        hamburgerRef,
+        menuRef,
         btnRefs,
         submenuRefs,
       }}

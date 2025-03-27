@@ -19,8 +19,8 @@ export const Button = forwardRef(({ children, ...props }, ref) => {
     variant = '', // default to empty string
     type = 'button',
     name = '',
-    ariaControls = false,
-    ariaExpanded = false,
+    ariaControls = 'false',
+    ariaExpanded = 'false',
     ariaLabel = '', // fallback to empty string
     handleClick = () => {}, // default to no-op function
     disabled = false,

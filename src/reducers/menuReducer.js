@@ -1,4 +1,4 @@
-import { INIT_MENU, TOGGLE_MENU, UPDATE_INDEX, RESET_MENU } from '../actions/menuActionTypes';
+import { INIT_MENU, TOGGLE_MOBILE_MENU, UPDATE_INDEX, RESET_MENU } from '../actions/menuActionTypes';
 
 const menuReducer = (state, action) => {
 
@@ -7,10 +7,10 @@ const menuReducer = (state, action) => {
       return {
         ...state,
       };
-      case TOGGLE_MENU:
+    case TOGGLE_MOBILE_MENU:
         return {
           ...state,
-          displayMenu: !state.displayMenu,
+          displayMobileMenu: !state.displayMobileMenu,
         };
     case UPDATE_INDEX:
       return {
@@ -23,8 +23,7 @@ const menuReducer = (state, action) => {
         ...state,
         currentIndex: -1,
         previousIndex: -1,
-        displayMenu: false,
-        displaySubmenu: false,
+        displayMobileMenu: false,
       };
     default:
       if (!action.payload || typeof action.payload.current === 'undefined') {
