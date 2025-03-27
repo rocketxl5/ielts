@@ -16,7 +16,7 @@ import { Course } from './pages/public/Course';
 import { Courses } from './pages/public/Courses';
 import { FAQ } from './pages/public/FAQ';
 import { MockTest } from './pages/public/MockTest';
-import { MockTests } from './pages/public/MockTests';
+import { MockTests } from './pages/public/Mocktests';
 import { NotFound } from './pages/public/NotFound';
 import { Privacy } from './pages/public/Privacy';
 import { Signin } from './pages/public/Signin';
