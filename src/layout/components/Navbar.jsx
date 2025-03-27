@@ -1,5 +1,5 @@
 import { DesktopMenu } from './Menu/DesktopMenu/DesktopMenu';
-import { MobileMenu } from './Menu/MobileMenu/MobileMenu';
+import { MobileMenu } from './menu/MobileMenu/MobileMenu';
 import { AuthBtn } from '../../components/Button/AuthBtn/AuthBtn';
 import { CartBtn } from '../../components/Button/CartBtn/CartBtn';
 import { HamburgerBtn } from '../../components/Button/HamburgerBtn/HamburgerBtn';
