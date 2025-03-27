@@ -1,0 +1,42 @@
+/* Custom styles for the expandbtn */
+
+.expandBtn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 3rem; /* Equivalent to w-12 */
+  height: 3rem; /* Equivalent to h-12 */
+  background-color: #f1f5f9; /* Equivalent to bg-slate-100 (light gray) */
+  border-bottom: 1px solid #e2e8f0; /* Equivalent to border-b and border-slate-200 */
+  transition: border-bottom, background-color 175ms ease-in 50ms;
+}
+
+.expandBtn .line {
+  transition: transform 175ms ease-in 100ms;
+  transform-origin: center;
+}
+
+.expandBtn .left {
+  transform: rotate(-45deg);
+}
+
+.expandBtn .right {
+  transform: rotate(45deg);
+}
+
+.expandBtn[aria-expanded='true'] .line {
+  transition: all 175ms ease-out 50ms;
+}
+
+.expandBtn[aria-expanded='true'] {
+  background-color: #f8fafc;
+  border-bottom: none;
+}
+
+.expandBtn[aria-expanded='true'] .right {
+  transform: rotate(0) translate(-15px, -15px) scaleX(0.9);
+}
+
+.expandBtn[aria-expanded='true'] .left {
+  transform: rotate(0) translate(15px, -15px) scaleX(0.9);
+}

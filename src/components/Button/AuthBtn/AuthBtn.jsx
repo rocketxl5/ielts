@@ -1,16 +1,15 @@
 import { useNavigate } from 'react-router-dom';
 import { Button } from '../Button';
-import { Icon } from '../Icon';
+import { Icon } from '../../Icon/Icon';
 
-export const AutnBtn = () => {
+export const AuthBtn = () => {
   const navigate = useNavigate();
 
   return (
     <Button
-      style="icon"
+      variant="headerIconBtn"
       name="login"
-      title="Login"
-      onClick={() => navigate('/signin')}
+      handleClick={() => navigate('/signin')}
     >
       <Icon type="auth" value={{ color: '#F1F5F9', size: '30px' }} />
     </Button>

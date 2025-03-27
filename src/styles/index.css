@@ -1,0 +1,5 @@
+/* Import the Tailwind CSS */
+@import './tailwind.css';
+
+/* Import the main CSS */
+@import './main.css';
