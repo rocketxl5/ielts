@@ -1,5 +1,5 @@
 import { NavLink } from 'react-router-dom';
-import { Submenu } from '../Submenu';
+import { Submenu } from '../Submenu/Submenu';
 import { ListItem } from '../../../../components/ListItem/ListItem';
 import { useMenuContext } from '../../../../contexts/hooks/useMenuContext';
 import styles from './MobileMenu.module.css';
@@ -7,8 +7,8 @@ import styles from './MobileMenu.module.css';
 export const MobileMenu = ({ options }) => {
     console.log(options);
     
-  // const { menuRef, submenuRefs, displayMobileMenu } = useMenuContext();
-  const { menuRef, displayMobileMenu } = useMenuContext();
+  const { menuRef, submenuRefs, displayMobileMenu } = useMenuContext();
+  // const { menuRef, displayMobileMenu } = useMenuContext();
 
     return (
       <ul
@@ -30,7 +30,7 @@ export const MobileMenu = ({ options }) => {
               >
                 {option.text}
               </NavLink>
-               {/* {option.submenu && <Submenu options={option.submenu} ref={submenuRefs.current[i]}/>} */}
+               {option.submenu && <Submenu options={option.submenu} ref={submenuRefs.current[i]} isMobile={true} />}
             </ListItem>
           );
         })}

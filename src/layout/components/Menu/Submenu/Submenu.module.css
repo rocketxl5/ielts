@@ -1,0 +1,13 @@
+.mobileSubmenu {
+    display: flex;
+    flex-direction: column;
+    max-height: 0;
+    width: 100%;
+    background-color: #F1F5F9;
+    overflow-y: hidden;
+    transition: max-height 300ms ease-in-out;
+}
+
+.desktopMenu {
+
+}

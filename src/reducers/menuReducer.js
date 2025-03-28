@@ -6,6 +6,7 @@ export const menuReducer = (state, action) => {
     case INIT_MENU:
       return {
         ...state,
+        currentIndex: state.payload.current
       };
     case TOGGLE_MOBILE_MENU:
         return {

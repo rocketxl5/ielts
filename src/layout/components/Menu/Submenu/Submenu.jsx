@@ -1,8 +1,9 @@
 import { NavLink } from 'react-router-dom';
+import styles from './Submenu.module.css'
 
-export const Submenu = ({ options, ref }) => {
+export const Submenu = ({ options, ref, isMobile }) => {
   return (
-    <ul className="submenu w-full bg-slate-100" ref={ref}>
+    <ul className={isMobile ? styles.mobileMenu : styles.desktopMenu} ref={ref}>
       {options.map((option, i) => {
         return (
           <li

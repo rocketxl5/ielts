@@ -18,6 +18,10 @@ export const MenuProvider = ({ children }) => {
   const [state, dispatch] = useReducer(menuReducer, initialState);
   const { currentIndex, previousIndex, delay, displayMobileMenu } = state;
 
+  const initializeMenu = (current) => {
+    dispatch({ type: 'INIT_MENU', payload: { current } });
+  };
+
   // Add resetMenu function
   const resetMenu = () => {
     // Dispatch the RESET_MENU action
@@ -44,6 +48,7 @@ export const MenuProvider = ({ children }) => {
         previousIndex,
         delay,
         displayMobileMenu,
+        initializeMenu,
         resetMenu,
         toggleMenu,
         updateIndex,
