@@ -1,0 +1,5 @@
+.scroll-none {
+    overflow: hidden !important;
+    touch-action: none;
+    -webkit-overflow-scrolling: touch;
+}

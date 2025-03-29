@@ -3,59 +3,50 @@ import { MenuContext } from './MenuContext';
 import { menuReducer } from '../reducers/menuReducer';
 
 const initialState = {
-  currentIndex: -1,
-  previousIndex: -1,
+  openIndex: null,
   delay: 500,
-  displayMobileMenu: false,
+  displayMenu: false,
 };
 
 export const MenuProvider = ({ children }) => {
-  const btnRefs = useRef([]);
-  const submenuRefs = useRef([]);
   const hamburgerRef = useRef(null);
   const menuRef = useRef(null);
 
   const [state, dispatch] = useReducer(menuReducer, initialState);
-  const { currentIndex, previousIndex, delay, displayMobileMenu } = state;
+  const { openIndex, delay, displayMenu } = state;
 
-  const initializeMenu = (current) => {
-    dispatch({ type: 'INIT_MENU', payload: { current } });
-  };
+  // const  = (index) => {
+  //   dispatch({ type: 'INIT_MENU', payload: index });
+  // };
 
-  // Add resetMenu function
+  // Add resetMobileMenu function
   const resetMenu = () => {
     // Dispatch the RESET_MENU action
     dispatch({ type: 'RESET_MENU' });
   };
 
-  // Add updateIndex function
-  const updateIndex = (current, previous) => {
-    // Dispatch the UPDATE_INDEX action
-    dispatch({ type: 'UPDATE_INDEX', payload: { current, previous } });
-  };
-
   // Add toggleMenu function
   const toggleMenu = () => {
-    // Dispatch the TOGGLE_MOBILE_MENU action
+    // Dispatch the TOGGLE_MENU action
     document.body.classList.toggle('scroll-none');
-    dispatch({ type: 'TOGGLE_MOBILE_MENU' });
+    dispatch({ type: 'TOGGLE_MENU' });
+  };
+
+  const toggleSubmenu = (index) => {
+    dispatch({ type: 'TOGGLE_SUBMENU', payload: index });
   };
 
   return (
     <MenuContext.Provider
       value={{
-        currentIndex,
-        previousIndex,
+        openIndex,
         delay,
-        displayMobileMenu,
-        initializeMenu,
+        displayMenu,
         resetMenu,
         toggleMenu,
-        updateIndex,
+        toggleSubmenu,
         hamburgerRef,
         menuRef,
-        btnRefs,
-        submenuRefs,
       }}
     >
       {children}

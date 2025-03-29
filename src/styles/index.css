@@ -3,3 +3,9 @@
 
 /* Import the main CSS */
 @import './main.css';
+
+/* Import the navigation CSS */
+@import './navigation.css';
+
+/* Import the utilities CSS */
+@import './utilities.css';
