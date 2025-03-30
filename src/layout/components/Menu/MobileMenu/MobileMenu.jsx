@@ -1,4 +1,4 @@
-// import { useEffect } from 'react';
+
 import { NavLink } from 'react-router-dom';
 import { Submenu } from '../Submenu/Submenu';
 import { ListItem } from '../../../../components/ListItem/ListItem';
@@ -7,27 +7,13 @@ import { useMenuContext } from '../../../../contexts/hooks/useMenuContext';
 import styles from './MobileMenu.module.css';
 
 export const MobileMenu = ({ options }) => {
-
-  const { openIndex, menuRef, displayMenu } = useMenuContext();
-
-
-  // const toggleSubmenu = (index) => {
-  //   setOpenIndex(openIndex === index ? null : index);
-  // };
-
-  // Reset submenus when the menu closes
-  // useEffect(() => {
-  //   if (!displayMenu) {
-  //     setOpenIndex(null);
-  //   }
-  // }, [displayMenu]);
+  const { openIndex, displayMenu } = useMenuContext();
 
   return (
     <ul
       className={`${styles.mobileMenu} ${
         !displayMenu ? 'left-full' : 'left-[0]'
       }`}
-      ref={menuRef}
     >
       {options.map((option, i) => {
         return (
@@ -40,6 +26,7 @@ export const MobileMenu = ({ options }) => {
                 <ExpandBtn
                   index={i}
                   isExpanded={openIndex === i}
+                  // toggleSubmenu={toggleSubmenu}
                 />
               )}
             </div>

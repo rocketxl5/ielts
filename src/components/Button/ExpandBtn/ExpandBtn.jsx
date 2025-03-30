@@ -3,7 +3,8 @@ import { Icon } from '../../Icon/Icon';
 import { useMenuContext } from '../../../contexts/hooks/useMenuContext';
 
 export const ExpandBtn = ({ index, isExpanded }) => {
-  const { toggleSubmenu } = useMenuContext();
+  const { openIndex, setOpenIndex } = useMenuContext();
+
   return (
     <Button
       className="expandBtn"
@@ -12,7 +13,7 @@ export const ExpandBtn = ({ index, isExpanded }) => {
       ariaExpanded={isExpanded}
       ariaControls={`submenu-${index}`}
       ariaLabel="expand button"
-      handleClick={() => toggleSubmenu(index)}
+      handleClick={() => setOpenIndex(index !== openIndex ? index : null)}
     >
       <svg fill="#1D293D" viewBox="0 0 100 100" width="30">
         {/* <svg fill="#F1F5F9" viewBox="0 0 100 100" width="30"> */}

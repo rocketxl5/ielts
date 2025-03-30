@@ -8,7 +8,7 @@ import { GoDotFill } from 'react-icons/go';
 // Centralized icons object
 export const icons = {
   cart: <FiShoppingCart />,
-  auth: <FaUserCircle />,
+  signin: <FaUserCircle />,
   social: {
     facebook: <FaFacebook />,
     instagram: <FaSquareInstagram />,

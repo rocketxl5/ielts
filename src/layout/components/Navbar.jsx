@@ -1,10 +1,14 @@
 import { DesktopMenu } from './Menu/DesktopMenu/DesktopMenu';
 import { MobileMenu } from './Menu/MobileMenu/MobileMenu';
-import { AuthBtn } from '../../components/Button/AuthBtn/AuthBtn';
-import { CartBtn } from '../../components/Button/CartBtn/CartBtn';
+import { ReactIconBtn } from '../../components/Button/ReactIconBtn/ReactIconBtn';
 import { HamburgerBtn } from '../../components/Button/HamburgerBtn/HamburgerBtn';
 import { TranslationBtn } from '../../components/Button/TranslationBtn/TranslationBtn';
 import { useMergeData } from '../../hooks/useMergeData';
+
+const navIcon = {
+  color: '#F1F5F9',
+  size: '30px',
+};
 
 export const Navbar = ({ auth, isMobile }) => {
   const { mergedData } = useMergeData(!auth ? 'publicNav' : 'authNav');
@@ -12,8 +16,16 @@ export const Navbar = ({ auth, isMobile }) => {
     <div className="ml-auto h-full">
       <div className="grid grid-cols-[48px_48px_48px_48px] justify-items-center items-center h-full w-full">
         <TranslationBtn />
-        <AuthBtn />
-        <CartBtn />
+        {/* Signin button */}
+        {!auth && (
+          <ReactIconBtn
+            icon={{ type: 'signin', value: navIcon, variant: 'headerIconBtn' }}
+          />
+        )}
+        {/* Cart button */}
+        <ReactIconBtn
+          icon={{ type: 'cart', value: navIcon, variant: 'headerIconBtn' }}
+        />
         {/* Only render HamburgerBtn on mobile */}
         {isMobile && <HamburgerBtn />}
       </div>
