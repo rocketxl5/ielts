@@ -1,17 +1,23 @@
+import { useState, useEffect } from 'react';
 import { Button } from '../Button';
 import { useTranslationContext } from '../../../contexts/hooks/useTranslationContext';
 import styles from './TranslationBtn.module.css';
 
 export const TranslationBtn = () => {
   const { language, changeLanguage } = useTranslationContext();
+  const [translation, setTranslation] = useState();
+
+  useEffect(() => {
+    setTranslation(language === 'en' ? 'ZH' : 'EN');
+  }, [language]);
 
   return (
     <Button
-      className = {styles.translationBtn}
+      className={styles.translationBtn}
       name="translation"
-      handleClick={() => changeLanguage(language === 'en' ? 'zh' : 'en')}
+      handleClick={() => changeLanguage(translation.toLowerCase())}
     >
-      {language.toUpperCase()}
+      {translation}
     </Button>
   );
 };

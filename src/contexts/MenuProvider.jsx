@@ -1,56 +1,40 @@
-import { useReducer, useRef } from 'react';
+import { useEffect, useReducer } from 'react';
 import { MenuContext } from './MenuContext';
 import { menuReducer } from '../reducers/menuReducer';
 
 const initialState = {
-  currentIndex: -1,
-  previousIndex: -1,
-  delay: 500,
-  displayMobileMenu: false,
+  openIndex: null,
+  displayMenu: false,
 };
 
 export const MenuProvider = ({ children }) => {
-  const btnRefs = useRef([]);
-  const submenuRefs = useRef([]);
-  const hamburgerRef = useRef(null);
-  const menuRef = useRef(null);
-
   const [state, dispatch] = useReducer(menuReducer, initialState);
-  const { currentIndex, previousIndex, delay, displayMobileMenu } = state;
-
-  // Add resetMenu function
-  const resetMenu = () => {
-    // Dispatch the RESET_MENU action
-    dispatch({ type: 'RESET_MENU' });
-  };
-
-  // Add updateIndex function
-  const updateIndex = (current, previous) => {
-    // Dispatch the UPDATE_INDEX action
-    dispatch({ type: 'UPDATE_INDEX', payload: { current, previous } });
-  };
+  const { openIndex, displayMenu } = state;
 
   // Add toggleMenu function
   const toggleMenu = () => {
-    // Dispatch the TOGGLE_MOBILE_MENU action
+    // Dispatch the TOGGLE_MENU action
+    dispatch({ type: 'TOGGLE_MENU' });
     document.body.classList.toggle('scroll-none');
-    dispatch({ type: 'TOGGLE_MOBILE_MENU' });
   };
+
+  const setOpenIndex = (value) => {
+    dispatch({ type: 'OPEN_INDEX', payload: value });
+  };
+
+  useEffect(() => {
+    if (!displayMenu) {
+      setOpenIndex(null);
+    }
+  }, [displayMenu]);
 
   return (
     <MenuContext.Provider
       value={{
-        currentIndex,
-        previousIndex,
-        delay,
-        displayMobileMenu,
-        resetMenu,
+        openIndex,
+        displayMenu,
         toggleMenu,
-        updateIndex,
-        hamburgerRef,
-        menuRef,
-        btnRefs,
-        submenuRefs,
+        setOpenIndex,
       }}
     >
       {children}

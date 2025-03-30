@@ -1,0 +1,17 @@
+.mobileSubmenu {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 300ms ease-in-out;
+}
+
+/* Open state */
+.mobileSubmenu.open {
+    max-height: 500px; /* Adjust based on expected content */
+}
+
+.desktopSubmenu {
+
+}

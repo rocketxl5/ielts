@@ -1,8 +1,13 @@
 import { NavLink } from 'react-router-dom';
+import styles from './Submenu.module.css';
 
-export const Submenu = ({ options, ref }) => {
+export const Submenu = ({ options, index, isOpen }) => {
   return (
-    <ul className="submenu w-full bg-slate-100" ref={ref}>
+    <ul
+      id={`submenu-${index}`}
+      className={`${styles.mobileSubmenu} ${isOpen ? styles.open : ''}`}
+      role="menu"
+    >
       {options.map((option, i) => {
         return (
           <li

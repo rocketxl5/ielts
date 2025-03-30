@@ -1,22 +1,19 @@
-// Desc: Expand button for submenu
-import { Icon } from '../../components/Icon';
-import { useSubmenu } from '../../hooks/useSubmenu';
-import { useMenuContext } from '../../hooks/context/useMenuContext';
-import styles from './ExpandBtn.module.css';
+import { Button } from '../Button';
+import { Icon } from '../../Icon/Icon';
+import { useMenuContext } from '../../../contexts/hooks/useMenuContext';
 
-export const ExpandBtn = ({ index }) => {
-  const { btnRefs } = useMenuContext();
-  const { handleClick } = useSubmenu(index);
+export const ExpandBtn = ({ index, isExpanded }) => {
+  const { openIndex, setOpenIndex } = useMenuContext();
 
   return (
-    <button
-      name={`btn-${index}`}
-      className={styles.expandBtn}
-      aria-controls="navigation"
-      aria-expanded="false"
-      aria-label="open submenu"
-      onClick={() => handleClick(index)}
-      ref={(el) => (btnRefs.current[index] = el)}
+    <Button
+      className="expandBtn"
+      variant="expandBtn"
+      name="expandBtn"
+      ariaExpanded={isExpanded}
+      ariaControls={`submenu-${index}`}
+      ariaLabel="expand button"
+      handleClick={() => setOpenIndex(index !== openIndex ? index : null)}
     >
       <svg fill="#1D293D" viewBox="0 0 100 100" width="30">
         {/* <svg fill="#F1F5F9" viewBox="0 0 100 100" width="30"> */}
@@ -37,6 +34,6 @@ export const ExpandBtn = ({ index }) => {
           rx="5"
         ></rect>
       </svg>
-    </button>
+    </Button>
   );
 };

@@ -2,12 +2,12 @@ import { useEffect } from 'react';
 import { useLocation } from 'react-router-dom';
 import { useMenuContext } from '../contexts/hooks/useMenuContext';
 
-export const HideMobileMenu = () => {
+export const HideMenu = () => {
     const location = useLocation();
-    const {displayMobileMenu, toggleMenu} = useMenuContext();
+    const {displayMenu, toggleMenu} = useMenuContext();
     
     useEffect(() => {
-        if(displayMobileMenu) {
+        if(displayMenu) {
             toggleMenu();
         }
     }, [location]);

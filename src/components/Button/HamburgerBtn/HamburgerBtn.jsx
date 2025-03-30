@@ -3,18 +3,17 @@ import { Button } from '../Button';
 import { useMenuContext } from '../../../contexts/hooks/useMenuContext';
 
 export const HamburgerBtn = () => {
-  const { hamburgerRef, toggleMenu, displayMobileMenu } = useMenuContext();
+  const { displayMenu, toggleMenu } = useMenuContext();
 
   return (
     <Button
       className="hamburgerBtn"
       variant="headerIconBtn"
       name="hamburger"
-      ariaExpanded={!displayMobileMenu ? 'false' : 'true'}
+      ariaExpanded={displayMenu}
       ariaLabel="open menu"
       ariaControls="navigation"
       handleClick={() => toggleMenu()}
-      ref={hamburgerRef}
     >
       <svg viewBox="0 0 100 100" fill="#F1F5F9" width="30">
         <rect
