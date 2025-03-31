@@ -7,12 +7,12 @@ import { useMenuContext } from '../../../../contexts/hooks/useMenuContext';
 import styles from './MobileMenu.module.css';
 
 export const MobileMenu = ({ options }) => {
-  const { openIndex, displayMenu } = useMenuContext();
+  const { openIndex, isMenuOpen } = useMenuContext();
 
   return (
     <ul
       className={`${styles.mobileMenu} ${
-        !displayMenu ? 'left-full' : 'left-[0]'
+        !isMenuOpen ? 'left-full' : 'left-[0]'
       }`}
     >
       {options.map((option, i) => {
@@ -26,7 +26,6 @@ export const MobileMenu = ({ options }) => {
                 <ExpandBtn
                   index={i}
                   isExpanded={openIndex === i}
-                  // toggleSubmenu={toggleSubmenu}
                 />
               )}
             </div>

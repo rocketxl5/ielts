@@ -1,14 +1,23 @@
 [
   {
-    "title": "IELTS Mock Tests Like No Other",
-    "text": "The best way to be IELTS-prepared!"
+    "caption": {
+      "title": "IELTS Mock Tests Like No Other",
+      "text": "The best way to be IELTS-prepared!",
+      "btn": "Try Now"
+    }
   },
   {
-    "title": "Flexibility To Fit Your Needs",
-    "text": "Unlimited access to online courses and exercises."
+    "caption": {
+      "title": "Flexibility To Fit Your Needs",
+      "text": "Unlimited access to online courses and exercises.",
+      "btn": "Learn More"
+    }
   },
   {
-    "title": "Everything You Need To Succeed",
-    "text": "Basic to Advanced Courses."
+    "caption": {
+      "title": "Everything You Need To Succeed",
+      "text": "Basic to Advanced Courses.",
+      "btn": "Sign Up"
+    }
   }
 ]

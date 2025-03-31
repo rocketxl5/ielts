@@ -4,12 +4,12 @@ import { useMenuContext } from '../contexts/hooks/useMenuContext';
 
 export const HideMenu = () => {
     const location = useLocation();
-    const {displayMenu, toggleMenu} = useMenuContext();
-    
+    const { isMenuOpen, toggleMenu } = useMenuContext();
+
     useEffect(() => {
-        if(displayMenu) {
-            toggleMenu();
-        }
+      if (isMenuOpen) {
+        toggleMenu();
+      }
     }, [location]);
 
     return null;

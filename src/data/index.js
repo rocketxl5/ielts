@@ -7,7 +7,7 @@ const DATA = {
     ...collections,
     ...entities,
     ...layout,
-    ...pages
+    ...pages,
 }
 
 export default DATA;

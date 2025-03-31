@@ -4,12 +4,12 @@ import { menuReducer } from '../reducers/menuReducer';
 
 const initialState = {
   openIndex: null,
-  displayMenu: false,
+  isMenuOpen: false,
 };
 
 export const MenuProvider = ({ children }) => {
   const [state, dispatch] = useReducer(menuReducer, initialState);
-  const { openIndex, displayMenu } = state;
+  const { openIndex, isMenuOpen } = state;
 
   // Add toggleMenu function
   const toggleMenu = () => {
@@ -23,16 +23,16 @@ export const MenuProvider = ({ children }) => {
   };
 
   useEffect(() => {
-    if (!displayMenu) {
+    if (!isMenuOpen) {
       setOpenIndex(null);
     }
-  }, [displayMenu]);
+  }, [isMenuOpen]);
 
   return (
     <MenuContext.Provider
       value={{
         openIndex,
-        displayMenu,
+        isMenuOpen,
         toggleMenu,
         setOpenIndex,
       }}

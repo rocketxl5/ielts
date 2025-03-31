@@ -24,3 +24,38 @@
     border-bottom: 1px solid #e2e8f0; /* Equivalent to border-b and border-slate-200 */
     transition: border-bottom, background-color 175ms ease-in 50ms;
 }
+
+.primaryBtn {
+    display: inline-block;
+    width: 8rem; /* 128px */
+    padding-top: 0.5rem; /* 8px */
+    padding-bottom: 0.5rem; /* 8px */
+    font-size: 0.875rem; /* 14px */
+    line-height: 1.25rem; /* 20px */
+    text-align: center;
+    border: 1px solid #0284c7; /* Tailwind’s sky-600 color */
+    background-color: #0284c7;
+    color: #f8fafc; /* Tailwind’s slate-50 color */
+    font-weight: 600;
+    transition: opacity 0.2s ease-in-out;
+  }
+
+  .secondaryBtn {
+    display: inline-block;
+    width: 8rem; /* 128px */
+    padding-top: 0.5rem; /* 8px */
+    padding-bottom: 0.5rem; /* 8px */
+    font-size: 0.875rem; /* 14px */
+    line-height: 1.25rem; /* 20px */
+    text-align: center;
+    border: 1px solid #16a34a; /* Tailwind’s green-600 color */
+    background-color: #16a34a;
+    color: #f8fafc; /* Tailwind’s slate-50 color */
+    font-weight: 600;
+    transition: opacity 0.2s ease-in-out;
+  }
+  
+  .primaryBtn:hover .secondaryBtn:hover {
+    opacity: 0.8;
+  }
+  

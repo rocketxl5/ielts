@@ -11,7 +11,7 @@ export const menuReducer = (state, action) => {
     case TOGGLE_MENU:
       return {
         ...state,
-        displayMenu: !state.displayMenu,
+        isMenuOpen: !state.isMenuOpen,
       };
     default:
       if (!action.payload || typeof action.payload.current === 'undefined') {
