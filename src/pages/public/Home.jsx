@@ -9,11 +9,11 @@ export const Home = () => {
   const { mergedArrays } = useMergeArrays('slides');
 
   return (
-    <Page>
-      {mergedArrays && <Carousel slidesData={mergedArrays} />}
-      <main>
+    <div className="w-full">
+      <Carousel slideList={mergedArrays} />
+      <Page>
         <Title>{translate('home.title')}</Title>
-      </main>
-    </Page>
+      </Page>
+    </div>
   );
 };

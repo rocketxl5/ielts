@@ -1,20 +1,20 @@
 import { useState, useEffect, useMemo, useRef } from 'react';
 import { Slide } from '../components/Carousel/Slide';
 import { useViewportContext } from '../contexts/hooks/useViewportContext';
-export const useCarousel = (slidesData) => {
+export const useCarousel = (slideList) => {
   const containerRef = useRef(null);
   const intervalRef = useRef(null);
 
   const { isTouch } = useViewportContext();
 
   const extendedSlides = useMemo(() => {
-    if (!slidesData || slidesData.length === 0) return [];
+    if (!slideList || slideList.length === 0) return [];
     return [
-      slidesData[slidesData.length - 1], // Clone last slide at start
-      ...slidesData,
-      slidesData[0], // Clone first slide at end
+      slideList[slideList.length - 1], // Clone last slide at start
+      ...slideList,
+      slideList[0], // Clone first slide at end
     ];
-  }, [slidesData]);
+  }, [slideList]);
 
   const [currentIndex, setCurrentIndex] = useState(1);
   const [translateX, setTranslateX] = useState(0);
@@ -34,13 +34,15 @@ export const useCarousel = (slidesData) => {
     }
   };
 
-  const slideHandler = (direction) => {
+  const slideHandler = (slide) => {
     setIsTransitioning(true);
 
-    if (direction === 'previous') {
+    if (slide === 'previous') {
       setCurrentIndex((prev) => prev - 1);
-    } else if (direction === 'next') {
+    } else if (slide === 'next') {
       setCurrentIndex((prev) => prev + 1);
+    } else {
+      setCurrentIndex(slide + 1);
     }
   };
 
@@ -120,6 +122,7 @@ export const useCarousel = (slidesData) => {
 
   return {
     containerRef,
+    currentIndex,
     translateX,
     slideHandler,
     slides,
