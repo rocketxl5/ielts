@@ -3,17 +3,15 @@ import { useTranslationContext } from '../contexts/hooks/useTranslationContext';
 import { mergeArrays } from '../assets/utils/mergeArrays';
 import data from '../data/index';
 
-export const useMergeData = (type) => {
-  const [mergedData, setMergedData] = useState(null);
+export const useMergeArrays = (type) => {
+  const [mergedArrays, setMergedArrays] = useState(null);
   const { translate } = useTranslationContext();
 
-  useEffect(() => {
+  useEffect(() => {    
     if (type) {
-      const attributeValues = data[type];
-      const textValues = translate(type);
-      setMergedData(mergeArrays(attributeValues, textValues));
+      setMergedArrays(mergeArrays(data[type], translate(type), type));
     }
   }, [type, translate]);
 
-  return { mergedData };
+  return { mergedArrays };
 };

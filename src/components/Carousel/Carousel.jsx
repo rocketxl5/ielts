@@ -1,48 +1,43 @@
-import React from 'react';
-// import { useNavigate } from 'react-router-dom';
-import { useCarousel } from './hooks/useCarousel'; // Adjust the import path
-import { Picture } from '../../components/Picture';
-import { Button } from '../../components/Button';
-// import { useTranslationContext } from '../contexts/hooks/useTranslationContext';
+import { useCarousel } from '../../hooks/useCarousel';
+import { Button } from '../Button/Button';
 import { TfiAngleLeft, TfiAngleRight } from 'react-icons/tfi';
+import styles from './Carousel.module.css';
 
-export const Carousel = ({ elements }) => {
-  // const { translate } = useTranslationContext();
-  // Use the custom hook
-  const {
-    containerRef,
-    leftArrowRef,
-    rightArrowRef,
-    translateX,
-    slideHandler,
-    slides,
-  } = useCarousel(elements);
+export const Carousel = ({ slidesData }) => {
+  const { containerRef, translateX, slideHandler, slides, isTransitioning } =
+    useCarousel(slidesData);
 
   return (
-    <section className="carousel relative overflow-hidden">
+    <section className={styles.carousel} aria-roledescription="carousel">
+      {/* Slide Container */}
       <div
         ref={containerRef}
-        className="flex transition-transform"
-        style={{ transform: `translateX(-${translateX}px)` }}
+        className="flex"
+        style={{
+          transform: `translateX(-${translateX}px)`,
+          transition: isTransitioning ? 'transform 300ms ease-in-out' : 'none',
+        }}
+        aria-live="off"
       >
         {slides}
       </div>
 
-      <div
-        ref={leftArrowRef}
+      {/* Navigation Arrows */}
+      <Button
+        className="absolute left-2 top-1/2 transform -translate-y-1/2 z-10 bg-white p-2 rounded-full shadow-md"
+        aria-label="Previous slide"
         onClick={() => slideHandler('previous')}
-        className="absolute left-0 top-1/2 transform -translate-y-1/2 z-10"
       >
         <TfiAngleLeft />
-      </div>
+      </Button>
 
-      <div
-        ref={rightArrowRef}
+      <Button
+        className="absolute right-2 top-1/2 transform -translate-y-1/2 z-10 bg-white p-2 rounded-full shadow-md"
+        aria-label="Next slide"
         onClick={() => slideHandler('next')}
-        className="absolute right-0 top-1/2 transform -translate-y-1/2 z-10"
       >
         <TfiAngleRight />
-      </div>
+      </Button>
     </section>
   );
 };

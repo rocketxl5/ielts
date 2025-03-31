@@ -10,13 +10,11 @@ export const ExpandBtn = ({ index, isExpanded }) => {
       className="expandBtn"
       variant="expandBtn"
       name="expandBtn"
-      ariaExpanded={isExpanded}
-      ariaControls={`submenu-${index}`}
-      ariaLabel="expand button"
+      aria-controls={`submenu-${index}`}
+      aria-expanded={isExpanded}
       handleClick={() => setOpenIndex(index !== openIndex ? index : null)}
     >
       <svg fill="#1D293D" viewBox="0 0 100 100" width="30">
-        {/* <svg fill="#F1F5F9" viewBox="0 0 100 100" width="30"> */}
         <rect
           className="line left"
           width="50"

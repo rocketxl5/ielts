@@ -1,104 +1,128 @@
 import { useState, useEffect, useMemo, useRef } from 'react';
-
-export const useCarousel = (elements) => {
+import { Slide } from '../components/Carousel/Slide';
+import { useViewportContext } from '../contexts/hooks/useViewportContext';
+export const useCarousel = (slidesData) => {
   const containerRef = useRef(null);
-  const leftArrowRef = useRef(null);
-  const rightArrowRef = useRef(null);
   const intervalRef = useRef(null);
+
+  const { isTouch } = useViewportContext();
+
+  const extendedSlides = useMemo(() => {
+    if (!slidesData || slidesData.length === 0) return [];
+    return [
+      slidesData[slidesData.length - 1], // Clone last slide at start
+      ...slidesData,
+      slidesData[0], // Clone first slide at end
+    ];
+  }, [slidesData]);
 
   const [currentIndex, setCurrentIndex] = useState(1);
   const [translateX, setTranslateX] = useState(0);
+  const [isTransitioning, setIsTransitioning] = useState(true);
 
-  const slideHandler = (slide) => {
-    containerRef.current.style.transitionDuration = '300ms';
+  // Touch tracking variables
+  const touchStartX = useRef(0);
+  const touchMoveX = useRef(0);
+  const touchThreshold = 50; // Minimum swipe distance to trigger slide
 
-    // Left arrow
-    if (slide === 'previous') {
-      if (currentIndex <= 1) {
-        setTranslateX(0);
-        setCurrentIndex(elements.length);
-      } else {
-        setTranslateX(containerRef.current.clientWidth * (currentIndex - 1));
-        setCurrentIndex((prev) => prev - 1);
-      }
+  const updateTranslateX = (index, withTransition = true) => {
+    if (containerRef.current) {
+      containerRef.current.style.transition = withTransition
+        ? 'transform 300ms ease-in-out'
+        : 'none';
+      setTranslateX(containerRef.current.clientWidth * index);
     }
-    // Right arrow
-    else if (slide === 'next') {
-      if (currentIndex >= elements.length) {
-        setTranslateX(containerRef.current.clientWidth * (elements.length + 1));
-        setCurrentIndex(1);
-      } else {
-        setTranslateX(containerRef.current.clientWidth * (currentIndex + 1));
-        setCurrentIndex((prev) => prev + 1);
-      }
-    }
-    // Indicator click
-    else {
-      setTranslateX(containerRef.current.clientWidth * (slide + 1));
-      setCurrentIndex(slide + 1);
+  };
+
+  const slideHandler = (direction) => {
+    setIsTransitioning(true);
+
+    if (direction === 'previous') {
+      setCurrentIndex((prev) => prev - 1);
+    } else if (direction === 'next') {
+      setCurrentIndex((prev) => prev + 1);
     }
   };
 
   useEffect(() => {
-    intervalRef.currentIndex = setInterval(() => {
-      slideHandler('next');
+    if (!containerRef.current) return;
+
+    updateTranslateX(currentIndex, isTransitioning);
+
+    const handleTransitionEnd = () => {
+      setIsTransitioning(false);
+
+      if (currentIndex === 0) {
+        setTimeout(() => {
+          setCurrentIndex(extendedSlides.length - 2);
+          updateTranslateX(extendedSlides.length - 2, false);
+        }, 50);
+      } else if (currentIndex === extendedSlides.length - 1) {
+        setTimeout(() => {
+          setCurrentIndex(1);
+          updateTranslateX(1, false);
+        }, 50);
+      }
+    };
+
+    const container = containerRef.current;
+    container.addEventListener('transitionend', handleTransitionEnd);
+
+    return () =>
+      container.removeEventListener('transitionend', handleTransitionEnd);
+  }, [currentIndex, extendedSlides.length]);
+
+  // Autoplay
+  useEffect(() => {
+    intervalRef.current = setInterval(() => {
+      if (!isTransitioning) {
+        slideHandler('next');
+      }
     }, 5000);
 
+    return () => clearInterval(intervalRef.current);
+  }, [currentIndex, isTransitioning]);
+
+  // Touch event handlers
+  useEffect(() => {
+    if (!isTouch || !containerRef.current) return;
+
+    const handleTouchStart = (e) => {
+      touchStartX.current = e.touches[0].clientX;
+    };
+
+    const handleTouchMove = (e) => {
+      touchMoveX.current = e.touches[0].clientX;
+    };
+
+    const handleTouchEnd = () => {
+      const deltaX = touchMoveX.current - touchStartX.current;
+      if (Math.abs(deltaX) > touchThreshold) {
+        slideHandler(deltaX > 0 ? 'previous' : 'next');
+      }
+    };
+
+    const container = containerRef.current;
+    container.addEventListener('touchstart', handleTouchStart);
+    container.addEventListener('touchmove', handleTouchMove);
+    container.addEventListener('touchend', handleTouchEnd);
+
     return () => {
-      if (intervalRef.currentIndex) {
-        clearInterval(intervalRef.currentIndex);
-      }
+      container.removeEventListener('touchstart', handleTouchStart);
+      container.removeEventListener('touchmove', handleTouchMove);
+      container.removeEventListener('touchend', handleTouchEnd);
     };
-  }, [currentIndex]);
-
-  useEffect(() => {
-    const transitionEnd = () => {
-      if (currentIndex <= 1) {
-        containerRef.current.style.transitionDuration = '0ms';
-        setTranslateX(containerRef.current.clientWidth * currentIndex);
-      }
-
-      if (currentIndex >= elements.length) {
-        containerRef.current.style.transitionDuration = '0ms';
-        setTranslateX(containerRef.current.clientWidth * elements.length);
-      }
-    };
-
-    document.addEventListener('transitionend', transitionEnd);
-
-    return () => document.removeEventListener('transitionend', transitionEnd);
-  }, [currentIndex, elements.length]);
-
-  useEffect(() => {
-    setTranslateX(containerRef.current.clientWidth * currentIndex);
-  }, [currentIndex]);
+  }, [isTouch]);
 
   const slides = useMemo(() => {
-    const items = elements.map((element, i) => {
-      return (
-        <div key={i} className="slide">
-          {/* Add your picture and content rendering logic here */}
-        </div>
-      );
-    });
-
-    return [
-      <div key={elements.length + 1} className="slide">
-        {/* Your image or content for the first slide */}
-      </div>,
-      ...items,
-      <div key={elements.length + 2} className="slide">
-        {/* Your image or content for the last slide */}
-      </div>,
-    ];
-  }, [elements]);
+    return extendedSlides.map((slide, i) => <Slide key={i} slide={slide} />);
+  }, [extendedSlides, currentIndex]);
 
   return {
     containerRef,
-    leftArrowRef,
-    rightArrowRef,
     translateX,
     slideHandler,
     slides,
+    isTransitioning,
   };
 };
