@@ -1,8 +1,13 @@
 import { useRef, useState } from "react";
 
-export const useTouch = ({ onSwipeLeft, onSwipeRight, lockAxis = "x", threshold = 50 }) => {
-  const touchStartRef = useRef(null);
+export const useTouch = ({
+  onSwipeLeft,
+  onSwipeRight,
+  lockAxis = 'x',
+  threshold = 50,
+}) => {
   const [swipeDistance, setSwipeDistance] = useState(0);
+  const touchStartRef = useRef(null);
 
   const handleTouchStart = (e) => {
     const touch = e.touches[0];
@@ -16,15 +21,11 @@ export const useTouch = ({ onSwipeLeft, onSwipeRight, lockAxis = "x", threshold 
     const deltaY = touch.clientY - touchStartRef.current.y;
 
     if (lockAxis === 'x' && Math.abs(deltaX) > Math.abs(deltaY)) {
-      if (e.cancelable) {
-        e.preventDefault(); // Prevent vertical scrolling if allowed
-      }
       setSwipeDistance(deltaX);
     } else if (lockAxis === 'y' && Math.abs(deltaY) > Math.abs(deltaX)) {
       setSwipeDistance(deltaY);
     }
   };
-  
 
   const handleTouchEnd = () => {
     if (Math.abs(swipeDistance) > threshold) {

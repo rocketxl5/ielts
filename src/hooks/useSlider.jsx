@@ -65,10 +65,11 @@ export const useSlider = (slideList) => {
     };
 
     const container = containerRef.current;
-    container.addEventListener("transitionend", handleTransitionEnd);
+    container.addEventListener('transitionend', handleTransitionEnd);
 
-    return () => container.removeEventListener("transitionend", handleTransitionEnd);
-  }, [currentIndex, extendedSlides.length]);
+    return () =>
+      container.removeEventListener('transitionend', handleTransitionEnd);
+  }, [currentIndex, extendedSlides]);
 
   // **Autoplay**
   useEffect(() => {
