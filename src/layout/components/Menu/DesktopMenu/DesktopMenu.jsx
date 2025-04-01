@@ -1,5 +1,5 @@
 import { NavLink } from 'react-router-dom';
-import { ListItem } from '../../../../components/ListItem/ListItem';
+import { ListItem } from '../../../../components/listItem/ListItem';
 import { Submenu } from '../submenu/Submenu';
 
 export const DesktopMenu = ({ options }) => {
