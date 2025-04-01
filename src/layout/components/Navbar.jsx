@@ -1,6 +1,6 @@
 import { useNavigate } from 'react-router-dom';
-import { DesktopMenu } from './Menu/desktopMenu/DesktopMenu';
-import { MobileMenu } from './Menu/mobileMenu/MobileMenu';
+import { DesktopMenu } from './menu/desktopMenu/DesktopMenu';
+import { MobileMenu } from './menu/mobileMenu/MobileMenu';
 import { ReactIconBtn } from '../../components/button/reactIconBtn/ReactIconBtn';
 import { HamburgerBtn } from '../../components/button/hamburgerBtn/HamburgerBtn';
 import { TranslationBtn } from '../../components/button/translationBtn/TranslationBtn';
