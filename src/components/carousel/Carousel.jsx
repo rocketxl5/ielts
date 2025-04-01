@@ -21,7 +21,7 @@ export const Carousel = ({ slideList }) => {
       {/* Slide Container */}
       <div
         ref={containerRef}
-        className="flex transition-transform ease-in-out duration-300"
+        className={styles.slider}
         style={{
           transform: `translateX(-${translateX}px)`,
           transition: isTransitioning ? 'transform 300ms ease-in-out' : 'none',
