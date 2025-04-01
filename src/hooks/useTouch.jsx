@@ -13,7 +13,6 @@ export const useTouch = ({
     const touch = e.touches[0];
     touchStartRef.current = { x: touch.clientX, y: touch.clientY };
   };
-
   const handleTouchMove = (e) => {
     if (!touchStartRef.current) return;
     const touch = e.touches[0];
