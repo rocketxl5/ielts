@@ -1,8 +1,8 @@
-import { useCarousel } from '../../hooks/useCarousel';
-import { Button } from '../Button/Button';
-import { Indicators } from '../Indicators';
 import { Arrows } from '../Arrows';
+import { Button } from '../button/Button';
+import { Indicators } from '../Indicators';
 import { useViewportContext } from '../../contexts/hooks/useViewportContext';
+import { useSlider } from '../../hooks/useSlider';
 import styles from './Carousel.module.css';
 
 export const Carousel = ({ slideList }) => {
@@ -14,19 +14,18 @@ export const Carousel = ({ slideList }) => {
     slideHandler,
     slides,
     isTransitioning,
-  } = useCarousel(slideList);
+  } = useSlider(slideList);
 
   return (
     <section className={styles.carousel} aria-roledescription="carousel">
       {/* Slide Container */}
       <div
         ref={containerRef}
-        className="flex"
+        className="flex transition-transform ease-in-out duration-300"
         style={{
           transform: `translateX(-${translateX}px)`,
           transition: isTransitioning ? 'transform 300ms ease-in-out' : 'none',
         }}
-        aria-live="off"
       >
         {slides}
       </div>

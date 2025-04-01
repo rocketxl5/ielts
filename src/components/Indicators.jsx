@@ -1,8 +1,8 @@
-import { ReactIconBtn } from './Button/ReactIconBtn/ReactIconBtn';
+import { ReactIconBtn } from './button/reactIconBtn/ReactIconBtn';
 
 export const Indicators = ({ count, currentIndex, slideHandler }) => {
   return (
-    <div className="absolute bottom-8 left-0 right-0 flex gap-4 mx-auto w-fit z-10">
+    <div className="absolute bottom-8 left-0 right-0 flex gap-4 mx-auto w-fit">
       {[...Array(count).keys()].map((_, i) => (
         <ReactIconBtn
           key={i}
