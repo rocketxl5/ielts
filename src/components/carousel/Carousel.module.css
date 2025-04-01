@@ -3,9 +3,7 @@
     display: grid;
     grid-auto-columns: 100%;
     grid-auto-flow: column;
-    scroll-snap-type: inline mandatory; /* Ensures slides snap into place */
-    overscroll-behavior-inline: contain; /* Prevents scroll chaining */
-    overflow: hidden;
+    overflow-x: hidden;
     scrollbar-width: none;
 }
 
@@ -13,6 +11,8 @@
     display: flex;
     width: 100%;
     height: 100%;
-    touch-action: pan-x; /* Prevents vertical scrolling while swiping */
+    scroll-padding-inline: .5rem;
+    scroll-snap-type: inline mandatory; /* Ensures slides snap into place */
+    overscroll-behavior-inline: contain; /* Prevents scroll chaining */
     transition: transform 300ms ease-in-out;
 }
