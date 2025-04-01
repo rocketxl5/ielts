@@ -1,5 +1,5 @@
 import { Button } from './button/Button';
-import { Icon } from './Icon/Icon';
+import { Icon } from './icon/Icon';
 export const Arrows = ({ options, slideHandler }) => {
   return options.map((option, i) => (
     <Button

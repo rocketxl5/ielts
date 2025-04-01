@@ -1,5 +1,5 @@
 import { Button } from '../Button';
-import { Icon } from '../../Icon/Icon';
+import { Icon } from '../../icon/Icon';
 
 export const ReactIconBtn = ({ icon, handleClick }) => {
   const { type, value, variant } = icon;

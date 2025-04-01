@@ -1,6 +1,6 @@
 import { Page } from '../../components/Page';
 import { Title } from '../../components/Title';
-import { Carousel } from '../../components/Carousel/Carousel';
+import { Carousel } from '../../components/carousel/Carousel';
 import { useTranslationContext } from '../../contexts/hooks/useTranslationContext';
 import { useMergeArrays } from '../../hooks/useMergeArrays';
 
