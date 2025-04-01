@@ -10,6 +10,7 @@ export const Home = () => {
 
   return (
     <div className="w-full">
+      {/* Load Carousel */}
       <Carousel slideList={mergedArrays} />
       <Page>
         <Title>{translate('home.title')}</Title>
