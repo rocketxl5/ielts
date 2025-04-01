@@ -9,19 +9,6 @@ export const useTouch = ({ onSwipeLeft, onSwipeRight, lockAxis = "x", threshold 
     touchStartRef.current = { x: touch.clientX, y: touch.clientY };
   };
 
-  //   const handleTouchMove = (e) => {
-  //     if (!touchStartRef.current) return;
-  //     const touch = e.touches[0];
-  //     const deltaX = touch.clientX - touchStartRef.current.x;
-  //     const deltaY = touch.clientY - touchStartRef.current.y;
-
-  //     if (lockAxis === "x" && Math.abs(deltaX) > Math.abs(deltaY)) {
-  //       setSwipeDistance(deltaX);
-  //     } else if (lockAxis === "y" && Math.abs(deltaY) > Math.abs(deltaX)) {
-  //       setSwipeDistance(deltaY);
-  //     }
-  //   };
-
   const handleTouchMove = (e) => {
     if (!touchStartRef.current) return;
     const touch = e.touches[0];
@@ -29,12 +16,15 @@ export const useTouch = ({ onSwipeLeft, onSwipeRight, lockAxis = "x", threshold 
     const deltaY = touch.clientY - touchStartRef.current.y;
 
     if (lockAxis === 'x' && Math.abs(deltaX) > Math.abs(deltaY)) {
-      e.preventDefault(); // Prevent vertical scrolling
+      if (e.cancelable) {
+        e.preventDefault(); // Prevent vertical scrolling if allowed
+      }
       setSwipeDistance(deltaX);
     } else if (lockAxis === 'y' && Math.abs(deltaY) > Math.abs(deltaX)) {
       setSwipeDistance(deltaY);
     }
   };
+  
 
   const handleTouchEnd = () => {
     if (Math.abs(swipeDistance) > threshold) {
