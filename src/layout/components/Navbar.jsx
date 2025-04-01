@@ -1,9 +1,9 @@
 import { useNavigate } from 'react-router-dom';
-import { DesktopMenu } from './Menu/DesktopMenu/DesktopMenu';
-import { MobileMenu } from './Menu/MobileMenu/MobileMenu';
-import { ReactIconBtn } from '../../components/Button/ReactIconBtn/ReactIconBtn';
-import { HamburgerBtn } from '../../components/Button/HamburgerBtn/HamburgerBtn';
-import { TranslationBtn } from '../../components/Button/TranslationBtn/TranslationBtn';
+import { DesktopMenu } from './Menu/desktopMenu/DesktopMenu';
+import { MobileMenu } from './Menu/mobileMenu/MobileMenu';
+import { ReactIconBtn } from '../../components/button/reactIconBtn/ReactIconBtn';
+import { HamburgerBtn } from '../../components/button/hamburgerBtn/HamburgerBtn';
+import { TranslationBtn } from '../../components/button/translationBtn/TranslationBtn';
 import { useMergeArrays } from '../../hooks/useMergeArrays';
 
 const navIcon = {
