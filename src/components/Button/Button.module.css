@@ -59,6 +59,17 @@
     opacity: 0.8;
   }
 
+  .arrowBtn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    z-index: 10;
+    background-color: white;
+    padding: 0.5rem; /* 2 (× 0.25rem) */
+    border-radius: 9999px; /* Fully rounded */
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1); /* Tailwind's md shadow */
+  }
+
   .indicatorBtn {
     
   }

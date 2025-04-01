@@ -9,15 +9,11 @@ import { GoDotFill } from 'react-icons/go';
 export const icons = {
   cart: <FiShoppingCart />,
   signin: <FaUserCircle />,
-  social: {
-    facebook: <FaFacebook />,
-    instagram: <FaSquareInstagram />,
-    youtube: <FaYoutube />,
-    linkedin: <FaLinkedin />,
-  },
-  arrows: {
-    left: <TfiAngleLeft />,
-    right: <TfiAngleRight />,
-  },
+  facebook: <FaFacebook />,
+  instagram: <FaSquareInstagram />,
+  youtube: <FaYoutube />,
+  linkedin: <FaLinkedin />,
+  previous: <TfiAngleLeft />,
+  next: <TfiAngleRight />,
   indicator: <GoDotFill />,
 };
