@@ -3,7 +3,7 @@ import react from '@vitejs/plugin-react'
 
 // https://vite.dev/config/
 export default defineConfig({
-  plugins: [react()],
+  plugins: [react({ include: /\.(mdx|js|jsx|ts|tsx)$/ })],
   server: {
     port: 3000
   }

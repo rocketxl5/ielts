@@ -15,9 +15,31 @@ export const Navbar = ({ auth, isMobile }) => {
   const navigate = useNavigate();
   const { mergedArrays } = useMergeArrays(!auth ? 'publicNav' : 'authNav');
   return (
-    <div className="ml-auto h-full">
-      <div className="grid grid-cols-[48px_48px_48px_48px] justify-items-center items-center h-full w-full">
+    <div className="flex gap-8 h-full">
+      {/* Ensure the menu expands properly on mobile */}
+      <nav
+        className={isMobile ? 'absolute top-12 h-0 w-0 z-10 sm:w-1/2' : 'flex'}
+      >
+        {isMobile && mergedArrays ? (
+          <MobileMenu options={mergedArrays} />
+        ) : (
+          <DesktopMenu options={mergedArrays} />
+        )}
+      </nav>
+      <div
+        className={`grid ${
+          isMobile
+            ? 'grid-cols-[48px_48px_48px_48px]'
+            : 'grid-cols-[48px_48px_48px]'
+        } justify-items-center items-center h-full`}
+      >
         <TranslationBtn />
+        {/* Cart button */}
+        <ReactIconBtn
+          icon={{ type: 'cart', value: navIcon, variant: 'headerIconBtn' }}
+          handleClick={() => navigate('./cart')}
+        />
+        {/* Only render HamburgerBtn on mobile */}
         {/* Signin button */}
         {!auth && (
           <ReactIconBtn
@@ -25,23 +47,8 @@ export const Navbar = ({ auth, isMobile }) => {
             handleClick={() => navigate('./signin')}
           />
         )}
-        {/* Cart button */}
-        <ReactIconBtn
-          icon={{ type: 'cart', value: navIcon, variant: 'headerIconBtn' }}
-          handleClick={() => navigate('./cart')}
-        />
-        {/* Only render HamburgerBtn on mobile */}
         {isMobile && <HamburgerBtn />}
       </div>
-      {/* Ensure the menu expands properly on mobile */}
-      <nav className="absolute top-12 h-0 w-0 z-10">
-        {isMobile && mergedArrays ? (
-          <MobileMenu options={mergedArrays} />
-        ) : (
-          <></>
-          // <DesktopMenu options={values} />
-        )}
-      </nav>
     </div>
   );
 };

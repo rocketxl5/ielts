@@ -4,21 +4,19 @@ import { Submenu } from '../submenu/Submenu';
 
 export const DesktopMenu = ({ options }) => {
   return (
-    <ul
-      id="menu"
-      className="menu w-full bg-slate-100 border-t border-slate-100"
-    >
-      {options.map((option, i) => (
-        <ListItem key={i} style="relative flex items-center bg-slate-100 h-12">
-          <NavLink
-            className="flex-1 h-12 text-xl font-light pl-6 leading-[3rem] border-b border-slate-200"
-            to={option.url}
-          >
-            {option.text}
-          </NavLink>
-          {/* {option.submenu && <Submenu submenu={option.submenu} />} */}
-        </ListItem>
-      ))}
+    <ul className="flex items-center gap-6 w-full text-slate-100 bg-slate-800">
+      {options &&
+        options.map((option, i) => (
+          <ListItem key={i} style="relative flex items-center">
+            <NavLink
+              className="flex-1 text-xl font-light leading-[3rem]"
+              to={option.url}
+            >
+              {option.text}
+            </NavLink>
+            {/* {option.submenu && <Submenu submenu={option.submenu} />} */}
+          </ListItem>
+        ))}
     </ul>
   );
 };

@@ -1,34 +1,18 @@
+import { Slider } from '../slider/Slider';
 import { Arrows } from '../Arrows';
-import { Button } from '../button/Button';
 import { Indicators } from '../Indicators';
 import { useViewportContext } from '../../contexts/hooks/useViewportContext';
 import { useSlider } from '../../hooks/useSlider';
 import styles from './Carousel.module.css';
 
 export const Carousel = ({ slideList }) => {
-  const { isMobile } = useViewportContext();
-  const {
-    containerRef,
-    currentIndex,
-    translateX,
-    slideHandler,
-    slides,
-    isTransitioning,
-  } = useSlider(slideList);
 
+  const { currentIndex, slides, sliderRef, slideHandler } =
+    useSlider(slideList);
+  const { isMobile } = useViewportContext();
   return (
-    <section className={styles.carousel} aria-roledescription="carousel">
-      {/* Slide Container */}
-      <div
-        ref={containerRef}
-        className={styles.slider}
-        style={{
-          transform: `translateX(-${translateX}px)`,
-          transition: isTransitioning ? 'transform 300ms ease-in-out' : 'none',
-        }}
-      >
-        {slides}
-      </div>
+    <section className={styles.carousel}>
+      {slides && <Slider ref={sliderRef} slides={slides} />}
       {/* Indicators */}
       {slideList && (
         <Indicators

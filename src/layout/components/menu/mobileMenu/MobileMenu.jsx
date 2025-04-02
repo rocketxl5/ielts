@@ -12,21 +12,18 @@ export const MobileMenu = ({ options }) => {
   return (
     <ul
       className={`${styles.mobileMenu} ${
-        !isMenuOpen ? 'left-full' : 'left-[0]'
+        !isMenuOpen ? 'left-full w-0' : 'left-[0] sm:left-1/2 sm:w-1/2'
       }`}
     >
       {options.map((option, i) => {
         return (
-          <ListItem key={i} index={i} variant="mobileMenu">
+          <ListItem key={i} className="relative m-h-3 bg-sl" index={i}>
             <div className="flex items-center justify-between w-full">
               <NavLink className={styles.navLink} to={option.url}>
                 {option.text}
               </NavLink>
               {option.submenu && (
-                <ExpandBtn
-                  index={i}
-                  isExpanded={openIndex === i}
-                />
+                <ExpandBtn index={i} isExpanded={openIndex === i} />
               )}
             </div>
             {option.submenu && (

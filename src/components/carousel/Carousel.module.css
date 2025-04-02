@@ -1,18 +1,3 @@
 .carousel {
-    position: relative;
-    display: grid;
-    grid-auto-columns: 100%;
-    grid-auto-flow: column;
-    overflow-x: hidden;
-    scrollbar-width: none;
-}
-
-.slider {
-    display: flex;
-    width: 100%;
-    height: 100%;
-    scroll-padding-inline: .5rem;
-    scroll-snap-type: inline mandatory; /* Ensures slides snap into place */
-    overscroll-behavior-inline: contain; /* Prevents scroll chaining */
-    transition: transform 300ms ease-in-out;
+    
 }
