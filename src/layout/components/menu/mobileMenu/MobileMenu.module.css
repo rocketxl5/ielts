@@ -13,8 +13,9 @@
   }
 
   .navLink {
-    flex-grow: 1; /* Equivalent to flex-1 */
+ 
     height: 3rem; /* Equivalent to h-12 */
+    width: 100%;
     font-size: 1.25rem; /* Equivalent to text-xl */
     font-weight: 300; /* Equivalent to font-light */
     padding-left: 1.5rem; /* Equivalent to pl-6 */
