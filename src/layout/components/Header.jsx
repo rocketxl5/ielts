@@ -11,8 +11,8 @@ export const Header = () => {
   const { isMobile } = useViewportContext(); // Get isMobile from viewport context
 
   return (
-    <header className="flex items-stretch w-full min-h-12 xl:min-h-14 bg-slate-800">
-      <div className="flex items-center w-full pl-2.5">
+    <header className="flex items-stretch w-full min-h-14 bg-slate-800">
+      <div className="flex items-center w-full lg:mx-1">
         <Logo logo={image} title={translate('common.appTitle')} />
         <Navbar auth={auth} isMobile={isMobile} translate={translate} />
       </div>

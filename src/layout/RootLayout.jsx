@@ -9,8 +9,12 @@ export const RootLayout = () => {
 
   return (
     <div className="min-h-screen w-full">
-      {isMobile && <HideMenu />}
-      <Overlay />
+      {isMobile && (
+        <>
+          <HideMenu />
+          <Overlay />
+        </>
+      )}
       <ScrollToTop />
       <Outlet />
     </div>

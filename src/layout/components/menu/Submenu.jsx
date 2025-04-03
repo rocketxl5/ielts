@@ -1,5 +1,5 @@
 import { NavLink } from 'react-router-dom';
-import styles from './Submenu.module.css';
+import styles from './Styles.module.css';
 
 export const Submenu = ({ options, index, isOpen }) => {
   return (
