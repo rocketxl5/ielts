@@ -1,16 +1,23 @@
 import { useEffect } from 'react';
-import { useLocation } from 'react-router-dom';
 import { useMenuContext } from '../contexts/hooks/useMenuContext';
 
 export const HideMenu = () => {
-    const location = useLocation();
-    const { isMenuOpen, toggleMenu } = useMenuContext();
+  const { isOpenMenu, toggleMenu } = useMenuContext();
 
-    useEffect(() => {
-      if (isMenuOpen) {
+  useEffect(() => {
+    const handleClick = (e) => {
+      const targets = ['hamburgerBtn', 'expandBtn'];
+
+      if (!targets.includes(e.target.name) && isOpenMenu) {
         toggleMenu();
       }
-    }, [location]);
+    };
+    document.body.addEventListener('click', handleClick);
 
-    return null;
+    return () => {
+      document.body.removeEventListener('click', handleClick);
+    };
+  });
+
+  return null;
 };

@@ -5,7 +5,7 @@ import { useViewportContext } from '../../contexts/hooks/useViewportContext';
 import { useSlider } from '../../hooks/useSlider';
 import styles from './Carousel.module.css';
 
-export const Carousel = ({ slideList }) => {
+export const Carousel = ({slideList}) => {
   const { isMobile } = useViewportContext();
   const {
     containerRef,
@@ -18,8 +18,7 @@ export const Carousel = ({ slideList }) => {
 
   return (
     <section className={styles.carousel} aria-roledescription="carousel">
-      {/* Slide Container */}
-      <div
+     <div
         ref={containerRef}
         className={styles.slider}
         style={{

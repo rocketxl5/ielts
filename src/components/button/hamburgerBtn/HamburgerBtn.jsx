@@ -3,15 +3,15 @@ import { Button } from '../Button';
 import { useMenuContext } from '../../../contexts/hooks/useMenuContext';
 
 export const HamburgerBtn = () => {
-  const { isMenuOpen, toggleMenu } = useMenuContext();
+  const { isOpenMenu, toggleMenu } = useMenuContext();
 
   return (
     <Button
       className="hamburgerBtn"
       variant="headerIconBtn"
-      name="hamburger"
+      name="hamburgerBtn"
       aria-controls="mobile-menu"
-      aria-expanded={isMenuOpen}
+      aria-expanded={isOpenMenu}
       aria-label="Toggle menu"
       handleClick={() => toggleMenu()}
     >
