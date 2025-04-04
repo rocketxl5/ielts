@@ -4,7 +4,7 @@ import { MobileMenu } from './menu/MobileMenu';
 import { ReactIconBtn } from '../../components/button/reactIconBtn/ReactIconBtn';
 import { HamburgerBtn } from '../../components/button/hamburgerBtn/HamburgerBtn';
 import { TranslationBtn } from '../../components/button/translationBtn/TranslationBtn';
-import { useMergeArrays } from '../../hook/useMergeArrays';
+import { useMergeArrays } from '../../hooks/useMergeArrays';
 const navIcon = {
   color: '#F1F5F9',
   size: '30px',

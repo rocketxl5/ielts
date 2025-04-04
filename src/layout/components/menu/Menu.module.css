@@ -65,6 +65,8 @@
   box-shadow: 2px 0 4px rgba(0, 0, 0, 0.1), 
               -2px 0 4px rgba(0, 0, 0, 0.1), 
               0 4px 6px rgba(0, 0, 0, 0.15);
+z-index: 1000; /* Equivalent to z-50 */
+
 }
 
 

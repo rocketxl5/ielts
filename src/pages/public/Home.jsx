@@ -1,16 +1,19 @@
 import { Page } from '../../components/Page';
 import { Title } from '../../components/Title';
-import { Slider } from '../../components/Slider';
-import { useMergeArrays } from '../../hook/useMergeArrays';
+import { Carousel } from '../../components/carousel/Carousel';
+import { useTranslationContext } from '../../contexts/hooks/useTranslationContext';
+import { useMergeArrays } from '../../hooks/useMergeArrays';
 
 export const Home = () => {
+  const { translate } = useTranslationContext();
   const { mergedArrays } = useMergeArrays('slides');
 
   return (
     <div className="w-full">
-      <Slider slideList={mergedArrays} />
+      {/* Load Carousel */}
+      {mergedArrays && <Carousel slideList={mergedArrays} />}
       <Page>
-        <Title>IELTS7 online</Title>
+        <Title>{translate('home.title')}</Title>
       </Page>
     </div>
   );
