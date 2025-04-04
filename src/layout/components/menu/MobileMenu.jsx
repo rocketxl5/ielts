@@ -4,7 +4,7 @@ import { Submenu } from './Submenu';
 import { ListItem } from '../../../components/listItem/ListItem';
 import { ExpandBtn } from '../../../components/button/expandBtn/ExpandBtn';
 import { useMenuContext } from '../../../contexts/hooks/useMenuContext';
-import styles from './Styles.module.css';
+import styles from './Menu.module.css';
 
 export const MobileMenu = ({ options }) => {
   const { openIndex, isOpenMenu } = useMenuContext();
@@ -28,6 +28,7 @@ export const MobileMenu = ({ options }) => {
             </div>
             {option.submenu && (
               <Submenu
+                variant="mobileSubmenu"
                 options={option.submenu}
                 index={i}
                 isMobile={true}

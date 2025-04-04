@@ -18,7 +18,7 @@
     display: flex;
     align-items: center;
     justify-content: center;
-    width: 3rem; /* Equivalent to w-12 */
+    width: 3.5rem; /* Equivalent to w-12 */
     height: 3rem; /* Equivalent to h-12 */
     background-color: #f1f5f9; /* Equivalent to bg-slate-100 (light gray) */
     border-bottom: 1px solid #e2e8f0; /* Equivalent to border-b and border-slate-200 */

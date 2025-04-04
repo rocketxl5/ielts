@@ -1,21 +1,34 @@
 import { NavLink } from 'react-router-dom';
 import { ListItem } from '../../../components/listItem/ListItem';
 import { Submenu } from './Submenu';
-import styles from './Styles.module.css'
+import { useMenuContext } from '../../../contexts/hooks/useMenuContext';
+import styles from './Menu.module.css';
 
 export const DesktopMenu = ({ options }) => {
+  const { openIndex, setOpenIndex } = useMenuContext();
+
   return (
-    <ul className={styles.desktopMenu}>
+    <ul className={styles.desktopMenu} onClick={() => setOpenIndex(null)}>
       {options &&
         options.map((option, i) => (
-          <ListItem key={i} style="relative flex items-center">
-            <NavLink
-              className="flex-1 text-xl font-normal leading-[3rem]"
-              to={option.url}
-            >
-              {option.text}
+          <ListItem
+            key={i}
+            variant="desktopMenu"
+            handleMouseEnter={() => setOpenIndex(i)}
+            handleMouseLeave={() => setOpenIndex(null)}
+          >
+            <NavLink className={styles.navLink} to={option.url}>
+              <span>{option.text}</span>
             </NavLink>
-            {/* {option.submenu && <Submenu submenu={option.submenu} />} */}
+            {option.submenu && (
+              <Submenu
+                variant="desktopSubmenu"
+                options={option.submenu}
+                index={i}
+                isMobile={true}
+                isOpen={openIndex === i}
+              />
+            )}
           </ListItem>
         ))}
     </ul>
