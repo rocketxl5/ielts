@@ -1,13 +1,13 @@
-import { useState, useEffect, useMemo, useRef } from 'react';
-import { Slide } from '../components/slide/Slide';
-import { useViewportContext } from '../contexts/hooks/useViewportContext';
+import { useRef, useEffect, useState, useMemo } from "react";
+import { Slide } from "../components/slide/Slide";
+import { useViewportContext } from "../contexts/hooks/useViewportContext";
 
 export const useSlider = (slideList) => {
   const containerRef = useRef(null);
   const intervalRef = useRef(null);
   const { isTouch } = useViewportContext();
 
-  // Extended slides for infinite scroll effect
+  // Create extended slides array for infinite scroll effect
   const extendedSlides = useMemo(() => {
     if (!slideList || slideList.length === 0) return [];
     return [
@@ -18,36 +18,35 @@ export const useSlider = (slideList) => {
   }, [slideList]);
 
   const [currentIndex, setCurrentIndex] = useState(1);
-  const [translateX, setTranslateX] = useState(0);
   const [isTransitioning, setIsTransitioning] = useState(true);
+  const [swipeDistance, setSwipeDistance] = useState(0);
+  const touchStartRef = useRef(null);
 
-  // Touch tracking variables
-  const touchStartX = useRef(0);
-  const touchMoveX = useRef(0);
-  const touchThreshold = 50; // Minimum swipe distance to trigger slide
-
+  // Updates transform of container to match current index
   const updateTranslateX = (index, withTransition = true) => {
     if (containerRef.current) {
       containerRef.current.style.transition = withTransition
-        ? 'transform 300ms ease-in-out'
-        : 'none';
-      setTranslateX(containerRef.current.clientWidth * index);
+        ? "transform 300ms ease-in-out"
+        : "none";
+      containerRef.current.style.transform = `translateX(-${
+        containerRef.current.clientWidth * index
+      }px)`;
     }
   };
 
-  // Slide handler to manage the slide index
+  // Changes current index based on slide direction or number
   const slideHandler = (slide) => {
     setIsTransitioning(true);
-    if (slide === 'previous') {
+    if (slide === "previous") {
       setCurrentIndex((prev) => prev - 1);
-    } else if (slide === 'next') {
+    } else if (slide === "next") {
       setCurrentIndex((prev) => prev + 1);
     } else {
       setCurrentIndex(slide + 1);
     }
   };
 
-  // UseEffect to update translateX based on current index
+  // Handle transitions and loop back when reaching clones
   useEffect(() => {
     if (!containerRef.current) return;
 
@@ -69,56 +68,72 @@ export const useSlider = (slideList) => {
     };
 
     const container = containerRef.current;
-    container.addEventListener('transitionend', handleTransitionEnd);
+    container.addEventListener("transitionend", handleTransitionEnd);
 
-    return () =>
-      container.removeEventListener('transitionend', handleTransitionEnd);
+    return () => container.removeEventListener("transitionend", handleTransitionEnd);
   }, [currentIndex, extendedSlides.length]);
 
-  // Autoplay for the carousel
+  // Autoplay logic to move to next slide every 5 seconds
   useEffect(() => {
     intervalRef.current = setInterval(() => {
       if (!isTransitioning) {
-        slideHandler('next');
+        slideHandler("next");
       }
     }, 5000);
 
     return () => clearInterval(intervalRef.current);
   }, [currentIndex, isTransitioning]);
 
-  // Touch event handlers for swiping (horizontal only)
+  // Touch event logic for touch-based navigation on mobile
   useEffect(() => {
     if (!isTouch || !containerRef.current) return;
 
     const handleTouchStart = (e) => {
-      touchStartX.current = e.touches[0].clientX;
+      const touch = e.touches[0];
+      touchStartRef.current = { x: touch.clientX, y: touch.clientY };
     };
 
     const handleTouchMove = (e) => {
-      touchMoveX.current = e.touches[0].clientX;
-    };
+      if (!touchStartRef.current) return;
+      const touch = e.touches[0];
+      const deltaX = touch.clientX - touchStartRef.current.x;
+      const deltaY = touch.clientY - touchStartRef.current.y;
 
-    const handleTouchEnd = () => {
-      const deltaX = touchMoveX.current - touchStartX.current;
-      if (Math.abs(deltaX) > touchThreshold) {
-        slideHandler(deltaX > 0 ? 'previous' : 'next');
+      // Detect horizontal swipe and prevent vertical scrolling
+      if (Math.abs(deltaX) > Math.abs(deltaY)) {
+        setSwipeDistance(deltaX);
+        if (e.cancelable) e.preventDefault();
+        containerRef.current?.style.setProperty("touch-action", "pan-x");
       }
     };
 
+    const handleTouchEnd = () => {
+      // Trigger slide change based on swipe threshold
+      if (swipeDistance > 50) {
+        slideHandler("previous");
+      } else if (swipeDistance < -50) {
+        slideHandler("next");
+      }
+
+      // Reset touch tracking and remove touch-action style
+      setSwipeDistance(0);
+      touchStartRef.current = null;
+      containerRef.current?.style.removeProperty("touch-action");
+    };
+
     const container = containerRef.current;
-    container.addEventListener('touchstart', handleTouchStart, {
-      passive: true,
-    });
-    container.addEventListener('touchmove', handleTouchMove, { passive: true });
-    container.addEventListener('touchend', handleTouchEnd);
+    container.addEventListener("touchstart", handleTouchStart, { passive: true });
+    container.addEventListener("touchmove", handleTouchMove, { passive: false });
+    container.addEventListener("touchend", handleTouchEnd, { passive: true });
 
     return () => {
-      container.removeEventListener('touchstart', handleTouchStart);
-      container.removeEventListener('touchmove', handleTouchMove);
-      container.removeEventListener('touchend', handleTouchEnd);
+      container.removeEventListener("touchstart", handleTouchStart);
+      container.removeEventListener("touchmove", handleTouchMove);
+      container.removeEventListener("touchend", handleTouchEnd);
     };
-  }, [isTouch]);
+  }, [isTouch, swipeDistance]);
 
+  // Generate Slide components from extended slide list
   const slides = useMemo(() => {
     return extendedSlides.map((slide, i) => <Slide key={i} slide={slide} />);
   }, [extendedSlides]);
@@ -126,7 +141,6 @@ export const useSlider = (slideList) => {
   return {
     containerRef,
     currentIndex,
-    translateX,
     slideHandler,
     slides,
     isTransitioning,
