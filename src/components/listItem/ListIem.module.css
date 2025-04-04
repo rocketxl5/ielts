@@ -9,10 +9,10 @@ li.desktopSubmenu {
     display: flex;
     align-items: center;
     height: 100%;
-    color: #F8FAFC; /* Equivalent to text-slate-50 */
+    color: #314158; /* Equivalent to text-slate-50 */
     font-weight: 500; /* Equivalent to font-light */
-    background-color: #62748E; /* Equivalent to bg-slate-500 */
-    border-bottom: 2px solid #F8FAFC; /* Equivalent to border-slate-100 */
+    background-color: #F8FAFC; 
+    border-bottom: 2px solid rgba(49, 65, 88, 0.1); 
 }
 
 li.desktopSubmenu:last-child {
@@ -20,8 +20,9 @@ li.desktopSubmenu:last-child {
 }
 
 li.desktopSubmenu:hover {
-    color: #62748E; /* Equivalent to text-slate-500 */
-    background-color: #F8FAFC; /* Equivalent to bg-slate-50 */
+    color: #F8FAFC; 
+    background-color: #314158;  
+    border-color: #314158;
 }
 
 li.desktopMenu {
