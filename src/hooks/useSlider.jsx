@@ -7,7 +7,7 @@ export const useSlider = (slideList) => {
   const intervalRef = useRef(null);
   const { isTouch } = useViewportContext();
 
-  // Create extended slides array for infinite scroll effect
+  // Extended slides for infinite scroll effect
   const extendedSlides = useMemo(() => {
     if (!slideList || slideList.length === 0) return [];
     return [
@@ -22,31 +22,29 @@ export const useSlider = (slideList) => {
   const [swipeDistance, setSwipeDistance] = useState(0);
   const touchStartRef = useRef(null);
 
-  // Updates transform of container to match current index
   const updateTranslateX = (index, withTransition = true) => {
     if (containerRef.current) {
       containerRef.current.style.transition = withTransition
-        ? "transform 300ms ease-in-out"
-        : "none";
+        ? 'transform 300ms ease-in-out'
+        : 'none';
       containerRef.current.style.transform = `translateX(-${
         containerRef.current.clientWidth * index
       }px)`;
     }
   };
 
-  // Changes current index based on slide direction or number
   const slideHandler = (slide) => {
     setIsTransitioning(true);
-    if (slide === "previous") {
+    if (slide === 'previous') {
       setCurrentIndex((prev) => prev - 1);
-    } else if (slide === "next") {
+    } else if (slide === 'next') {
       setCurrentIndex((prev) => prev + 1);
     } else {
       setCurrentIndex(slide + 1);
     }
   };
 
-  // Handle transitions and loop back when reaching clones
+  // Handle transitions and infinite looping
   useEffect(() => {
     if (!containerRef.current) return;
 
@@ -68,23 +66,24 @@ export const useSlider = (slideList) => {
     };
 
     const container = containerRef.current;
-    container.addEventListener("transitionend", handleTransitionEnd);
+    container.addEventListener('transitionend', handleTransitionEnd);
 
-    return () => container.removeEventListener("transitionend", handleTransitionEnd);
+    return () =>
+      container.removeEventListener('transitionend', handleTransitionEnd);
   }, [currentIndex, extendedSlides.length]);
 
-  // Autoplay logic to move to next slide every 5 seconds
+  // Autoplay slide advancement every 5 seconds
   useEffect(() => {
     intervalRef.current = setInterval(() => {
       if (!isTransitioning) {
-        slideHandler("next");
+        slideHandler('next');
       }
     }, 5000);
 
     return () => clearInterval(intervalRef.current);
   }, [currentIndex, isTransitioning]);
 
-  // Touch event logic for touch-based navigation on mobile
+  // Touch handlers for horizontal swipe
   useEffect(() => {
     if (!isTouch || !containerRef.current) return;
 
@@ -99,41 +98,50 @@ export const useSlider = (slideList) => {
       const deltaX = touch.clientX - touchStartRef.current.x;
       const deltaY = touch.clientY - touchStartRef.current.y;
 
-      // Detect horizontal swipe and prevent vertical scrolling
+      // Only act if horizontal swipe is dominant
       if (Math.abs(deltaX) > Math.abs(deltaY)) {
         setSwipeDistance(deltaX);
         if (e.cancelable) e.preventDefault();
-        containerRef.current?.style.setProperty("touch-action", "pan-x");
+
+        // Add horizontal scroll containment
+        containerRef.current?.style.setProperty('touch-action', 'pan-x');
+        document.body.style.overflowY = 'hidden'; // Prevent vertical scrolling
       }
     };
 
     const handleTouchEnd = () => {
-      // Trigger slide change based on swipe threshold
       if (swipeDistance > 50) {
-        slideHandler("previous");
+        slideHandler('previous');
       } else if (swipeDistance < -50) {
-        slideHandler("next");
+        slideHandler('next');
       }
-
-      // Reset touch tracking and remove touch-action style
       setSwipeDistance(0);
       touchStartRef.current = null;
-      containerRef.current?.style.removeProperty("touch-action");
+
+      // Cleanup styles after swipe ends
+      containerRef.current?.style.removeProperty('touch-action');
+      document.body.style.overflowY = 'auto';
     };
 
     const container = containerRef.current;
-    container.addEventListener("touchstart", handleTouchStart, { passive: true });
-    container.addEventListener("touchmove", handleTouchMove, { passive: false });
-    container.addEventListener("touchend", handleTouchEnd, { passive: true });
+
+    container.addEventListener('touchstart', handleTouchStart, {
+      passive: true,
+    });
+    container.addEventListener('touchmove', handleTouchMove, {
+      passive: false,
+    });
+    container.addEventListener('touchend', handleTouchEnd, { passive: true });
 
     return () => {
-      container.removeEventListener("touchstart", handleTouchStart);
-      container.removeEventListener("touchmove", handleTouchMove);
-      container.removeEventListener("touchend", handleTouchEnd);
+      container.removeEventListener('touchstart', handleTouchStart);
+      container.removeEventListener('touchmove', handleTouchMove);
+      container.removeEventListener('touchend', handleTouchEnd);
+      document.body.style.overflowY = 'auto'; // Ensure it's reset on unmount
     };
   }, [isTouch, swipeDistance]);
 
-  // Generate Slide components from extended slide list
+  // Render the slides
   const slides = useMemo(() => {
     return extendedSlides.map((slide, i) => <Slide key={i} slide={slide} />);
   }, [extendedSlides]);
