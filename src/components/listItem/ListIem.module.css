@@ -12,7 +12,7 @@ li.desktopSubmenu {
     color: #314158; /* Equivalent to text-slate-50 */
     font-weight: 500; /* Equivalent to font-light */
     background-color: #F8FAFC; 
-    border-bottom: 2px solid rgba(49, 65, 88, 0.1); 
+    border-bottom: 1px solid rgba(49, 65, 88, 0.4); 
 }
 
 li.desktopSubmenu:last-child {
