@@ -33,6 +33,10 @@
     ]
   },
   {
+    "type": "contact",
+    "href": "info@ielts7.online"
+  },
+  {
     "type": "social",
     "icons": [
       {
@@ -52,8 +56,5 @@
         "url": "https://www.youtube.com"
       }
     ]
-  },
-  {
-    "type": "connect"
   }
 ]
