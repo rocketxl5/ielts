@@ -1,28 +1,59 @@
-{
-    "information": {
-
-    },
-    "social": {
-        "icons": [
-            {
-              "icon": "Facebook",
-              "url": "https://www.facebook.com/"
-            },
-            {
-              "icon": "Instagram",
-              "url": "https://www.instagram.com"
-            },
-            {
-              "icon": "LinkedIn",
-              "url": "https://www.linkedin.com"
-            },
-            {
-              "icon": "Youtube",
-              "url": "https://www.youtube.com"
-            }
-          ]
-    },
-    "connect": {
-        
-    }
-}
+[
+  {
+    "type": "navigation",
+    "links": [
+      {
+        "type": "contact",
+        "url": "../contact"
+      },
+      {
+        "type": "about",
+        "url": "../about"
+      },
+      {
+        "type": "faq",
+        "url": "../faq"
+      },
+      {
+        "type": "terms",
+        "url": "../terms"
+      },
+      {
+        "type": "privacy",
+        "url": "../privacy"
+      },
+      {
+        "type": "careers",
+        "url": "../careers"
+      },
+      {
+        "type": "sitemap",
+        "url": "../sitemap"
+      }
+    ]
+  },
+  {
+    "type": "social",
+    "icons": [
+      {
+        "type": "facebook",
+        "url": "https://www.facebook.com/"
+      },
+      {
+        "type": "instagram",
+        "url": "https://www.instagram.com"
+      },
+      {
+        "type": "linkedin",
+        "url": "https://www.linkedin.com"
+      },
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com"
+      }
+    ]
+  },
+  {
+    "type": "connect"
+  }
+]

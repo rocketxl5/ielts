@@ -5,9 +5,9 @@ import { ReactIconBtn } from '../../components/button/reactIconBtn/ReactIconBtn'
 import { HamburgerBtn } from '../../components/button/hamburgerBtn/HamburgerBtn';
 import { TranslationBtn } from '../../components/button/translationBtn/TranslationBtn';
 import { useMergeArrays } from '../../hooks/useMergeArrays';
-const navIcon = {
+const value = {
   color: '#F1F5F9',
-  size: '30px',
+  size: '2rem',
 };
 
 export const Navbar = ({ auth, isMobile }) => {
@@ -30,13 +30,13 @@ export const Navbar = ({ auth, isMobile }) => {
         {/* Signin button */}
         {!auth && (
           <ReactIconBtn
-            icon={{ type: 'signin', value: navIcon, variant: 'headerIconBtn' }}
+            icon={{ type: 'signin', value: value, variant: 'headerIconBtn' }}
             handleClick={() => navigate('./signin')}
           />
         )}
         {/* Cart button */}
         <ReactIconBtn
-          icon={{ type: 'cart', value: navIcon, variant: 'headerIconBtn' }}
+          icon={{ type: 'cart', value: value, variant: 'headerIconBtn' }}
           handleClick={() => navigate('./cart')}
         />
         {/* Only render HamburgerBtn on mobile */}
