@@ -34,6 +34,11 @@
     ]
   },
   {
+    "type": "contact",
+    "title": "Questions or Comments",
+    "text": "Contact Us"
+  },
+  {
     "type": "social",
     "title": "Follow Us",
     "icons": [
@@ -54,10 +59,5 @@
         "title": "YouTube"
       }
     ]
-  },
-  {
-    "type": "connect",
-    "title": "Connect With Us",
-    "text": "Subscribe to our newsletter to get the latest information on upcoming events!"
   }
 ]
