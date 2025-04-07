@@ -5,7 +5,7 @@ import data from '../data/index';
 
 export const useMergeArrays = (type) => {
   const [mergedArrays, setMergedArrays] = useState(null);
-  const { translate } = useTranslationContext();
+  const { translate } = useTranslationContext();  
 
   useEffect(() => {    
     if (type) {

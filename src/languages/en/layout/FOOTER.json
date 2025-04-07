@@ -1,42 +1,63 @@
-{
-    "information": {
-        "title": "IELTS7 online",
-        "items": [
-            {
-                "text": "Contact",
-                "url": "../contact"
-            },
-            {
-                "text": "About",
-                "url": "../about"
-            },
-            {
-                "text": "FAQ",
-                "url": "../faq"
-            },
-            {
-                "text": "Terms & Conditions",
-                "url": "../terms"
-            },
-            {
-                "text": "Privacy Policy",
-                "url": "../privacy"
-            },
-            {
-                "text": "Careers",
-                "url": "../careers"
-            },
-            {
-                "text": "Site Map",
-                "url": "../map"
-            }
-        ]
-    },
-    "social": {
-        "title": "Follow Us"
-    },
-    "connect": {
-        "title": "Stay Connected",
-        "text": "Subscribe to our newsletter to get the latest information on upcoming events!"
-    }
-}
+[
+  {
+    "type": "navigation",
+    "title": "IETLS7 online",
+    "links": [
+      {
+        "type": "contact",
+        "text": "Contact"
+      },
+      {
+        "type": "about",
+        "text": "About"
+      },
+      {
+        "type": "faq",
+        "text": "FAQ"
+      },
+      {
+        "type": "terms",
+        "text": "Terms & Conditions"
+      },
+      {
+        "type": "privacy",
+        "text": "Privacy Policy"
+      },
+      {
+        "type": "careers",
+        "text": "Careers"
+      },
+      {
+        "type": "sitemap",
+        "text": "Site Map"
+      }
+    ]
+  },
+  {
+    "type": "social",
+    "title": "Follow Us",
+    "icons": [
+      {
+        "type": "facebook",
+        "title": "Facebook"
+      },
+      {
+        "type": "instagram",
+        "title": "Instagram"
+      },
+      {
+        "type": "linkedin",
+        "title": "LinkedIn"
+      },
+      {
+        "type": "youtube",
+        "title": "YouTube"
+      }
+    ]
+  },
+  {
+    "type": "connect",
+    "title": "Connect With Us",
+    "text": "Subscribe to our newsletter to get the latest information on upcoming events!"
+  }
+]
