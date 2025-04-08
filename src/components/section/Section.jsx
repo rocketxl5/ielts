@@ -3,8 +3,6 @@ import { Title } from '../Title';
 import { ReactIconBtn } from '../button/reactIconBtn/ReactIconBtn';
 
 export const Section = ({ section }) => {
-  console.log(section);
-
   const { title, type, text = '', links, href, icons } = section;
   const navigate = useNavigate();
   const value = {

@@ -1,7 +1,8 @@
-{
-  "information": {
-    "title": "IELTS7 online",
-    "items": [
+[
+  {
+    "type": "navigation",
+    "title": "IETLS7 online",
+    "links": [
       {
         "text": "聯絡我們",
         "url": "../contact"
@@ -32,11 +33,31 @@
       }
     ]
   },
-  "social": {
-    "title": "關注我們"
+  {
+    "type": "contact",
+    "title": "有問題或意見嗎？",
+    "text": "聯絡我們"
   },
-  "connect": {
-    "title": "保持聯繫",
-    "text": "訂閱我們的電子報，獲取最新活動資訊！"
+  {
+    "type": "social",
+    "title": "關注我們",
+    "icons": [
+      {
+        "type": "facebook",
+        "title": "Facebook"
+      },
+      {
+        "type": "instagram",
+        "title": "Instagram"
+      },
+      {
+        "type": "linkedin",
+        "title": "LinkedIn"
+      },
+      {
+        "type": "youtube",
+        "title": "YouTube"
+      }
+    ]
   }
-}
+]
