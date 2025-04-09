@@ -29,7 +29,7 @@
     "button": {
       "variant": "primaryBtn",
       "name": "trial",
-      "url": "./tests"
+      "url": "./mocktests"
     }
   },
   {

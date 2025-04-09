@@ -5,13 +5,13 @@ import { useViewportContext } from '../../contexts/hooks/useViewportContext';
 import { useSlider } from '../../hooks/useSlider';
 import styles from './Carousel.module.css';
 
-export const Carousel = ({ slideList }) => {
+export const Carousel = ({ slideList, variant = 'hero' }) => {
   const { isMobile } = useViewportContext();
-  const { containerRef, currentIndex, slideHandler, slides } =
+  const { slides, currentIndex, slideHandler, containerRef, isTransitioning } =
     useSlider(slideList);
 
   return (
-    <section className={styles.carousel} aria-roledescription="carousel">
+    <section className={styles[variant]}>
       {/* Slide Container */}
       <div ref={containerRef} className={styles.slider}>
         {slides}
@@ -22,6 +22,7 @@ export const Carousel = ({ slideList }) => {
           count={slideList.length}
           currentIndex={currentIndex}
           slideHandler={slideHandler}
+          disabled={isTransitioning}
         />
       )}
       {/* Navigation Arrows on wide screen */}

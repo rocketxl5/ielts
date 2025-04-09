@@ -1,126 +1,110 @@
-{
-    "type": "course",
+[
+  {
+    "type": "courses",
     "title": "課程",
     "cards": [
-        {
-            "header": {
-                "title": "基礎文法"
-            },
-            "body": {
-                "text": [
-                    "核心文法",
-                    "無限次觀看影片課程",
-                    "數百道練習題",
-                    "最終測驗",
-                    "702 點數 / 月"
-                ]
-            },
-            "footer": {
-                "buttons": [
-                    "trial",
-                    "cart"
-                ]
-            }
+      {
+        "header": {
+          "title": "基礎文法"
         },
-        {
-            "header": {
-                "title": "進階文法"
-            },
-            "body": {
-                "text": [
-                    "IELTS 考試複習",
-                    "無限次觀看影片課程",
-                    "2000 個 IELTS 必備單字",
-                    "最終測驗",
-                    "702 點數 / 月"
-                ]
-            },
-            "footer": {
-                "buttons": [
-                    "trial",
-                    "cart"
-                ]
-            }
+        "body": {
+          "text": [
+            "核心文法",
+            "無限次觀看影片課程",
+            "數百道練習題",
+            "最終測驗",
+            "702 點數 / 月"
+          ]
         },
-        {
-            "header": {
-                "title": "基礎 IELTS"
-            },
-            "body": {
-                "text": [
-                    "IELTS 考試複習",
-                    "無限次觀看影片課程",
-                    "2000 個 IELTS 必備單字",
-                    "最終測驗",
-                    "702 點數 / 月"
-                ]
-            },
-            "footer": {
-                "buttons": [
-                    "trial",
-                    "cart"
-                ]
-            }
-        },
-        {
-            "header": {
-                "title": "進階 IELTS"
-            },
-            "body": {
-                "text": [
-                    "IELTS 考試複習",
-                    "無限次觀看影片課程",
-                    "數百道練習題",
-                    "最終測驗",
-                    "702 點數 / 月"
-                ]
-            },
-            "footer": {
-                "buttons": [
-                    "trial",
-                    "cart"
-                ]
-            }
-        },
-        {
-            "header": {
-                "title": "口說評分"
-            },
-            "body": {
-                "text": [
-                    "口說練習",
-                    "口說交流派對",
-                    "教師輔導",
-                    "個人化回饋",
-                    "176 點數 / 測驗"
-                ]
-            },
-            "footer": {
-                "buttons": [
-                    "cart",
-                    "more"
-                ]
-            }
-        },
-        {
-            "header": {
-                "title": "作文評分"
-            },
-            "body": {
-                "text": [
-                    "IELTS 作文最佳範例",
-                    "評分作文",
-                    "教師輔導",
-                    "個人化回饋",
-                    "176 點數 / 測驗"
-                ]
-            },
-            "footer": {
-               "buttons": [
-                    "cart",
-                    "more"
-                ]
-            }
+        "footer": {
+          "buttons": ["trial", "cart"]
         }
+      },
+      {
+        "header": {
+          "title": "進階文法"
+        },
+        "body": {
+          "text": [
+            "IELTS 考試複習",
+            "無限次觀看影片課程",
+            "2000 個 IELTS 必備單字",
+            "最終測驗",
+            "702 點數 / 月"
+          ]
+        },
+        "footer": {
+          "buttons": ["trial", "cart"]
+        }
+      },
+      {
+        "header": {
+          "title": "基礎 IELTS"
+        },
+        "body": {
+          "text": [
+            "IELTS 考試複習",
+            "無限次觀看影片課程",
+            "2000 個 IELTS 必備單字",
+            "最終測驗",
+            "702 點數 / 月"
+          ]
+        },
+        "footer": {
+          "buttons": ["trial", "cart"]
+        }
+      },
+      {
+        "header": {
+          "title": "進階 IELTS"
+        },
+        "body": {
+          "text": [
+            "IELTS 考試複習",
+            "無限次觀看影片課程",
+            "數百道練習題",
+            "最終測驗",
+            "702 點數 / 月"
+          ]
+        },
+        "footer": {
+          "buttons": ["trial", "cart"]
+        }
+      },
+      {
+        "header": {
+          "title": "口說評分"
+        },
+        "body": {
+          "text": [
+            "口說練習",
+            "口說交流派對",
+            "教師輔導",
+            "個人化回饋",
+            "176 點數 / 測驗"
+          ]
+        },
+        "footer": {
+          "buttons": ["cart", "more"]
+        }
+      },
+      {
+        "header": {
+          "title": "作文評分"
+        },
+        "body": {
+          "text": [
+            "IELTS 作文最佳範例",
+            "評分作文",
+            "教師輔導",
+            "個人化回饋",
+            "176 點數 / 測驗"
+          ]
+        },
+        "footer": {
+          "buttons": ["cart", "more"]
+        }
+      }
     ]
-}
+  }
+]

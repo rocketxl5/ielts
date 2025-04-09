@@ -12,17 +12,18 @@ const value = {
 
 export const Navbar = ({ auth, isMobile }) => {
   const navigate = useNavigate();
-  const { mergedArrays } = useMergeArrays(!auth ? 'publicNav' : 'authNav');
+  const menuOptions = useMergeArrays('publicNav');
+
   return (
     <div className="flex gap-8 h-full">
       {/* Ensure the menu expands properly on mobile */}
       <nav
         className={isMobile ? 'absolute top-14 h-0 w-0 z-10 sm:w-1/2' : 'flex'}
       >
-        {isMobile && mergedArrays ? (
-          <MobileMenu options={mergedArrays} />
+        {isMobile ? (
+          <MobileMenu options={menuOptions} />
         ) : (
-          <DesktopMenu options={mergedArrays} />
+          <DesktopMenu options={menuOptions} />
         )}
       </nav>
       <div className="grid grid-cols-[48px_48px_48px_48px] justify-items-center items-center h-full lg:grid-cols-[56px_56px_56px]">
