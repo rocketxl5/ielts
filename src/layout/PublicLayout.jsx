@@ -4,12 +4,13 @@ import { Footer } from './components/Footer';
 import { useMergeArrays } from '../hooks/useMergeArrays';
 
 export const PublicLayout = () => {
-  const { mergedArrays } = useMergeArrays('footer');
+  const footerSections = useMergeArrays('footer');
+
   return (
     <div className="flex flex-col h-full min-h-screen">
       <Header />
       <Outlet />
-      <Footer sections={mergedArrays} />
+      <Footer sections={footerSections} />
     </div>
   );
 };

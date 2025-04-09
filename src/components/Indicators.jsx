@@ -1,21 +1,24 @@
-import { ReactIconBtn } from './button/reactIconBtn/ReactIconBtn';
-
-export const Indicators = ({ count, currentIndex, slideHandler }) => {
+// import { ReactIconBtn } from './button/reactIconBtn/ReactIconBtn';
+import { Button } from './button/Button';
+import { Icon } from './icon/Icon';
+export const Indicators = ({ count, currentIndex, slideHandler, disabled }) => {
   return (
     <div className="absolute bottom-8 left-0 right-0 flex gap-4 mx-auto w-fit">
       {[...Array(count).keys()].map((_, i) => (
-        <ReactIconBtn
+        <Button
           key={i}
-          icon={{
-            type: 'indicator',
-            value: {
+          variant="headerIconBtn"
+          disabled={disabled}
+          handleClick={() => slideHandler(parseInt(i))}
+        >
+          <Icon
+            type="indicator"
+            value={{
               size: '1.5rem',
               color: currentIndex === i + 1 ? '#0080c8' : '#e2e8f0',
-            },
-            variant: 'headerIconBtn',
-          }}
-          handleClick={() => slideHandler(parseInt(i))}
-        />
+            }}
+          />
+        </Button>
       ))}
     </div>
   );
