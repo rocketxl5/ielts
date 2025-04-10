@@ -7,7 +7,7 @@ import { useViewportContext } from '../../contexts/hooks/useViewportContext';
 export const Scroller = ({ cardList }) => {
   const { containerRef, currentIndex, slideHandler, isTransitioning, cards } =
     useScroller(cardList);
-  const { isDesktop } = useViewportContext();
+  const { isTouch } = useViewportContext();
   return (
     <section className="relative grid [grid-auto-columns:100%] [grid-auto-flow:column] snap-x snap-mandatory overscroll-contain overflow-x-hidden [scrollbar-width:none]">
       <div
@@ -28,7 +28,7 @@ export const Scroller = ({ cardList }) => {
       )}
 
       {/* Navigation Arrows */}
-      {isDesktop && (
+      {!isTouch && (
         <Arrows
           options={['next', 'previous']}
           slideHandler={slideHandler} // Reused slideHandler

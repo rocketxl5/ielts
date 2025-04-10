@@ -11,16 +11,18 @@ export const ViewportProvider = ({ children }) => {
 
   useEffect(() => {
     // Detect if the device supports touch events
-    const regex =
-      /Mobi|Android|webOS|iPhone|iPad|iPod|BlackBerry|IEMobile|Opera Mini/;
-    setIsTouch(regex.test(navigator.userAgent));
+   
 
     const handleResize = () => {
       const width = window.innerWidth;
       // Update breakpoint states
-      setIsMobile(width <= 1024);
-      setIsPhone(width <= 640);
-      setIsTablet(width > 640 && width <= 1024);
+      setIsTouch(
+        ('ontouchstart' in window || navigator.maxTouchPoints > 0) &&
+          width <= 1024
+      );
+      setIsMobile(width < 1024);
+      setIsPhone(width < 640);
+      setIsTablet(width >= 640 && width < 1024);
       setIsDesktop(width > 1024);
       setViewportWidth(width);
     };

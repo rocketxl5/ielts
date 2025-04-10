@@ -6,11 +6,9 @@ import { useSlider } from '../../hooks/useSlider';
 import styles from './Carousel.module.css';
 
 export const Carousel = ({ slideList }) => {
-  const { isTouch, isDesktop } = useViewportContext();
+  const { isTouch } = useViewportContext();
   const { slides, currentIndex, slideHandler, containerRef, isTransitioning } =
     useSlider(slideList);
-  console.log(isTouch);
-
   return (
     <section className={styles.carousel}>
       <div ref={containerRef} className={styles.slider}>
@@ -27,7 +25,7 @@ export const Carousel = ({ slideList }) => {
         />
       )}
       {/* Navigation Arrows on wide screen */}
-      {isDesktop && (
+      {!isTouch && (
         <Arrows options={['next', 'previous']} slideHandler={slideHandler} />
       )}
     </section>
