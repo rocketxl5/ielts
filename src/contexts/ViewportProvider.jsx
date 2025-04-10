@@ -20,7 +20,7 @@ export const ViewportProvider = ({ children }) => {
   }, []);
 
   useEffect(() => {
-    if (viewportWidth <= 1024) {
+    if (viewportWidth < 1024) {
       setIsMobile(true);
     } else {
       setIsMobile(false);

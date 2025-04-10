@@ -1,12 +1,16 @@
-.hero {
+.carousel {
     position: relative;
     display: grid;
     grid-auto-columns: 100%;
     grid-auto-flow: column;
-    scroll-snap-type: inline mandatory; /* Ensures slides snap into place */
+    scroll-snap-type: x mandatory; /* Ensures slides snap into place */
     overscroll-behavior-inline: contain; /* Prevents scroll chaining */
-    overflow: hidden;
+    overflow-x: hidden;
     scrollbar-width: none;
+}
+
+.carousel::-webkit-scrollbar {
+  display: none; /* Hide scrollbar in webkit browsers */
 }
 
 .slider {
@@ -15,4 +19,6 @@
     height: 100%;
     transition: transform 300ms ease-in-out;
 }
+
+
 

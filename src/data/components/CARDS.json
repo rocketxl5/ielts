@@ -1,0 +1,137 @@
+{
+  "courses": [
+    {
+      "header": {
+        "image": {
+          "src": "https://storage.ieltstaipei.com/public/images/home/product-course-grammar-beginner.png?t=4e99648",
+          "alt": "IELTS beginners grammar course image"
+        },
+        "link": "./courses/grammar-basics"
+      },
+      "body": {
+        "icons": ["grammar", "video", "exercise", "quiz", "price"]
+      },
+      "footer": {
+        "buttons": {
+          "trial": {
+            "url": "https://www.ielts7.online/main/10"
+          },
+          "cart": {
+            "product": "grammar_basics_id"
+          }
+        }
+      }
+    },
+    {
+      "header": {
+        "image": {
+          "src": "https://storage.ieltstaipei.com/public/images/home/product-course-grammar-advanced.png?t=4e99648",
+          "alt": "IELTS advanced grammar course image"
+        },
+        "link": "./courses/grammar-advanced"
+      },
+      "body": {
+        "icons": ["exam", "video", "words", "quiz", "price"]
+      },
+      "footer": {
+        "buttons": {
+          "trial": {
+            "url": "https://www.ielts7.online/main/11"
+          },
+          "cart": {
+            "product": "grammar_advanced_id"
+          }
+        }
+      }
+    },
+    {
+      "header": {
+        "image": {
+          "src": "https://storage.ieltstaipei.com/public/images/home/product-course-ielts-beginner.png?t=4e99648",
+          "alt": "IELTS beginners course image"
+        },
+        "link": "./courses/ielts-beginner"
+      },
+      "body": {
+        "icons": ["exam", "video", "words", "quiz", "price"]
+      },
+      "footer": {
+        "buttons": {
+          "trial": {
+            "url": "https://www.ielts7.online/main/1"
+          },
+          "cart": {
+            "product": "ielts_beginner_id"
+          }
+        }
+      }
+    },
+    {
+      "header": {
+        "image": {
+          "src": "https://storage.ieltstaipei.com/public/images/home/product-course-ielts-advanced.png?t=4e99648",
+          "alt": "IELTS advanced course image"
+        },
+        "link": "./courses/ielts-advanced"
+      },
+      "body": {
+        "icons": ["exam", "video", "exercise", "quiz", "price"]
+      },
+      "footer": {
+        "buttons": {
+          "trial": {
+            "url": "https://www.ielts7.online/main/2"
+          },
+          "cart": {
+            "product": "ielts_advanced_id"
+          }
+        }
+      }
+    },
+    {
+      "header": {
+        "image": {
+          "src": "https://storage.ieltstaipei.com/public/images/home/products_IELTS_scored_speaking.png?t=4e99648",
+          "alt": "IELTS scored speaking course image"
+        },
+        "link": "./courses/ielts-speaking"
+      },
+      "body": {
+        "icons": ["speak", "group", "help", "feedback", "price"]
+      },
+      "footer": {
+        "buttons": {
+          "cart": {
+            "product": "ielts_speaking_id"
+          }
+        }
+      }
+    },
+    {
+      "header": {
+        "image": {
+          "src": "https://storage.ieltstaipei.com/public/images/home/products_IELTS_scored_essay.png?t=4e99648",
+          "alt": "IELTS scored essay course image"
+        },
+        "link": "./courses/ielts-essay"
+      },
+      "body": {
+        "icons": ["check", "score_fill", "help", "feedback", "price"]
+      },
+      "footer": {
+        "buttons": {
+          "cart": {
+            "product": "ielts_essay_id"
+          }
+        }
+      }
+    }
+  ],
+  "mocktests": [
+    { "header": { "title": "MockTests" }, "body": {}, "footer": {} }
+  ],
+  "teachers": [{ "header": { "title": "Teachers" }, "body": {}, "footer": {} }],
+  "testimonials": [
+    { "header": { "title": "Testimonials" }, "body": {}, "footer": {} }
+  ]
+}
