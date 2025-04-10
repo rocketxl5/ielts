@@ -33,6 +33,8 @@ export const TranslationProvider = ({ children }) => {
   // based on the selected language
   const translate = (properties) => {
     return properties.split('.').reduce((acc, prop) => {
+      if (acc === undefined || acc === null) return undefined;
+      if (Array.isArray(acc)) return acc[parseInt(prop, 10)];
       return acc[prop];
     }, translations[language]);
   };

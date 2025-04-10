@@ -1,10 +1,12 @@
-import collections from './components/collections/index'
+import hero from './components/HERO.json'
+import cards from './components/CARDS.json'
 import entities from './components/entities/index'
 import layout from './layout/index'
 import pages from './pages/index'
 
 const DATA = {
-    ...collections,
+    hero,
+    cards,
     ...entities,
     ...layout,
     ...pages,

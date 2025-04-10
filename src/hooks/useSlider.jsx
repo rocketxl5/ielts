@@ -1,26 +1,37 @@
 import { useRef, useEffect, useState, useMemo } from "react";
 import { Slide } from "../components/slide/Slide";
-import { useViewportContext } from "../contexts/hooks/useViewportContext";
+import { useViewportContext } from '../contexts/hooks/useViewportContext';
 
 export const useSlider = (slideList) => {
   const containerRef = useRef(null);
   const intervalRef = useRef(null);
+  const touchStartRef = useRef(null);
+  const [currentIndex, setCurrentIndex] = useState(1);
+  const [isTransitioning, setIsTransitioning] = useState(false);
+  const [swipeDistance, setSwipeDistance] = useState(0);
   const { isTouch } = useViewportContext();
+
+  const slideHandler = (slide) => {
+    setIsTransitioning(true);
+
+    if (slide === 'previous') {
+      setCurrentIndex((prev) => prev - 1);
+    } else if (slide === 'next') {
+      setCurrentIndex((prev) => prev + 1);
+    } else {
+      setCurrentIndex(slide + 1);
+    }
+  };
 
   // Extended slides for infinite scroll effect
   const extendedSlides = useMemo(() => {
-    if (!slideList || slideList.length === 0) return [];
+    if (!slideList || slideList.length <= 1) return slideList;
     return [
       slideList[slideList.length - 1], // Clone last slide at start
       ...slideList,
       slideList[0], // Clone first slide at end
     ];
   }, [slideList]);
-
-  const [currentIndex, setCurrentIndex] = useState(1);
-  const [isTransitioning, setIsTransitioning] = useState(true);
-  const [swipeDistance, setSwipeDistance] = useState(0);
-  const touchStartRef = useRef(null);
 
   const updateTranslateX = (index, withTransition = true) => {
     if (containerRef.current) {
@@ -30,17 +41,6 @@ export const useSlider = (slideList) => {
       containerRef.current.style.transform = `translateX(-${
         containerRef.current.clientWidth * index
       }px)`;
-    }
-  };
-
-  const slideHandler = (slide) => {
-    setIsTransitioning(true);
-    if (slide === 'previous') {
-      setCurrentIndex((prev) => prev - 1);
-    } else if (slide === 'next') {
-      setCurrentIndex((prev) => prev + 1);
-    } else {
-      setCurrentIndex(slide + 1);
     }
   };
 
