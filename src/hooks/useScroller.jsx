@@ -97,8 +97,6 @@ export const useScroller = (cardList) => {
     };
 
     const handleTouchMove = (e) => {
-      console.log(swipeDistance);
-
       if (!touchStartRef.current) return;
       const touch = e.touches[0];
       const deltaX = touch.clientX - touchStartRef.current.x;
