@@ -10,26 +10,21 @@ export const ViewportProvider = ({ children }) => {
   const [viewportWidth, setViewportWidth] = useState(window.innerWidth);
 
   useEffect(() => {
-    // Detect if the device supports touch events
-   
-
+    setIsTouch('ontouchstart' in window || navigator.maxTouchPoints > 0);
     const handleResize = () => {
-      const width = window.innerWidth;
-      // Update breakpoint states
-      setIsTouch(
-        ('ontouchstart' in window || navigator.maxTouchPoints > 0) &&
-          width <= 1024
-      );
-      setIsMobile(width < 1024);
-      setIsPhone(width < 640);
-      setIsTablet(width >= 640 && width < 1024);
-      setIsDesktop(width > 1024);
-      setViewportWidth(width);
+      setViewportWidth(window.innerWidth);
     };
     window.addEventListener('resize', handleResize);
 
     return () => window.removeEventListener('resize', handleResize);
   }, []);
+
+  useEffect(() => {
+    setIsMobile(viewportWidth < 1024);
+    setIsPhone(viewportWidth < 640);
+    setIsTablet(viewportWidth >= 640 && viewportWidth < 1024);
+    setIsDesktop(viewportWidth > 1024);
+  }, [viewportWidth]);
 
   return (
     <ViewportContext.Provider
