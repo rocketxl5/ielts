@@ -9,7 +9,9 @@ export const useScroller = (cardList) => {
   const [currentIndex, setCurrentIndex] = useState(1);
   const [swipeDistance, setSwipeDistance] = useState(0);
   const [isTransitioning, setIsTransitioning] = useState(false);
-  const { isTouch } = useViewportContext();
+  const [cardWidth, setCardWidth] = useState(0);
+  const { isTouch, isPhone, isTablet, isDesktop, viewportWidth } =
+    useViewportContext();
 
   // Infinite looping logic and slide handling
   const slideHandler = (slide) => {
@@ -40,10 +42,22 @@ export const useScroller = (cardList) => {
         ? 'transform 300ms ease-in-out'
         : 'none';
       containerRef.current.style.transform = `translateX(-${
-        containerRef.current.clientWidth * index
+        cardWidth * index
       }px)`;
     }
   };
+
+  useEffect(() => {
+    if (containerRef.current) {
+      if (isPhone) {
+        setCardWidth(containerRef.current.clientWidth); // 100% width
+      } else if (isTablet) {
+        setCardWidth(containerRef.current.clientWidth / 2); // sm:w-1/2
+      } else if (isDesktop) {
+        setCardWidth(containerRef.current.clientWidth / 3); // lg:w-1/3
+      }
+    }
+  }, [isPhone, isTablet, isDesktop, viewportWidth]);
 
   // Handle transitions and infinite looping
   useEffect(() => {
@@ -139,6 +153,7 @@ export const useScroller = (cardList) => {
   }, [extendedCards]);
 
   return {
+    cardWidth,
     containerRef,
     currentIndex,
     slideHandler,
