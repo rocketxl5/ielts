@@ -10,6 +10,7 @@ export const useScroller = (cardList) => {
   const [swipeDistance, setSwipeDistance] = useState(0);
   const [isTransitioning, setIsTransitioning] = useState(false);
   const [cardWidth, setCardWidth] = useState(0);
+  const [cloneCount, setCloneCount] = useState(1);
   const { isTouch, isPhone, isTablet, isDesktop, viewportWidth } =
     useViewportContext();
 
@@ -29,12 +30,12 @@ export const useScroller = (cardList) => {
   // Extended slides for infinite scroll effect
   const extendedCards = useMemo(() => {
     if (!cardList || cardList.length <= 1) return cardList;
-    return [
-      cardList[cardList.length - 1], // Clone last slide at start
-      ...cardList,
-      cardList[0], // Clone first slide at end
-    ];
-  }, [cardList]);
+
+    const headClones = cardList.slice(-cloneCount);
+    const tailClones = cardList.slice(0, cloneCount);
+
+    return [...headClones, ...cardList, ...tailClones];
+  }, [cardList, cloneCount]);
 
   const updateTranslateX = (index, withTransition = true) => {
     if (containerRef.current) {
@@ -51,10 +52,13 @@ export const useScroller = (cardList) => {
     if (containerRef.current) {
       if (isPhone) {
         setCardWidth(containerRef.current.clientWidth); // 100% width
+        setCloneCount(1);
       } else if (isTablet) {
         setCardWidth(containerRef.current.clientWidth / 2); // sm:w-1/2
+        setCloneCount(2);
       } else if (isDesktop) {
         setCardWidth(containerRef.current.clientWidth / 3); // lg:w-1/3
+        setCloneCount(3);
       }
     }
   }, [isPhone, isTablet, isDesktop, viewportWidth]);
@@ -64,18 +68,21 @@ export const useScroller = (cardList) => {
     if (!containerRef.current) return;
 
     updateTranslateX(currentIndex, isTransitioning);
-
     const handleTransitionEnd = () => {
       setIsTransitioning(false);
+
       if (currentIndex === 0) {
+        // Jump to the real content at the end
         setTimeout(() => {
-          setCurrentIndex(extendedCards.length - 2);
-          updateTranslateX(extendedCards.length - 2, false);
+          const lastRealIndex = extendedCards.length - cloneCount * 2;
+          setCurrentIndex(lastRealIndex);
+          updateTranslateX(lastRealIndex, false);
         }, 50);
-      } else if (currentIndex === extendedCards.length - 1) {
+      } else if (currentIndex === extendedCards.length - cloneCount) {
+        // Jump back to the beginning
         setTimeout(() => {
-          setCurrentIndex(1);
-          updateTranslateX(1, false);
+          setCurrentIndex(cloneCount);
+          updateTranslateX(cloneCount, false);
         }, 50);
       }
     };
@@ -108,6 +115,7 @@ export const useScroller = (cardList) => {
         if (e.cancelable) e.preventDefault();
 
         // Add horizontal scroll containment
+        if (e.cancelable) e.preventDefault();
         containerRef.current?.style.setProperty('touch-action', 'pan-x');
         document.body.style.overflowY = 'hidden'; // Prevent vertical scrolling
       }
