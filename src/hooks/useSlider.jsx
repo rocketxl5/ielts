@@ -7,7 +7,7 @@ export const useSlider = (slideList) => {
   const intervalRef = useRef(null);
   const touchStartRef = useRef(null);
   const [currentSlide, setCurrentSlide] = useState(1);
-  const [indicators, setIndicators] = useState(null);
+  const [indicators, setIndicators] = useState([0]);
   const [isTransitioning, setIsTransitioning] = useState(false);
   const [swipeDistance, setSwipeDistance] = useState(0);
   const { isTouch } = useViewportContext();
