@@ -6,12 +6,12 @@ export const useScroller = (cardList) => {
   const containerRef = useRef(null);
   const touchStartRef = useRef(null);
 
-  const [currentIndex, setCurrentIndex] = useState(1);
-  const [swipeDistance, setSwipeDistance] = useState(0);
-  const [isTransitioning, setIsTransitioning] = useState(false);
-  const [indicators, setIndicators] = useState([0]);
   const [cardWidth, setCardWidth] = useState(0);
-  const [cloneCount, setCloneCount] = useState(1);
+  const [cloneCount, setCloneCount] = useState(null);
+  const [currentIndex, setCurrentIndex] = useState(null);
+  const [indicators, setIndicators] = useState([]);
+  const [isTransitioning, setIsTransitioning] = useState(false);
+  const [swipeDistance, setSwipeDistance] = useState(0);
   const { isTouch, isPhone, isTablet, isDesktop, viewportWidth } =
     useViewportContext();
 
@@ -50,34 +50,48 @@ export const useScroller = (cardList) => {
   };
 
   useEffect(() => {
-    if (containerRef.current) {
-      if (isPhone) {
-        setCardWidth(containerRef.current.clientWidth); // 100% width
-        setCloneCount(1);
-      } else if (isTablet) {
-        setCardWidth(containerRef.current.clientWidth / 2); // sm:w-1/2
-        setCloneCount(2);
-      } else if (isDesktop) {
-        setCardWidth(containerRef.current.clientWidth / 3); // lg:w-1/3
-        setCloneCount(3);
-      }
+    if (!containerRef.current) return;
+
+    let newCloneCount = 1;
+    let newCardWidth = containerRef.current.clientWidth;
+
+    if (isTablet) {
+      newCloneCount = 2;
+      newCardWidth = newCardWidth / 2;
+    } else if (isDesktop) {
+      newCloneCount = 3;
+      newCardWidth = newCardWidth / 3;
     }
+
+    setCardWidth(newCardWidth);
+    setCloneCount(newCloneCount);
   }, [isPhone, isTablet, isDesktop, viewportWidth]);
 
   useEffect(() => {
-    if (!cardList || cardList.length <= 1) {
-      setIndicators([0]);
-      return;
+    if (cloneCount != null && cardList?.length > 1) {
+      setCurrentIndex(cloneCount); // Start at first real card
+      const initialIndexes = Array.from({ length: cloneCount }, (_, i) => i);
+      setIndicators(initialIndexes);
     }
+  }, [cardList, cloneCount]);
+
+  useEffect(() => {
+    if (
+      currentIndex == null ||
+      !cardList ||
+      cardList.length <= 1 ||
+      cloneCount == null
+    )
+      return;
 
     const realStartIndex =
       (currentIndex - cloneCount + cardList.length) % cardList.length;
 
-    const newIndexes = Array.from({ length: cloneCount }, (_, i) => {
+    const indexes = Array.from({ length: cloneCount }, (_, i) => {
       return (realStartIndex + i) % cardList.length;
     });
 
-    setIndicators(newIndexes);
+    setIndicators(indexes);
   }, [currentIndex, cardList, cloneCount]);
 
   // Handle transitions and infinite looping

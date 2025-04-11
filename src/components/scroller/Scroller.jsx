@@ -8,8 +8,6 @@ export const Scroller = ({ cardList }) => {
   const { containerRef, indicators, slideHandler, isTransitioning, cards } =
     useScroller(cardList);
   const { isDesktop, isTouch } = useViewportContext();
-  console.log(indicators);
-
   return (
     <section className="relative grid [grid-auto-columns:100%] [grid-auto-flow:column] snap-x snap-mandatory overscroll-contain overflow-x-hidden [scrollbar-width:none]">
       <div
