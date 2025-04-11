@@ -6,13 +6,25 @@ export const useScroller = (cardList) => {
   const containerRef = useRef(null);
   const touchStartRef = useRef(null);
 
-  const [currentIndex, setCurrentIndex] = useState(1);
-  const [swipeDistance, setSwipeDistance] = useState(0);
-  const [isTransitioning, setIsTransitioning] = useState(false);
   const [cardWidth, setCardWidth] = useState(0);
   const [cloneCount, setCloneCount] = useState(1);
+  const [currentIndex, setCurrentIndex] = useState(1);
+  const [currentLogicalIndexes, setCurrentLogicalIndexes] = useState([]);
+  const [isTransitioning, setIsTransitioning] = useState(false);
+  const [swipeDistance, setSwipeDistance] = useState(0);
   const { isTouch, isPhone, isTablet, isDesktop, viewportWidth } =
     useViewportContext();
+
+  const calculateLogicalIndexes = (index) => {
+    if (!cardList || cardList.length <= 1) return [0];
+
+    const realStartIndex =
+      (index - cloneCount + cardList.length) % cardList.length;
+
+    return Array.from({ length: cloneCount }, (_, i) => {
+      return (realStartIndex + i) % cardList.length;
+    });
+  };
 
   // Infinite looping logic and slide handling
   const slideHandler = (slide) => {
@@ -63,6 +75,10 @@ export const useScroller = (cardList) => {
     }
   }, [isPhone, isTablet, isDesktop, viewportWidth]);
 
+  useEffect(() => {
+    setCurrentLogicalIndexes(calculateLogicalIndexes(currentIndex));
+  }, [currentIndex, cloneCount]);
+
   // Handle transitions and infinite looping
   useEffect(() => {
     if (!containerRef.current) return;
@@ -77,12 +93,14 @@ export const useScroller = (cardList) => {
           const lastRealIndex = extendedCards.length - cloneCount * 2;
           setCurrentIndex(lastRealIndex);
           updateTranslateX(lastRealIndex, false);
+          setCurrentLogicalIndexes(calculateLogicalIndexes(lastRealIndex));
         }, 50);
       } else if (currentIndex === extendedCards.length - cloneCount) {
         // Jump back to the beginning
         setTimeout(() => {
           setCurrentIndex(cloneCount);
           updateTranslateX(cloneCount, false);
+          setCurrentLogicalIndexes(calculateLogicalIndexes(cloneCount));
         }, 50);
       }
     };
@@ -162,6 +180,7 @@ export const useScroller = (cardList) => {
     cardWidth,
     containerRef,
     currentIndex,
+    currentLogicalIndexes,
     slideHandler,
     isTransitioning,
     cards,

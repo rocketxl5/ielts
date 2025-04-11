@@ -2,6 +2,8 @@
 import { Button } from './button/Button';
 import { Icon } from './icon/Icon';
 export const Indicators = ({ count, currentIndex, slideHandler, disabled }) => {
+  console.log(currentIndex);
+  
   return (
     <div className="absolute bottom-8 left-0 right-0 flex gap-4 mx-auto w-fit">
       {[...Array(count).keys()].map((_, i) => (
