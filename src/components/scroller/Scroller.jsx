@@ -5,9 +5,11 @@ import { useViewportContext } from '../../contexts/hooks/useViewportContext';
 // import styles from './Scroller.module.css';
 
 export const Scroller = ({ cardList }) => {
-  const { containerRef, currentIndex, slideHandler, isTransitioning, cards } =
+  const { containerRef, indicators, slideHandler, isTransitioning, cards } =
     useScroller(cardList);
   const { isDesktop, isTouch } = useViewportContext();
+  console.log(indicators);
+
   return (
     <section className="relative grid [grid-auto-columns:100%] [grid-auto-flow:column] snap-x snap-mandatory overscroll-contain overflow-x-hidden [scrollbar-width:none]">
       <div
@@ -21,7 +23,7 @@ export const Scroller = ({ cardList }) => {
       {cardList && (
         <Indicators
           count={cardList.length}
-          currentIndex={currentIndex}
+          indicators={indicators}
           slideHandler={slideHandler} // Reused slideHandler
           disabled={isTransitioning}
         />

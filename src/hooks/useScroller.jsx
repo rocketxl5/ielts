@@ -9,6 +9,7 @@ export const useScroller = (cardList) => {
   const [currentIndex, setCurrentIndex] = useState(1);
   const [swipeDistance, setSwipeDistance] = useState(0);
   const [isTransitioning, setIsTransitioning] = useState(false);
+  const [indicators, setIndicators] = useState([0]);
   const [cardWidth, setCardWidth] = useState(0);
   const [cloneCount, setCloneCount] = useState(1);
   const { isTouch, isPhone, isTablet, isDesktop, viewportWidth } =
@@ -62,6 +63,22 @@ export const useScroller = (cardList) => {
       }
     }
   }, [isPhone, isTablet, isDesktop, viewportWidth]);
+
+  useEffect(() => {
+    if (!cardList || cardList.length <= 1) {
+      setIndicators([0]);
+      return;
+    }
+
+    const realStartIndex =
+      (currentIndex - cloneCount + cardList.length) % cardList.length;
+
+    const newIndexes = Array.from({ length: cloneCount }, (_, i) => {
+      return (realStartIndex + i) % cardList.length;
+    });
+
+    setIndicators(newIndexes);
+  }, [currentIndex, cardList, cloneCount]);
 
   // Handle transitions and infinite looping
   useEffect(() => {
@@ -161,7 +178,7 @@ export const useScroller = (cardList) => {
   return {
     cardWidth,
     containerRef,
-    currentIndex,
+    indicators,
     slideHandler,
     isTransitioning,
     cards,

@@ -6,7 +6,8 @@ export const useSlider = (slideList) => {
   const containerRef = useRef(null);
   const intervalRef = useRef(null);
   const touchStartRef = useRef(null);
-  const [currentIndex, setCurrentIndex] = useState(1);
+  const [currentSlide, setCurrentSlide] = useState(1);
+  const [indicators, setIndicators] = useState(null);
   const [isTransitioning, setIsTransitioning] = useState(false);
   const [swipeDistance, setSwipeDistance] = useState(0);
   const { isTouch } = useViewportContext();
@@ -15,11 +16,11 @@ export const useSlider = (slideList) => {
     setIsTransitioning(true);
 
     if (slide === 'previous') {
-      setCurrentIndex((prev) => prev - 1);
+      setCurrentSlide((prev) => prev - 1);
     } else if (slide === 'next') {
-      setCurrentIndex((prev) => prev + 1);
+      setCurrentSlide((prev) => prev + 1);
     } else {
-      setCurrentIndex(slide + 1);
+      setCurrentSlide(slide + 1);
     }
   };
 
@@ -44,22 +45,27 @@ export const useSlider = (slideList) => {
     }
   };
 
+  useEffect(() => {
+    const index = [currentSlide - 1];
+    setIndicators(index);
+  }, [currentSlide]);
+
   // Handle transitions and infinite looping
   useEffect(() => {
     if (!containerRef.current) return;
 
-    updateTranslateX(currentIndex, isTransitioning);
+    updateTranslateX(currentSlide, isTransitioning);
 
     const handleTransitionEnd = () => {
       setIsTransitioning(false);
-      if (currentIndex === 0) {
+      if (currentSlide === 0) {
         setTimeout(() => {
-          setCurrentIndex(extendedSlides.length - 2);
+          setCurrentSlide(extendedSlides.length - 2);
           updateTranslateX(extendedSlides.length - 2, false);
         }, 50);
-      } else if (currentIndex === extendedSlides.length - 1) {
+      } else if (currentSlide === extendedSlides.length - 1) {
         setTimeout(() => {
-          setCurrentIndex(1);
+          setCurrentSlide(1);
           updateTranslateX(1, false);
         }, 50);
       }
@@ -70,7 +76,7 @@ export const useSlider = (slideList) => {
 
     return () =>
       container.removeEventListener('transitionend', handleTransitionEnd);
-  }, [currentIndex, extendedSlides.length]);
+  }, [currentSlide, extendedSlides.length]);
 
   // Autoplay slide advancement every 5 seconds
   useEffect(() => {
@@ -81,7 +87,7 @@ export const useSlider = (slideList) => {
     }, 5000);
 
     return () => clearInterval(intervalRef.current);
-  }, [currentIndex, isTransitioning]);
+  }, [currentSlide, isTransitioning]);
 
   // Touch handlers for horizontal swipe
   useEffect(() => {
@@ -148,7 +154,7 @@ export const useSlider = (slideList) => {
 
   return {
     containerRef,
-    currentIndex,
+    indicators,
     slideHandler,
     slides,
     isTransitioning,
