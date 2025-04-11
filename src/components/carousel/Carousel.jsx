@@ -7,8 +7,9 @@ import styles from './Carousel.module.css';
 
 export const Carousel = ({ slideList }) => {
   const { isDesktop, isTouch } = useViewportContext();
-  const { slides, currentIndex, slideHandler, containerRef, isTransitioning } =
+  const { slides, indicators, slideHandler, containerRef, isTransitioning } =
     useSlider(slideList);
+
   return (
     <section className={styles.carousel}>
       <div ref={containerRef} className={styles.slider}>
@@ -19,7 +20,7 @@ export const Carousel = ({ slideList }) => {
       {slideList && (
         <Indicators
           count={slideList.length}
-          currentIndex={currentIndex}
+          indicators={indicators}
           slideHandler={slideHandler}
           disabled={isTransitioning}
         />
