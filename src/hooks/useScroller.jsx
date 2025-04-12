@@ -1,6 +1,20 @@
 import { useState, useRef, useEffect, useMemo } from 'react';
 import { Card } from '../components/card/Card';
 import { useViewportContext } from '../contexts/hooks/useViewportContext';
+const settings = {
+  phone: {
+    visible: 1,
+    gap: 16, // Tailwind gap-4
+  },
+  tablet: {
+    visible: 2,
+    gap: 24, // Tailwind gap-6
+  },
+  desktop: {
+    visible: 3,
+    gap: 32, // Tailwind gap-8
+  },
+};
 
 export const useScroller = (cardList) => {
   const containerRef = useRef(null);
@@ -12,6 +26,9 @@ export const useScroller = (cardList) => {
   const [indicators, setIndicators] = useState([]);
   const [isTransitioning, setIsTransitioning] = useState(false);
   const [swipeDistance, setSwipeDistance] = useState(0);
+  const [marginFix, setMarginFix] = useState(0);
+  const [gapOffset, setGapOffset] = useState(0);
+  const [scrollStep, setScrollStep] = useState(0);
   const { isTouch, isPhone, isTablet, isDesktop, viewportWidth } =
     useViewportContext();
 
@@ -44,7 +61,7 @@ export const useScroller = (cardList) => {
         ? 'transform 300ms ease-in-out'
         : 'none';
       containerRef.current.style.transform = `translateX(-${
-        cardWidth * index
+        scrollStep * index
       }px)`;
     }
   };
@@ -52,19 +69,25 @@ export const useScroller = (cardList) => {
   useEffect(() => {
     if (!containerRef.current) return;
 
-    let newCloneCount = 1;
-    let newCardWidth = containerRef.current.clientWidth;
+    let active = settings.phone; // Default fallback
 
     if (isTablet) {
-      newCloneCount = 2;
-      newCardWidth = newCardWidth / 2;
+      active = settings.tablet;
     } else if (isDesktop) {
-      newCloneCount = 3;
-      newCardWidth = newCardWidth / 3;
+      active = settings.desktop;
     }
 
+    const { visible, gap } = active;
+
+    const containerWidth = containerRef.current.clientWidth;
+    const totalGapWidth = (visible - 1) * gap;
+    const newCardWidth = (containerWidth - totalGapWidth) / visible;
+
+    setCloneCount(visible);
     setCardWidth(newCardWidth);
-    setCloneCount(newCloneCount);
+    setScrollStep(newCardWidth + gap);
+    setMarginFix(-(gap / 2));
+    setGapOffset(gap);
   }, [isPhone, isTablet, isDesktop, viewportWidth]);
 
   useEffect(() => {
@@ -185,9 +208,9 @@ export const useScroller = (cardList) => {
   }, [isTouch, swipeDistance]);
 
   // Memoized rendering of cards to optimize re-renders
-  const cards = useMemo(() => {
-    return extendedCards.map((card, i) => <Card key={i} card={card} />);
-  }, [extendedCards]);
+  // const cards = useMemo(() => {
+  //   return extendedCards.map((card, i) => <Card key={i} card={card} />);
+  // }, [extendedCards]);
 
   return {
     cardWidth,
@@ -195,6 +218,8 @@ export const useScroller = (cardList) => {
     indicators,
     slideHandler,
     isTransitioning,
-    cards,
+    extendedCards,
+    marginFix,
+    gapOffset,
   };
 };
