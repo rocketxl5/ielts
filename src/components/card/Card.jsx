@@ -1,14 +1,15 @@
 import { useNavigate } from 'react-router-dom';
 import { Button } from '../button/Button';
 // import styles from './Card.module.css'
-export const Card = ({ card }) => {
+export const Card = ({ card, cardWidth }) => {
   const { header, body, footer } = card;
   const navigate = useNavigate();
 
   return (
-    // <div className="card flex-none w-[85%] max-w-[20rem] scroll-snap-start shadow-md bg-white rounded-2xl">
-    // <div className="card flex-none w-full scroll-snap-start shadow-md bg-white rounded-2xl">
-    <div className="flex-none w-full sm:w-1/2 lg:w-1/3 snap-start shadow-md rounded-2xl px-2">
+    <div
+      className="flex-none sm:w-1/2 lg:w-1/3 snap-start shadow-md rounded-2xl"
+      style={{ width: cardWidth }}
+    >
       <header className="">
         <div className="w-full">
           <img
