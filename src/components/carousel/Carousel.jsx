@@ -20,9 +20,10 @@ export const Carousel = ({ slideList }) => {
       {slideList && (
         <Indicators
           count={slideList.length}
+          disabled={isTransitioning}
           indicators={indicators}
           slideHandler={slideHandler}
-          disabled={isTransitioning}
+          variant="carousel"
         />
       )}
       {/* Navigation Arrows on wide screen */}
