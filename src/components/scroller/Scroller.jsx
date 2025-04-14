@@ -21,6 +21,9 @@ export const Scroller = ({ cardList }) => {
   } = useScroller(cardList);
   const { isDesktop, isTouch } = useViewportContext();
 
+  console.log('is desktop', isDesktop);
+  console.log('is touch', isTouch);
+
   const cards = useMemo(
     () =>
       extendedCards.map((card, i) => (
@@ -54,7 +57,7 @@ export const Scroller = ({ cardList }) => {
       )}
 
       {/* Navigation Arrows */}
-      {isDesktop && !isTouch && (
+      {(isDesktop || !isTouch) && (
         <Arrows
           options={['next', 'previous']}
           slideHandler={slideHandler} // Reused slideHandler
