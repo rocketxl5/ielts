@@ -4,6 +4,7 @@ import { MobileMenu } from './menu/MobileMenu';
 import { ReactIconBtn } from '../../components/button/reactIconBtn/ReactIconBtn';
 import { HamburgerBtn } from '../../components/button/hamburgerBtn/HamburgerBtn';
 import { TranslationBtn } from '../../components/button/translationBtn/TranslationBtn';
+
 import { useMergeArrays } from '../../hooks/useMergeArrays';
 const value = {
   color: '#F1F5F9',
@@ -12,6 +13,7 @@ const value = {
 
 export const Navbar = ({ auth, isMobile }) => {
   const navigate = useNavigate();
+
   const menuOptions = useMergeArrays('publicNav');
 
   return (
@@ -26,7 +28,11 @@ export const Navbar = ({ auth, isMobile }) => {
           <DesktopMenu options={menuOptions} />
         )}
       </nav>
-      <div className="grid grid-cols-[48px_48px_48px_48px] justify-items-center items-center h-full lg:grid-cols-[56px_56px_56px]">
+      <div
+        className={`grid grid-cols-[48px_48px_48px_48px] justify-items-center items-center h-full ${
+          !isMobile && 'grid-cols-[56px_56px_56px]'
+        }`}
+      >
         <TranslationBtn />
         {/* Signin button */}
         {!auth && (
