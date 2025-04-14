@@ -7,7 +7,7 @@ export const Page = ({ children, title = null }) => {
   const { translate } = useTranslationContext();
 
   return (
-    <main className="min-h-screen max-w-[1024px] w-full mx-auto px-8 xsm:px-10 2xsm:px-12 bg-red-400">
+    <main className="min-h-screen max-w-[1024px] w-full mx-auto px-4">
       <Title
         title={
           title

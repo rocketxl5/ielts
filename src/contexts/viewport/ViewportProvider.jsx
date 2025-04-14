@@ -54,7 +54,7 @@ export const ViewportProvider = ({ children }) => {
   // --- Effect: Update layout flags when viewport width changes ---
   useEffect(() => {
     setIsMobile(viewportWidth <= 1024);
-    setIsPhone(viewportWidth <= 640);
+    setIsPhone(viewportWidth <= 480);
     setIsTablet(viewportWidth > 640 && viewportWidth <= 1024);
     setIsDesktop(viewportWidth > 1024);
   }, [viewportWidth]);

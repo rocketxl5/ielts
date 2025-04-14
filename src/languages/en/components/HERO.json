@@ -1,6 +1,7 @@
 [
   {
     "caption": {
+      "position": "right",
       "title": "IELTS Mock Tests Like No Other",
       "text": "The best way to be IELTS-prepared!",
       "btn": "Try Now"
@@ -8,6 +9,7 @@
   },
   {
     "caption": {
+      "position": "left",
       "title": "Flexibility To Fit Your Needs",
       "text": "Unlimited access to online courses and exercises.",
       "btn": "Learn More"
@@ -15,6 +17,7 @@
   },
   {
     "caption": {
+      "position": "left",
       "title": "Everything You Need To Succeed",
       "text": "Basic to Advanced Courses.",
       "btn": "Sign Up"

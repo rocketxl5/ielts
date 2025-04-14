@@ -9,16 +9,16 @@ const settings = {
     padding: 16, // xsm:px-4
   },
   tablet: {
-    visible: 2,
-    gap: 24, // gap-6
+    visible: 3,
+    gap: 16, // gap-6
     width: 640,
-    padding: 32, // md:px-8
+    padding: 16, // md:px-8
   },
   desktop: {
     visible: 3,
-    gap: 32, // gap-8
+    gap: 16, // gap-8
     width: 768,
-    padding: 32, // lg:px-8
+    padding: 16, // lg:px-8
   },
 };
 
@@ -36,8 +36,7 @@ export const useScroller = (cardList) => {
   const [gapOffset, setGapOffset] = useState(0);
   const [scrollStep, setScrollStep] = useState(0);
   const [scrollerMaxWidth, setScrollerMaxWidth] = useState(640 - 2 * 16);
-  const { isTouch, isPhone, isTablet, isDesktop, viewportWidth } =
-    useViewportContext();
+  const { isTouch, isPhone, isTablet, isDesktop } = useViewportContext();
 
   // Infinite looping logic and slide handling
   const slideHandler = (slide) => {
@@ -85,22 +84,20 @@ export const useScroller = (cardList) => {
       active = settings.desktop;
     }
 
-    if (viewportWidth) {
-      const { gap, padding, visible, width } = active;
+    const { gap, padding, visible, width } = active;
 
-      const containerWidth = containerRef.current.clientWidth;
-      const totalGapWidth = (visible - 1) * gap;
-      const newCardWidth = (containerWidth - totalGapWidth) / visible;
-      console.log(newCardWidth);
+    const containerWidth = containerRef.current.clientWidth;
+    const totalGapWidth = (visible - 1) * gap;
+    const newCardWidth = (containerWidth - totalGapWidth - gap) / visible;
+    console.log(newCardWidth);
 
-      setCloneCount(visible);
-      setCardWidth(newCardWidth);
-      setScrollStep(newCardWidth + gap);
-      setMarginFix(0);
-      setGapOffset(gap);
-      setScrollerMaxWidth(width - 2 * padding);
-    }
-  }, [isPhone, isTablet, isDesktop, viewportWidth]);
+    setCloneCount(visible);
+    setCardWidth(newCardWidth);
+    setScrollStep(newCardWidth + gap);
+    setMarginFix(gap / 2);
+    setGapOffset(gap);
+    setScrollerMaxWidth(width - 2 * padding);
+  }, [isPhone, isTablet, isDesktop]);
 
   useEffect;
 
