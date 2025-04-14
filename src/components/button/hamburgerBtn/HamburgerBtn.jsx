@@ -1,6 +1,6 @@
 
 import { Button } from '../Button';
-import { useMenuContext } from '../../../contexts/hooks/useMenuContext';
+import { useMenuContext } from '../../../contexts/menu/useMenuContext';
 
 export const HamburgerBtn = () => {
   const { isOpenMenu, toggleMenu } = useMenuContext();

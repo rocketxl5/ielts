@@ -1,6 +1,6 @@
 import { useMemo } from 'react';
 import data from '../data/index';
-import { useTranslationContext } from '../contexts/hooks/useTranslationContext';
+import { useTranslationContext } from '../contexts/translation/useTranslationContext';
 import { mergeArrays } from '../assets/utils/mergeArrays';
 import { getTopKey } from '../assets/utils/getTopKey';
 import { getByDotNotation } from '../assets/utils/getByDotNotation';

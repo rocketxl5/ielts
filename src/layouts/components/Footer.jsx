@@ -1,5 +1,5 @@
 import { Section } from '../../components/section/Section';
-import { useTranslationContext } from '../../contexts/hooks/useTranslationContext';
+import { useTranslationContext } from '../../contexts/translation/useTranslationContext';
 
 export const Footer = ({ sections }) => {
   const { translate } = useTranslationContext();

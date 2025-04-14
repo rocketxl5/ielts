@@ -4,11 +4,12 @@ import { Button } from '../button/Button';
 export const Card = ({ card, cardWidth }) => {
   const { header, body, footer } = card;
   const navigate = useNavigate();
+  console.log(cardWidth);
 
   return (
     <div
-      className="flex-none sm:w-1/2 lg:w-1/3 snap-start shadow-md rounded-2xl"
-      style={{ width: cardWidth }}
+      className="flex-none w-full snap-start shadow-md rounded-2xl bg-green-300"
+      style={{ maxWidth: cardWidth }}
     >
       <header className="">
         <div className="w-full">

@@ -3,7 +3,7 @@ import { NavLink } from 'react-router-dom';
 import { Submenu } from './Submenu';
 import { ListItem } from '../../../components/listItem/ListItem';
 import { ExpandBtn } from '../../../components/button/expandBtn/ExpandBtn';
-import { useMenuContext } from '../../../contexts/hooks/useMenuContext';
+import { useMenuContext } from '../../../contexts/menu/useMenuContext';
 import styles from './Menu.module.css';
 
 export const MobileMenu = ({ options }) => {

@@ -1,6 +1,6 @@
 import { Page } from '../../components/Page';
 import { Title } from '../../components/Title';
-import { useTranslationContext } from '../../contexts/hooks/useTranslationContext';
+import { useTranslationContext } from '../../contexts/translation/useTranslationContext';
 
 export const Dashboard = () => {
   const { translate } = useTranslationContext();
