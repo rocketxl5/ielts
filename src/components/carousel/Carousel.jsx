@@ -26,7 +26,7 @@ export const Carousel = ({ slideList }) => {
         />
       )}
       {/* Navigation Arrows on wide screen */}
-      {(isDesktop || !isTouch) && (
+      {isDesktop && !isTouch && (
         <Arrows options={['next', 'previous']} slideHandler={slideHandler} />
       )}
     </section>

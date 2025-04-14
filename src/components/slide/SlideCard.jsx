@@ -3,7 +3,7 @@ import { Button } from '../button/Button';
 
 export const SlideCard = ({ button, caption }) => {
   const {variant, name, url} = button;
-  const {title, text, btn} = caption;
+  const { title, text, btn } = caption;
     const navigate = useNavigate();
   
     return (

@@ -31,10 +31,7 @@ export const Scroller = ({ cardList }) => {
   console.log(scrollerMaxWidth);
 
   return (
-    <section
-      className="relative overflow-x-hidden snap-x snap-mandatory overscroll-contain [scrollbar-width:none] w-full bg-blue-400"
-      style={{ maxWidth: `${scrollerMaxWidth}` }}
-    >
+    <section className="relative pt-4 pb-10 snap-x snap-mandatory overscroll-contain [scrollbar-width:none] overflow-x-hidden  bg-slate-100">
       <div
         className="flex w-full transition-transform duration-300 ease-in-out"
         style={{
@@ -56,7 +53,7 @@ export const Scroller = ({ cardList }) => {
       )}
 
       {/* Navigation Arrows */}
-      {(isDesktop || !isTouch) && (
+      {isDesktop && !isTouch && (
         <Arrows
           options={['next', 'previous']}
           slideHandler={slideHandler} // Reused slideHandler

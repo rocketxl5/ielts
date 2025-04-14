@@ -4,7 +4,6 @@ import { useViewportContext } from '../contexts/viewport/useViewportContext';
 
 export const useSlider = (slideList) => {
   const containerRef = useRef(null);
-  const intervalRef = useRef(null);
   const touchStartRef = useRef(null);
   const [currentSlide, setCurrentSlide] = useState(1);
   const [indicators, setIndicators] = useState([0]);
@@ -79,15 +78,15 @@ export const useSlider = (slideList) => {
   }, [currentSlide, extendedSlides.length]);
 
   // Autoplay slide advancement every 5 seconds
-  useEffect(() => {
-    intervalRef.current = setInterval(() => {
-      if (!isTransitioning) {
-        slideHandler('next');
-      }
-    }, 5000);
+  // useEffect(() => {
+  //   intervalRef.current = setInterval(() => {
+  //     if (!isTransitioning) {
+  //       slideHandler('next');
+  //     }
+  //   }, 5000);
 
-    return () => clearInterval(intervalRef.current);
-  }, [currentSlide, isTransitioning]);
+  //   return () => clearInterval(intervalRef.current);
+  // }, [currentSlide, isTransitioning]);
 
   // Touch handlers for horizontal swipe
   useEffect(() => {
