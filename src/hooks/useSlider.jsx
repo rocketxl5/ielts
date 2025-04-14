@@ -1,6 +1,6 @@
 import { useRef, useEffect, useState, useMemo } from "react";
 import { Slide } from "../components/slide/Slide";
-import { useViewportContext } from '../contexts/hooks/useViewportContext';
+import { useViewportContext } from '../contexts/viewport/useViewportContext';
 
 export const useSlider = (slideList) => {
   const containerRef = useRef(null);

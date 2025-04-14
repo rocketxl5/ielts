@@ -1,6 +1,6 @@
 import { Button } from '../Button';
 import { Icon } from '../../icon/Icon';
-import { useMenuContext } from '../../../contexts/hooks/useMenuContext';
+import { useMenuContext } from '../../../contexts/menu/useMenuContext';
 
 export const ExpandBtn = ({ index, isExpanded }) => {
   const { openIndex, setOpenIndex } = useMenuContext();

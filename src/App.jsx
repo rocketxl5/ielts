@@ -1,8 +1,8 @@
 import { Route, Routes, Navigate } from 'react-router-dom';
 // Layouts
-import { AuthLayout } from './layout/AuthLayout';
-import { PublicLayout } from './layout/PublicLayout';
-import { RootLayout } from './layout/RootLayout';
+import { AuthLayout } from './layouts/AuthLayout';
+import { PublicLayout } from './layouts/PublicLayout';
+import { RootLayout } from './layouts/RootLayout';
 // Routes
 import { AuthRoutes } from './routes/AuthRoutes';
 import { PublicRoutes } from './routes/PublicRoutes';

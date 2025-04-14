@@ -4,7 +4,12 @@ export default {
       "./src/**/*.{js,jsx,ts,tsx}",
     ],
     theme: {
-        extend: {},
+    extend: {
+      screens: {
+        '2xsm': { 'max': '480px' }, // Targets devices up to 480px wide,
+        'xsm': { 'max': '639px' }, // Targets devices up to 639px wide,
       },
+    },
+  },
       plugins: [],
   }

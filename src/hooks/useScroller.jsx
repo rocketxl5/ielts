@@ -1,18 +1,24 @@
 import { useState, useRef, useEffect, useMemo } from 'react';
 import { Card } from '../components/card/Card';
-import { useViewportContext } from '../contexts/hooks/useViewportContext';
+import { useViewportContext } from '../contexts/viewport/useViewportContext';
 const settings = {
   phone: {
     visible: 1,
     gap: 16, // Tailwind gap-4
+    width: 480,
+    padding: 16, // xsm:px-4
   },
   tablet: {
     visible: 2,
-    gap: 24, // Tailwind gap-6
+    gap: 24, // gap-6
+    width: 640,
+    padding: 32, // md:px-8
   },
   desktop: {
     visible: 3,
-    gap: 32, // Tailwind gap-8
+    gap: 32, // gap-8
+    width: 768,
+    padding: 32, // lg:px-8
   },
 };
 
@@ -29,11 +35,13 @@ export const useScroller = (cardList) => {
   const [marginFix, setMarginFix] = useState(0);
   const [gapOffset, setGapOffset] = useState(0);
   const [scrollStep, setScrollStep] = useState(0);
+  const [scrollerMaxWidth, setScrollerMaxWidth] = useState(640 - 2 * 16);
   const { isTouch, isPhone, isTablet, isDesktop, viewportWidth } =
     useViewportContext();
 
   // Infinite looping logic and slide handling
   const slideHandler = (slide) => {
+    if (isTransitioning) return;
     setIsTransitioning(true);
 
     if (slide === 'previous') {
@@ -77,18 +85,24 @@ export const useScroller = (cardList) => {
       active = settings.desktop;
     }
 
-    const { visible, gap } = active;
+    if (viewportWidth) {
+      const { gap, padding, visible, width } = active;
 
-    const containerWidth = containerRef.current.clientWidth;
-    const totalGapWidth = (visible - 1) * gap;
-    const newCardWidth = (containerWidth - totalGapWidth) / visible;
+      const containerWidth = containerRef.current.clientWidth;
+      const totalGapWidth = (visible - 1) * gap;
+      const newCardWidth = (containerWidth - totalGapWidth) / visible;
+      console.log(newCardWidth);
 
-    setCloneCount(visible);
-    setCardWidth(newCardWidth);
-    setScrollStep(newCardWidth + gap);
-    setMarginFix(-(gap / 2));
-    setGapOffset(gap);
+      setCloneCount(visible);
+      setCardWidth(newCardWidth);
+      setScrollStep(newCardWidth + gap);
+      setMarginFix(0);
+      setGapOffset(gap);
+      setScrollerMaxWidth(width - 2 * padding);
+    }
   }, [isPhone, isTablet, isDesktop, viewportWidth]);
+
+  useEffect;
 
   useEffect(() => {
     if (cloneCount != null && cardList?.length > 1) {
@@ -221,5 +235,6 @@ export const useScroller = (cardList) => {
     extendedCards,
     marginFix,
     gapOffset,
+    scrollerMaxWidth,
   };
 };

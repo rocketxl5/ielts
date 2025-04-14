@@ -8,10 +8,10 @@ import {
 } from 'react-router-dom';
 
 // Providers
-import { AuthProvider } from './contexts/AuthProvider';
-import { MenuProvider } from './contexts/MenuProvider';
-import { ViewportProvider } from './contexts/ViewportProvider';
-import { TranslationProvider } from './contexts/TranslationProvider';
+import { AuthProvider } from './contexts/auth/AuthProvider';
+import { MenuProvider } from './contexts/menu/MenuProvider';
+import { ViewportProvider } from './contexts/viewport/ViewportProvider';
+import { TranslationProvider } from './contexts/translation/TranslationProvider';
 
 // App component
 import { App } from './App';

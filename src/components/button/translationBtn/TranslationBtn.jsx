@@ -1,6 +1,6 @@
 import { useState, useEffect } from 'react';
 import { Button } from '../Button';
-import { useTranslationContext } from '../../../contexts/hooks/useTranslationContext';
+import { useTranslationContext } from '../../../contexts/translation/useTranslationContext';
 import styles from './TranslationBtn.module.css';
 
 export const TranslationBtn = () => {

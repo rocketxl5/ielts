@@ -1,9 +1,10 @@
 import { useMemo } from 'react';
-import { Card } from '../card/Card';
 import { Arrows } from '../Arrows';
+import { Card } from '../card/Card';
 import { Indicators } from '../Indicators';
+import { Overlay } from '../../utils/Overlay';
 import { useScroller } from '../../hooks/useScroller';
-import { useViewportContext } from '../../contexts/hooks/useViewportContext';
+import { useViewportContext } from '../../contexts/viewport/useViewportContext';
 // import styles from './Scroller.module.css';
 
 export const Scroller = ({ cardList }) => {
@@ -16,6 +17,7 @@ export const Scroller = ({ cardList }) => {
     extendedCards,
     marginFix,
     gapOffset,
+    scrollerMaxWidth,
   } = useScroller(cardList);
   const { isDesktop, isTouch } = useViewportContext();
 
@@ -24,13 +26,17 @@ export const Scroller = ({ cardList }) => {
       extendedCards.map((card, i) => (
         <Card key={i} card={card} cardWidth={cardWidth} />
       )),
-    [extendedCards]
+    [extendedCards, cardWidth]
   );
+  console.log(scrollerMaxWidth);
 
   return (
-    <section className="relative overflow-x-hidden snap-x snap-mandatory overscroll-contain [scrollbar-width:none]">
+    <section
+      className="relative overflow-x-hidden snap-x snap-mandatory overscroll-contain [scrollbar-width:none] w-full bg-blue-400"
+      style={{ maxWidth: `${scrollerMaxWidth}` }}
+    >
       <div
-        className="flex transition-transform duration-300 ease-in-out"
+        className="flex w-full transition-transform duration-300 ease-in-out"
         style={{
           marginLeft: `${marginFix}px`, // negative value, e.g., -16
           gap: `${gapOffset}px`, // positive value, e.g., 24
@@ -39,7 +45,6 @@ export const Scroller = ({ cardList }) => {
       >
         {cards}
       </div>
-
       {/* Indicators */}
       {cardList && (
         <Indicators
