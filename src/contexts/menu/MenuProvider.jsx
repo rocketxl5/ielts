@@ -1,6 +1,6 @@
 import { useEffect, useReducer } from 'react';
 import { MenuContext } from './MenuContext';
-import { menuReducer } from '../reducers/menuReducer';
+import { menuReducer } from '../../reducers/menuReducer';
 
 const initialState = {
   openIndex: null,

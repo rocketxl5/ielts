@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { TranslationContext } from './TranslationContext';
-import en from '../languages/en/index';
-import zh from '../languages/zh/index';
+import en from '../../languages/en/index';
+import zh from '../../languages/zh/index';
 
 export const TranslationProvider = ({ children }) => {
   const LANG_PROPS = {
