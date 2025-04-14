@@ -1,5 +1,5 @@
 import { useContext } from 'react';
-import { ViewportContext } from '../ViewportContext';
+import { ViewportContext } from './ViewportContext';
 
 export const useViewportContext = () => {
   const context = useContext(ViewportContext);
