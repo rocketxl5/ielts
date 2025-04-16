@@ -18,12 +18,13 @@ export const Scroller = ({ cardList }) => {
     gapOffset,
     scrollerMaxWidth,
   } = useScroller(cardList);
-  const { isMobile, isTouch } = useViewportContext();
+  const { isDesktop, isMobile, isTouch } = useViewportContext();
+  console.log(isDesktop, isMobile, isTouch);
 
   // const cards = useMemo(() => {
   //   console.log(extendedCards);
 
-  //   extendedCards.map((card, i) => (
+  //   extendedCards.map((card, i) => (t
   //     <Card key={i} card={card} cardWidth={cardWidth} />
   //   ));
   // }, [extendedCards, cardWidth]);
@@ -52,7 +53,7 @@ export const Scroller = ({ cardList }) => {
       )}
 
       {/* Navigation Arrows */}
-      {!isMobile && !isTouch && (
+      {(isDesktop || !isMobile || !isTouch) && (
         <Arrows
           options={['next', 'previous']}
           slideHandler={slideHandler} // Reused slideHandler
