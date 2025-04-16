@@ -1,64 +1,64 @@
 [
-    {
-      "type": "course",
-      "text": "Courses",
-      "submenu": [
-        {
-          "text": "IELTS Grammar Basics"
-        },
-        {
-          "text": "IELTS Grammar Advanced"
-        },
-        {
-          "text": "IELTS Basics"
-        },
-        {
-          "text": "IELTS Advanced"
-        },
-        {
-          "text": "IELTS Scored Speaking"
-        },
-        {
-          "text": "IELTS Scored Essay"
-        }
-      ]
-    },
-    {
-      "type": "mocktest",
-      "text": "Mock Tests",
-      "submenu": [
-        {
-          "text": "Free Trial"
-        },
-        {
-          "text": "Basic Account"
-        },
-        {
-          "text": "Premium Account"
-        }
-      ]
-    },
-    {
-      "type": "teacher",
-      "text": "Teachers",
-      "submenu": [
-        {
-            "text": "Steven Tessier"
-          },
-          {
-            "text": "Shad Gilbert"
-          },
-          {
-            "text": "Kate Licup"
-          }
-      ]
-    },
-    {
-      "type": "about",
-      "text": "About Us"
-    },
-    {
-      "type": "contact",
-      "text": "Contact"
-    }
-  ]
+  {
+    "type": "courses",
+    "text": "Courses",
+    "submenu": [
+      {
+        "text": "IELTS Grammar Basics"
+      },
+      {
+        "text": "IELTS Grammar Advanced"
+      },
+      {
+        "text": "IELTS Basics"
+      },
+      {
+        "text": "IELTS Advanced"
+      },
+      {
+        "text": "IELTS Scored Speaking"
+      },
+      {
+        "text": "IELTS Scored Essay"
+      }
+    ]
+  },
+  {
+    "type": "mocktests",
+    "text": "Mock Tests",
+    "submenu": [
+      {
+        "text": "Free Trial"
+      },
+      {
+        "text": "Basic Account"
+      },
+      {
+        "text": "Premium Account"
+      }
+    ]
+  },
+  {
+    "type": "teachers",
+    "text": "Teachers",
+    "submenu": [
+      {
+        "text": "Steven Tessier"
+      },
+      {
+        "text": "Shad Gilbert"
+      },
+      {
+        "text": "Kate Licup"
+      }
+    ]
+  },
+  {
+    "type": "about",
+    "text": "About Us"
+  },
+  {
+    "type": "contact",
+    "text": "Contact"
+  }
+]

@@ -219,9 +219,11 @@ export const useScroller = (cardList) => {
   }, [isTouch, swipeDistance]);
 
   // Memoized rendering of cards to optimize re-renders
-  // const cards = useMemo(() => {
-  //   return extendedCards.map((card, i) => <Card key={i} card={card} />);
-  // }, [extendedCards]);
+  const cards = useMemo(() => {
+    return extendedCards.map((card, i) => (
+      <Card key={i} {...card} cardWidth={cardWidth} />
+    ));
+  }, [extendedCards]);
 
   return {
     cardWidth,
@@ -229,7 +231,7 @@ export const useScroller = (cardList) => {
     indicators,
     slideHandler,
     isTransitioning,
-    extendedCards,
+    cards,
     marginFix,
     gapOffset,
     scrollerMaxWidth,

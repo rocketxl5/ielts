@@ -47,13 +47,20 @@ export const mergeArrays = (array1, array2, arrayType) => {
                 ...item,
                 ...array2[i]
             }));
-        case 'courses':
+        case 'cards':
             return array1.map((item, index) => ({
                 ...item,
                 ...array2[index],
                 header: { ...item.header, ...array2[index]?.header },
                 body: { ...item.body, ...array2[index]?.body },
-                footer: { ...item.footer, ...array2[index]?.footer },
+                footer: {
+                    ...item.footer,
+                    ...array2[index]?.footer,
+                    cta: {
+                        ...item.footer?.cta,
+                        ...array2[index]?.footer?.cta,
+                    },
+                },
             }));
         default:
             return 'Cant find what you are looking for'

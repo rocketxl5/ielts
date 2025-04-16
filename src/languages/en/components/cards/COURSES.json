@@ -1,0 +1,86 @@
+[
+  {
+    "type": "courses",
+    "header": {
+      "title": "Grammar Basic"
+    },
+    "body": {
+      "text": "Grammar Basics is the perfect beginners course. It will lay down the fundamental vocabulary and grammar you need to start on the right foot."
+    },
+    "footer": {
+      "cta": {
+        "text": "Add to Cart"
+      }
+    }
+  },
+  {
+    "type": "courses",
+    "header": {
+      "title": "Grammar Advanced"
+    },
+    "body": {
+      "text": "With the Grammar Advanced course you will acquire essential English vocabulary and a deeper understanding of English grammar, both requisite for IELTS 7.0."
+    },
+    "footer": {
+      "cta": {
+        "text": "Add to Cart"
+      }
+    }
+  },
+  {
+    "type": "courses",
+    "header": {
+      "title": "IELTS Basic"
+    },
+    "body": {
+      "text": "IELTS Basics will introduce you to IELTS test formats, scoring criteria and a step by step method to master IELTS reading, speaking, listening and reading essays."
+    },
+    "footer": {
+      "cta": {
+        "text": "Add to Cart"
+      }
+    }
+  },
+  {
+    "type": "courses",
+    "header": {
+      "title": "IELTS Advanced"
+    },
+    "body": {
+      "text": "For level 5 or 6 student, IELTS Advanced provides the advanced teaching material and learning techniques necessary to reach level 7.0 or above."
+    },
+    "footer": {
+      "cta": {
+        "text": "Add to Cart"
+      }
+    }
+  },
+  {
+    "type": "courses",
+    "header": {
+      "title": "Scored Speaking"
+    },
+    "body": {
+      "text": "IELTS Scored Speaking provides mock tests speaking exercises supervized and scored by one of our professional teachers."
+    },
+    "footer": {
+      "cta": {
+        "text": "Add to Cart"
+      }
+    }
+  },
+  {
+    "type": "courses",
+    "header": {
+      "title": "Scored Essay"
+    },
+    "body": {
+      "text": "Just like the IELTS Scored Speaking, IELTS Scored Essay helps you get prepared with writing mock tests under the supervision of one of our professional teachers."
+    },
+    "footer": {
+      "cta": {
+        "text": "Add to Cart"
+      }
+    }
+  }
+]

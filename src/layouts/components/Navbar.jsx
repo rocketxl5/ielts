@@ -14,7 +14,7 @@ const value = {
 export const Navbar = ({ auth, isMobile }) => {
   const navigate = useNavigate();
 
-  const menuOptions = useMergeArrays('publicNav');
+  const menu = useMergeArrays('publicNav');
 
   return (
     <div className="flex gap-8 h-full">
@@ -23,9 +23,9 @@ export const Navbar = ({ auth, isMobile }) => {
         className={isMobile ? 'absolute top-14 h-0 w-0 z-10 sm:w-1/2' : 'flex'}
       >
         {isMobile ? (
-          <MobileMenu options={menuOptions} />
+          <MobileMenu options={menu} />
         ) : (
-          <DesktopMenu options={menuOptions} />
+          <DesktopMenu options={menu} />
         )}
       </nav>
       <div
