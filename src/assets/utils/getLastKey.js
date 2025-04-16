@@ -1,3 +1,3 @@
-export const getTopKey = (path) => {
+export const getLastKey = (path) => {
     return path.split('.').pop() || path;
 }

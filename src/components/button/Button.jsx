@@ -9,12 +9,14 @@ export const Button = forwardRef(
       variant = '',
       name = '',
       type = 'button',
-      handleClick,
-      disabled,
+      handleClick = () => {},
+      disabled = false,
       ...ariaProps
     },
     ref
   ) => {
+    console.log(variant);
+
     return (
       <button
         className={`${styles[variant] || ''} ${className}`.trim()}

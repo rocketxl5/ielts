@@ -1,0 +1,44 @@
+[
+  {
+    "type": "teachers",
+    "header": {},
+    "body": {
+      "text": "Steven 是一位資深教師，擁有超過 30 年的教學經驗，專門指導學生準備 IELTS 考試...",
+      "rate": {
+        "title": "費率",
+        "text": "1755 點數 / 30 分鐘"
+      }
+    },
+    "footer": {
+      "buttons": ["booking"]
+    }
+  },
+  {
+    "type": "teachers",
+    "header": {},
+    "body": {
+      "text": "Shad 是一位高級教師，擁有超過 20 年的教學經驗，曾在美國、中國及台灣任教...",
+      "rate": {
+        "title": "費率",
+        "text": "1755 點數 / 30 分鐘"
+      }
+    },
+    "footer": {
+      "buttons": ["booking"]
+    }
+  },
+  {
+    "type": "teachers",
+    "header": {},
+    "body": {
+      "text": "Kate 擁有 TESOL 英語教學證書...",
+      "rate": {
+        "title": "費率",
+        "text": "264 點數 / 30 分鐘"
+      }
+    },
+    "footer": {
+      "buttons": ["booking"]
+    }
+  }
+]

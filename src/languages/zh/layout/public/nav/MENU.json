@@ -1,64 +1,64 @@
 [
-    {
-      "type": "course",
-      "text": "課程",
-      "submenu": [
-        {
-          "text": "IELTS 文法基礎"
-        },
-        {
-          "text": "IELTS 文法進階"
-        },
-        {
-          "text": "IELTS 基礎"
-        },
-        {
-          "text": "IELTS 進階"
-        },
-        {
-          "text": "IELTS 口說測試"
-        },
-        {
-          "text": "IELTS 作文測試"
-        }
-      ]
-    },
-    {
-      "type": "mocktest",
-      "text": "模擬測驗",
-      "submenu": [
-        {
-          "text": "免費試用"
-        },
-        {
-          "text": "基礎帳戶"
-        },
-        {
-          "text": "高級帳戶"
-        }
-      ]
-    },
-    {
-      "type": "teacher",
-      "text": "老師",
-      "submenu": [
-        {
-          "text": "Steven Tessier"
-        },
-        {
-          "text": "Shad Gilbert"
-        },
-        {
-          "text": "Kate Licup"
-        }
-      ]
-    },
-    {
-      "type": "about",
-      "text": "關於我們"
-    },
-    {
-      "type": "contact",
-      "text": "聯絡我們"
-    }
-  ]
+  {
+    "type": "courses",
+    "text": "課程",
+    "submenu": [
+      {
+        "text": "IELTS 文法基礎"
+      },
+      {
+        "text": "IELTS 文法進階"
+      },
+      {
+        "text": "IELTS 基礎"
+      },
+      {
+        "text": "IELTS 進階"
+      },
+      {
+        "text": "IELTS 口說測試"
+      },
+      {
+        "text": "IELTS 作文測試"
+      }
+    ]
+  },
+  {
+    "type": "mocktests",
+    "text": "模擬測驗",
+    "submenu": [
+      {
+        "text": "免費試用"
+      },
+      {
+        "text": "基礎帳戶"
+      },
+      {
+        "text": "高級帳戶"
+      }
+    ]
+  },
+  {
+    "type": "teachers",
+    "text": "老師",
+    "submenu": [
+      {
+        "text": "Steven Tessier"
+      },
+      {
+        "text": "Shad Gilbert"
+      },
+      {
+        "text": "Kate Licup"
+      }
+    ]
+  },
+  {
+    "type": "about",
+    "text": "關於我們"
+  },
+  {
+    "type": "contact",
+    "text": "聯絡我們"
+  }
+]

@@ -2,21 +2,15 @@ import { useMemo } from 'react';
 import data from '../data/index';
 import { useTranslationContext } from '../contexts/translation/useTranslationContext';
 import { mergeArrays } from '../assets/utils/mergeArrays';
-import { getTopKey } from '../assets/utils/getTopKey';
-import { getByDotNotation } from '../assets/utils/getByDotNotation';
+import { getFirstKey } from '../assets/utils/getFirstKey';
+import { getValueByPath } from '../assets/utils/getValueByPath';
 
 export const useMergeArrays = (type) => {
   const { translate } = useTranslationContext();
-  const mergedArray = useMemo(() => {
-    const cache = new Map();
-    if (!cache.has(type)) {
-      const translated = translate(type);
-      const updated = getByDotNotation(data, type);
-      const merged = mergeArrays(updated, translated, getTopKey(type));
-      cache.set(type, merged);
-    }
-    return cache.get(type);
-  }, [type, translate]);
+  const array1 = getValueByPath(data, type);
+  const array2 = translate(type);
 
-  return mergedArray;
+  return useMemo(() => {
+    return mergeArrays(array1, array2, getFirstKey(type));
+  }, [array1, array2]);
 };

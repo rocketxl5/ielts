@@ -1,0 +1,55 @@
+[
+  {
+    "type": "teachers",
+    "header": {
+      "title": "Steven Tessier",
+      "image": {
+        "image": "https://storage-school.ieltstaipei.com/ielts-dojo/production/user/ZDaTNQdqBQWPQVUS.png?t=0f58c8a",
+        "alt": "IELTS7 teacher"
+      }
+    },
+    "body": {"link": "./teachers/steven_tessier"},
+    "footer": {
+      "cta": {
+        "type": "book_session",
+        "teacherId": "steven_id",
+        "variant": "primary"
+      }
+    }
+  },
+  {
+    "type": "teachers",
+    "header": {
+      "image": {
+        "image": "https://storage-school.ieltstaipei.com/ielts-dojo/production/user/5QXZ7HiiF7ER3rLM.png?t=0f58c8a",
+        "alt": "IELTS7 teacher"
+      }
+    },
+    "body": {"link": "./teachers/shad_gilbert"},
+    "footer": {
+      "cta": {
+        "type": "book_session",
+        "teacherId": "shad_id",
+        "variant": "primary"
+      }
+    }
+  },
+  {
+    "type": "teachers",
+    "header": {
+      "title": "Kate Licup",
+      "image": {
+        "image": "https://storage-school.ieltstaipei.com/ielts-dojo/production/user/D4nrCI0kapCx2FOk.jpg?t=0f58c8a",
+        "alt": "IELTS7 teacher"
+      }
+    },
+    "body": {"link": "./teachers/kate_licup"},
+    "footer": {
+      "cta": {
+        "type": "book_session",
+        "teacherId": "kate_id",
+        "variant": "primary"
+      }
+    }
+  }
+]

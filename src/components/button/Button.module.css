@@ -54,6 +54,22 @@
     font-weight: 600;
     transition: opacity 0.2s ease-in-out;
   }
+
+  .ternaryBtn {
+    display: inline-block;
+    width: 100%; /* 128px */
+    padding-top: 0.5rem; /* 8px */
+    padding-bottom: 0.5rem; /* 8px */
+    font-size: 0.875rem; /* 14px */
+    line-height: 1.25rem; /* 20px */
+    text-align: center;
+    border: 1px solid #ffb900; /* Tailwind’s green-600 color */
+    background-color: #ffb900;
+    border-radius: 0.5rem;
+    color: #1c1917; /* Tailwind’s slate-50 color */
+    font-weight: 600;
+    transition: opacity 0.2s ease-in-out;
+  }
   
   .primaryBtn:hover .secondaryBtn:hover {
     opacity: 0.8;

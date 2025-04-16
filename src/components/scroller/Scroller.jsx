@@ -9,32 +9,27 @@ import { useViewportContext } from '../../contexts/viewport/useViewportContext';
 
 export const Scroller = ({ cardList }) => {
   const {
-    cardWidth,
     containerRef,
     indicators,
     slideHandler,
     isTransitioning,
-    extendedCards,
+    cards,
     marginFix,
     gapOffset,
     scrollerMaxWidth,
   } = useScroller(cardList);
-  const { isDesktop, isTouch } = useViewportContext();
+  const { isMobile, isTouch } = useViewportContext();
 
-  console.log('is desktop', isDesktop);
-  console.log('is touch', isTouch);
+  // const cards = useMemo(() => {
+  //   console.log(extendedCards);
 
-  const cards = useMemo(
-    () =>
-      extendedCards.map((card, i) => (
-        <Card key={i} card={card} cardWidth={cardWidth} />
-      )),
-    [extendedCards, cardWidth]
-  );
-  console.log(scrollerMaxWidth);
+  //   extendedCards.map((card, i) => (
+  //     <Card key={i} card={card} cardWidth={cardWidth} />
+  //   ));
+  // }, [extendedCards, cardWidth]);
 
   return (
-    <section className="relative pt-4 pb-14 snap-x snap-mandatory overscroll-contain [scrollbar-width:none] overflow-x-hidden  bg-slate-100">
+    <section className="relative pt-4 pb-14 snap-x snap-mandatory overscroll-contain [scrollbar-width:none] overflow-x-hidden">
       <div
         className="flex w-full transition-transform duration-300 ease-in-out"
         style={{
@@ -57,7 +52,7 @@ export const Scroller = ({ cardList }) => {
       )}
 
       {/* Navigation Arrows */}
-      {(isDesktop || !isTouch) && (
+      {!isMobile && !isTouch && (
         <Arrows
           options={['next', 'previous']}
           slideHandler={slideHandler} // Reused slideHandler
