@@ -1,16 +1,16 @@
 import { Page } from '../../components/Page';
 import { Carousel } from '../../components/carousel/Carousel';
 import { Scroller } from '../../components/scroller/Scroller';
-import { useMergeArrays } from '../../hooks/useMergeArrays';
+import { useTranslationContext } from '../../contexts/translation/useTranslationContext';
 
 export const Home = () => {
-  const heroSlides = useMergeArrays('hero');
-  const courses = useMergeArrays('cards.courses');
-
+  const { translate } = useTranslationContext();
+  const slides = translate('hero');
+  const courses = translate('cards.courses');
   return (
     <div className="w-full">
       {/* Load Carousel */}
-      {<Carousel slideList={heroSlides} />}
+      {<Carousel slideList={slides} />}
       <Page title="common.appTitle">{<Scroller cardList={courses} />}</Page>
     </div>
   );

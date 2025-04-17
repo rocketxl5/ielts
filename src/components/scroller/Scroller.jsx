@@ -19,7 +19,7 @@ export const Scroller = ({ cardList }) => {
   const { isDesktop, isMobile, isTouch } = useViewportContext();
 
   return (
-    <section className="relative pt-4 pb-14 snap-x snap-mandatory overscroll-contain [scrollbar-width:none] overflow-x-hidden">
+    <section className="relative w-full pt-4 pb-14 snap-x snap-mandatory overscroll-contain [scrollbar-width:none] overflow-x-hidden">
       <div
         className="flex w-full transition-transform duration-300 ease-in-out"
         style={{
@@ -40,12 +40,12 @@ export const Scroller = ({ cardList }) => {
           variant="scroller"
         />
       )}
-
       {/* Navigation Arrows */}
       {(isDesktop || !isMobile || !isTouch) && (
         <Arrows
           options={['next', 'previous']}
-          slideHandler={slideHandler} // Reused slideHandler
+          coordinates={['right-[-16px]', 'left-[-16px]']}
+          slideHandler={slideHandler}
         />
       )}
     </section>

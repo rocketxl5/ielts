@@ -4,8 +4,8 @@ import { MobileMenu } from './menu/MobileMenu';
 import { ReactIconBtn } from '../../components/button/reactIconBtn/ReactIconBtn';
 import { HamburgerBtn } from '../../components/button/hamburgerBtn/HamburgerBtn';
 import { TranslationBtn } from '../../components/button/translationBtn/TranslationBtn';
+import { useTranslationContext } from '../../contexts/translation/useTranslationContext';
 
-import { useMergeArrays } from '../../hooks/useMergeArrays';
 const value = {
   color: '#F1F5F9',
   size: '2rem',
@@ -13,8 +13,8 @@ const value = {
 
 export const Navbar = ({ auth, isMobile }) => {
   const navigate = useNavigate();
-
-  const menu = useMergeArrays('publicNav');
+  const { translate } = useTranslationContext();
+  const menu = translate('publicNav');
 
   return (
     <div className="flex gap-8 h-full">
