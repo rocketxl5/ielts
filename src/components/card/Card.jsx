@@ -10,7 +10,7 @@ export const Card = ({ header, body, footer, cardWidth }) => {
       className="flex-none w-full snap-start shadow-md rounded-2xl bg-slate-50 pb-4"
       style={{ maxWidth: cardWidth }}
     >
-      <div className="flex flex-col h-full gap-2">
+      <div className="flex flex-col h-full gap-4">
         {/* header */}
         <header className="w-full rounded-t-2xl border-b-2 border-slate-100">
           <img
@@ -24,10 +24,8 @@ export const Card = ({ header, body, footer, cardWidth }) => {
           </h2>
         </header>
         {/* body */}
-        <div className="flex-1 flex flex-col justify-start bg-slate-50">
-          <p className="px-4 sm:text-sm md:text-base lg:text-lg text-stone-700 text-center">
-            {body.text}
-          </p>
+        <div className="flex-1 flex flex-col justify-start bg-slate-50 tracking-tight leading-snug">
+          <p className="px-4 sm:text-sm text-stone-700">{body.text}</p>
         </div>
         {/* footer */}
         <footer className="px-4">

@@ -12,7 +12,7 @@ const settings = {
   },
   desktop: {
     visible: 3,
-    gap: 16, // gap-8
+    gap: 32, // gap-8
   },
 };
 
