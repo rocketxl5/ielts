@@ -7,21 +7,29 @@ export const Card = ({ header, body, footer, cardWidth }) => {
 
   return (
     <div
-      className="flex-none w-full snap-start shadow-md rounded-2xl bg-slate-100"
+      className="flex-none w-full snap-start shadow-md rounded-2xl bg-slate-50 pb-4"
       style={{ maxWidth: cardWidth }}
     >
-      <div className="flex flex-col h-full gap-4 py-4">
-        <header className="w-full px-4 rounded-t-2xl">
+      <div className="flex flex-col h-full gap-2">
+        {/* header */}
+        <header className="w-full rounded-t-2xl border-b-2 border-slate-100">
           <img
             className="inline-block w-full h-auto rounded-t-2xl"
             src={header.image.src}
             alt={header.image.alt}
             onClick={() => navigate(header.link)}
           />
+          <h2 className="py-2 text-lg sm:text-sm md:text-base lg:text-lg font-semibold tracking-tight leading-snug text-stone-800 text-center bg-slate-50">
+            {body.title}
+          </h2>
         </header>
-        <div className="px-6">
-          <p>{body.text}</p>
+        {/* body */}
+        <div className="flex-1 flex flex-col justify-start bg-slate-50">
+          <p className="px-4 sm:text-sm md:text-base lg:text-lg text-stone-700 text-center">
+            {body.text}
+          </p>
         </div>
+        {/* footer */}
         <footer className="px-4">
           <Button variant={cta.variant}>{cta.text}</Button>
         </footer>
