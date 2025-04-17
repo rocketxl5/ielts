@@ -1,4 +1,3 @@
-import { useMemo } from 'react';
 import { Arrows } from '../Arrows';
 import { Card } from '../card/Card';
 import { Indicators } from '../Indicators';
@@ -16,18 +15,8 @@ export const Scroller = ({ cardList }) => {
     cards,
     marginFix,
     gapOffset,
-    scrollerMaxWidth,
   } = useScroller(cardList);
   const { isDesktop, isMobile, isTouch } = useViewportContext();
-  console.log(isDesktop, isMobile, isTouch);
-
-  // const cards = useMemo(() => {
-  //   console.log(extendedCards);
-
-  //   extendedCards.map((card, i) => (t
-  //     <Card key={i} card={card} cardWidth={cardWidth} />
-  //   ));
-  // }, [extendedCards, cardWidth]);
 
   return (
     <section className="relative pt-4 pb-14 snap-x snap-mandatory overscroll-contain [scrollbar-width:none] overflow-x-hidden">

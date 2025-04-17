@@ -5,20 +5,14 @@ const settings = {
   phone: {
     visible: 1,
     gap: 16, // Tailwind gap-4
-    width: 480,
-    padding: 16, // xsm:px-4
   },
   tablet: {
     visible: 3,
     gap: 16, // gap-6
-    width: 640,
-    padding: 16, // md:px-8
   },
   desktop: {
     visible: 3,
     gap: 16, // gap-8
-    width: 768,
-    padding: 16, // lg:px-8
   },
 };
 
@@ -35,7 +29,6 @@ export const useScroller = (cardList) => {
   const [marginFix, setMarginFix] = useState(0);
   const [gapOffset, setGapOffset] = useState(0);
   const [scrollStep, setScrollStep] = useState(0);
-  const [scrollerMaxWidth, setScrollerMaxWidth] = useState(640 - 2 * 16);
   const { isTouch, isPhone, isTablet, isDesktop } = useViewportContext();
 
   // Infinite looping logic and slide handling
@@ -84,19 +77,17 @@ export const useScroller = (cardList) => {
       active = settings.desktop;
     }
 
-    const { gap, padding, visible, width } = active;
+    const { gap, visible } = active;
 
     const containerWidth = containerRef.current.clientWidth;
     const totalGapWidth = (visible - 1) * gap;
     const newCardWidth = (containerWidth - totalGapWidth - gap) / visible;
-    console.log(newCardWidth);
 
     setCloneCount(visible);
     setCardWidth(newCardWidth);
     setScrollStep(newCardWidth + gap);
     setMarginFix(gap / 2);
     setGapOffset(gap);
-    setScrollerMaxWidth(width - 2 * padding);
   }, [isPhone, isTablet, isDesktop]);
 
   useEffect;
@@ -234,6 +225,5 @@ export const useScroller = (cardList) => {
     cards,
     marginFix,
     gapOffset,
-    scrollerMaxWidth,
   };
 };
