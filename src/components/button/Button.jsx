@@ -15,8 +15,6 @@ export const Button = forwardRef(
     },
     ref
   ) => {
-    console.log(variant);
-
     return (
       <button
         className={`${styles[variant] || ''} ${className}`.trim()}

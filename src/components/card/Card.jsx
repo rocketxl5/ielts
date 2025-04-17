@@ -4,7 +4,6 @@ import { Button } from '../button/Button';
 export const Card = ({ header, body, footer, cardWidth }) => {
   const navigate = useNavigate();
   const { cta } = footer;
-  console.log(cta.variant);
 
   return (
     <div
