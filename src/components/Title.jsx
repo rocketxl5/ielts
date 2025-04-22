@@ -1,12 +1,14 @@
-export const Title = ({ title, variant }) => {
+export const Title = ({ children, variant }) => {
   return (
     <>
       {variant === 'page' ? (
         // page title
-        <h1 className="text-center text-2xl font-light p-4">{title}</h1>
+        <h1 className="p-4 mb-6 text-center text-2xl font-semibold border-b">
+          {children}
+        </h1>
       ) : (
         // section title
-        <h2 className="border-b pb-2 mb-4 text-2xl font-semibold">{title}</h2>
+        <h2 className="border-b pb-2 mb-4 text-xl">{children}</h2>
       )}
     </>
   );

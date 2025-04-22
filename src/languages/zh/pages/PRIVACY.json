@@ -1,3 +1,52 @@
 {
-  "title": "隱私權政策"
+  "title": "隱私權政策",
+  "intro": "<p class=\"mb-2\">感謝您選擇IELTS7線上平台（以下稱「我們」）。保護您的隱私是我們的首要任務。</p><p class=\"mb-2\">本政策說明我們如何收集、處理、管理您的資料，以及您可行使的權利。</p>",
+  "sections": [
+    {
+      "title": "同意隱私政策",
+      "content": "<p class=\"mb-2\">使用本網站即表示您同意本隱私聲明所述之內容，允許我們依本政策收集、處理及使用您的個人資料。</p>"
+    },
+    {
+      "title": "個人資料收集類型",
+      "content": "<p class=\"mb-2\">我們會收集以下類型的個人資料：</p>",
+      "list": [
+        "<span class=\"font-semibold\">&bull; 身分識別：</span> 姓名、地址、電子郵件、電話、社群帳號",
+        "<span class=\"font-semibold\">&bull; 個人詳情：</span> 出生日期、性別、出生地",
+        "<span class=\"font-semibold\">&bull; 財務資料：</span> 信用卡/簽帳卡資訊、銀行帳戶資訊",
+        "<span class=\"font-semibold\">&bull; 付款資訊：</span> 信用卡/簽帳卡資訊、銀行帳戶",
+        "<span class=\"font-semibold\">&bull; 交易紀錄：</span> 付款方式與歷程",
+        "<span class=\"font-semibold\">&bull; 安全資訊：</span> 密碼",
+        "<span class=\"font-semibold\">&bull; 裝置數據：</span> 硬體/軟體規格、IP位址、Cookie、裝置定位",
+        "<span class=\"font-semibold\">&bull; 其他資料：</span> 課程諮詢、學習筆記、報告等 ※ 購買課程時，付款資訊將透過合作支付平台處理"
+      ]
+    },
+    {
+      "title": "資料使用與處理",
+      "content": "<p class=\"mb-2\">收集資料將使用於：提供服務、維護網站、改善產品、技術支援及資安防護。</p><p class=\"mb-2\">並協助您管理課程（如觀看教學影片、提交作業等）。</p>"
+    },
+    {
+      "title": "個人資料分享原則",
+      "content": "<p class=\"mb-2\">除非法律要求或為保護用戶權益，我們不會在未經您同意時分享資料。</p><p class=\"mb-2\">若與第三方合作，將依其隱私條款處理。</p><p class=\"mb-2\">※ 若遇併購情況，您的資料可能轉移予新經營主體，我們將事先通知並確保遵循隱私規範。</p><p class=\"mb-2\">※ 請注意網路傳輸無法保證100%安全。</p>"
+    },
+    {
+      "title": "資訊公開範圍",
+      "content": "<p class=\"mb-2\">網站營運地區皆可能處理您的資料。</p><p class=\"mb-2\">若您主動公開內容（如討論區發文），其他用戶皆可瀏覽。</p><p class=\"mb-2\">使用課程互動功能即視同同意相關內容可能被不特定第三方檢視。</p>"
+    },
+    {
+      "title": "隱私政策更新",
+      "content": "<p class=\"mb-2\">本政策可能隨時調整，更新內容自公告日起生效。</p><p class=\"mb-2\">建議定期查閱，若您繼續使用網站即視為接受修訂條款。</p>"
+    },
+    {
+      "title": "個人資料權利",
+      "content": "<p class=\"mb-2\">依《個人資料保護法》第3條，您可行使：</p><p class=\"mb-2\">查詢/請求閱覽、製給複製本、補充/更正、請求停止蒐集/處理/利用、請求刪除。</p><p class=\"mb-2\">請來信 <a class=\"font-semibold text-slate-800\" href=\"mailto:contactus@ielts7.online\">contactus@ielts7.online</a> 辦理。</p><p class=\"mb-2\">※ 您可隨時更新個人資料與密碼以提升服務品質。</p><p class=\"mb-2\">※ 資料將保留至服務終止或您提出刪除請求為止。</p>"
+    },
+    {
+      "title": "第三方連結提醒",
+      "content": "<p class=\"mb-2\">外部網站隱私措施依其政策規範，使用前請詳閱。</p><p class=\"mb-2\">我們不對第三方資料處理負責。</p>"
+    },
+    {
+      "title": "聯絡我們",
+      "content": "<p class=\"mb-2\">若對本政策有任何疑問，請寄信至 <a class=\"font-semibold text-slate-800\" href=\"mailto:contactus@ielts7.online\">contactus@ielts7.online</a>。</p><p class=\"mb-2\">（本翻譯版本已調整法律用語與格式，以符合台灣用戶閱讀習慣）</p>"
+    }
+  ]
 }
