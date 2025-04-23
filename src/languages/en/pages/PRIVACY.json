@@ -1,56 +1,55 @@
 {
   "title": "Privacy Policy",
-  "intro": "Thank you for choosing IELTS7 Online (\"we\" or \"our\"). Protecting your privacy is crucial to us. This policy outlines how we collect, process, and manage your information and how you can control it.",
-  "sections": [
+  "clauses": [
+    {
+      "title": "Privacy Policy",
+      "paragraph": "<p class=\"mb-2\">Thank you for choosing IELTS7 Online (\"we\" or \"our\"). Protecting your privacy is crucial to us.</p> <p class=\"mb-2\">This policy outlines how we collect, process, and manage your information and how you can control it.</p>"
+    },
     {
       "title": "Agreement to Privacy Policy",
-      "text": "By continuing to use this website, you indicate that you have accepted the practices described in this privacy statement and agree to the collection, processing, and use of your personal information by us as outlined herein."
+      "paragraph": "<p class=\"mb-2\">By continuing to use this website, you indicate that you have accepted the practices described in this privacy statement and agree to the collection, processing, and use of your personal information by us as outlined herein.</p>"
     },
     {
       "title": "Collection of Personal Data We Collect",
+      "paragraph": "<p class=\"mb-2\">We collect the following types of personal data:</p>",
       "list": [
-        "Personal identification: name, address, email, phone, social accounts.",
-        "Personal details: birthdate, gender, birthplace.",
-        "Financial data: credit/debit card details, bank account information.",
-        "Financial transactions: payment records, methods.",
-        "Security details: passwords.",
-        "Computer/mobile data: hardware/software specs, IP addresses, cookies, device location.",
-        "Unclassified data: course inquiries, notes, reports, etc., as per requested information.",
-        "When you purchase courses, financial data is collected via our payment partner."
-      ],
-      "text": "By continuing to use this website, you indicate that you have accepted the practices described in this privacy statement and agree to the collection, processing, and use of your personal information by us as outlined herein."
+        "<span class=\"font-semibold\">&bull; Personal identification :</span> name, address, email, phone, social accounts.",
+        "<span class=\"font-semibold\">&bull; Personal details :</span> birthdate, gender, birthplace.",
+        "<span class=\"font-semibold\">&bull; Financial data :</span> credit/debit card details, bank account information.",
+        "<span class=\"font-semibold\">&bull; Financial transactions :</span> payment records, methods.",
+        "<span class=\"font-semibold\">&bull; Security details :</span> passwords.",
+        "<span class=\"font-semibold\">&bull; Computer/mobile data :</span> hardware/software specs, IP addresses, cookies, device location.",
+        "<span class=\"font-semibold\">&bull; Unclassified data :</span> course inquiries, notes, reports, etc., as per requested information.",
+        "<span class=\"font-semibold\">&bull; When you purchase courses :</span> financial data is collected via our payment partner."
+      ]
     },
     {
       "title": "Use and Processing",
-      "text": "We use collected data for services, site maintenance, product enhancement, tech support, and cybersecurity. Your data aids in course management (e.g., watching videos, submitting assignments)."
+      "paragraph": "<p class=\"mb-2\">We use collected data for services, site maintenance, product enhancement, tech support, and cybersecurity.</p><p class=\"mb-2\">Your data aids in course management (e.g., watching videos, submitting assignments).</p>"
     },
     {
-      "title": "Personal Data Sharingy",
-      "text": "We won't share your data without consent, except as legally required or to protect users. Third-party cooperation follows their privacy terms. \n\nDuring mergers or acquisitions, your data might be transferred, with notice and adherence to the new entity's privacy terms.\n\nDuring mergers or acquisitions, your data might be transferred, with notice and adherence to the new entity's privacy terms.\n\nWhile we strive for data security, internet transmission/storage isn't entirely secure."
+      "title": "Personal Data Sharing",
+      "paragraph": "<p class=\"mb-2\">We won't share your data without consent, except as legally required or to protect users.</p><p class=\"mb-2\">Third-party cooperation follows their privacy terms. <p class=\"mb-2\">During mergers or acquisitions, your data might be transferred, with notice and adherence to the new entity's privacy terms.</p>"
     },
     {
       "title": "Information Sharing",
-      "text": "Data is processed where the site operates. Publicly shared content is accessible to all. When using course features, you agree that related content may be viewed by unspecified third parties."
+      "paragraph": "<p class=\"mb-2\">Data is processed where the site operates. Publicly shared content is accessible to all.</p> <p class=\"mb-2\">When using course features, you agree that related content may be viewed by unspecified third parties.</p>"
     },
     {
       "title": "Privacy Statement Updates",
-      "text": "The statement may change, effective upon posting. Regularly check for updates. By continuing to use the website, you indicate acceptance of the revised terms."
+      "paragraph": "<p class=\"mb-2\">The statement may change, effective upon posting. Regularly check for updates.</p> <p class=\"mb-2\">By continuing to use the website, you indicate acceptance of the revised terms.</p>"
     },
     {
       "title": "Rights Regarding Personal Data",
-      "text": "As per Personal Data Protection Act Article 3, you have rights to access, copy, correct, delete, or cease data collection/processing/use. Email contactus@ielts7.online to exercise these rights.\n\nYou can update your information/password anytime for improved services.\n\nYour data remains during service or until requested deletion.."
+      "paragraph": "<p class=\"mb-2\">As per Personal Data Protection Act Article 3, you have rights to access, copy, correct, delete, or cease data collection / processing / use.</p><p class=\"mb-2\"> Email us at <a class=\"font-semibold text-slate-800\" href=\"mailto:contactus@ielts7.online\">contactus@ielts7.online</a> to exercise these rights.</p><p class=\"mb-2\">You can update your information and password anytime for improved services.</p><p class=\"mb-2\">Your data remains during service or until requested deletion.</p>"
     },
     {
       "title": "Third-Party Links",
-      "text": "External links subject you to their privacy terms. Read before use. We're not liable for third-party data practices."
+      "paragraph": "<p class=\"mb-2\">External links subject you to their privacy terms.</p> <p class=\"mb-2\">Read before use. We're not liable for third-party data practices.</p>"
     },
     {
       "title": "Contact Us",
-      "text": "For any queries about this policy, email us at contactus@ielts7.online"
-    },
-    {
-      "title": "Third-Party Links",
-      "text": "External links subject you to their privacy terms. Read before use. We're not liable for third-party data practices."
+      "paragraph": "<p class=\"mb-2\">Email us at <a class=\"font-semibold text-slate-800\" href=\"mailto:contactus@ielts7.online\">contactus@ielts7.online</a> for any queries about this policy.</p>"
     }
   ]
 }
