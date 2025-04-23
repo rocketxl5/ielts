@@ -1,5 +1,5 @@
 import { Link, useNavigate } from 'react-router-dom';
-import { Title } from '../Title';
+import { Title } from '../title/Title';
 import { ReactIconBtn } from '../button/reactIconBtn/ReactIconBtn';
 
 export const Section = ({ section }) => {

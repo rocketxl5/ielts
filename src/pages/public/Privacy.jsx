@@ -1,31 +1,29 @@
 import { Page } from '../../components/Page';
-import { Title } from '../../components/Title';
+import { Title } from '../../components/title/Title';
 import { useTranslationContext } from '../../contexts/translation/useTranslationContext';
 
 export const Privacy = () => {
   const { translate } = useTranslationContext();
   const privacy = translate('privacy');
-  console.log(privacy);
 
-  const { title, intro, sections } = privacy;
+  const { title, intro, clauses } = privacy;
 
   return (
-    <Page title={title}>
+    <Page>
       <div className="text-sm">
         <Title variant="page">{title}</Title>
         <p dangerouslySetInnerHTML={{ __html: intro }} className="" />
         <div className="flex flex-col gap-8 mt-8">
-          {sections.map((section, i) => (
+          {clauses.map((clause, i) => (
             <div key={i} className="flex flex-col gap-4">
-              <Title variant="section">{section.title}</Title>
-              {/* <h2 className="text-2xl font-bold">{section.title}</h2> */}
-              <p
-                dangerouslySetInnerHTML={{ __html: section.content }}
+              <Title variant="clause">{clause.title}</Title>
+              <div
+                dangerouslySetInnerHTML={{ __html: clause.paragraph }}
                 className="pl-2"
               />
-              {section.list && (
+              {clause.list && (
                 <ul className="pl-2">
-                  {section.list.map((item, j) => (
+                  {clause.list.map((item, j) => (
                     <li
                       key={j}
                       className="mb-2"
