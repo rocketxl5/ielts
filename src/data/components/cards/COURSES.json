@@ -5,11 +5,14 @@
       "image": {
         "src": "https://storage.ieltstaipei.com/public/images/home/product-course-grammar-beginner.png?t=4e99648",
         "alt": "IELTS beginners grammar course image"
-      },
-      "link": "./courses/grammar-basics"
+      }
     },
+
     "body": {},
     "footer": {
+      "link": {
+        "url": "./courses/grammar-basics"
+      },
       "cta": {
         "type": "add_to_cart",
         "variant": "ternaryBtn",
@@ -23,13 +26,15 @@
       "image": {
         "src": "https://storage.ieltstaipei.com/public/images/home/product-course-grammar-advanced.png?t=4e99648",
         "alt": "IELTS advanced grammar course image"
-      },
-      "link": "./courses/grammar-advanced"
+      }
     },
     "body": {},
     "footer": {
+      "link": {
+        "url": "./courses/grammar-advanced"
+      },
       "cta": {
-         "type": "add_to_cart",
+        "type": "add_to_cart",
         "variant": "ternaryBtn",
         "product": "grammar_advanced_id"
       }
@@ -41,15 +46,17 @@
       "image": {
         "src": "https://storage.ieltstaipei.com/public/images/home/product-course-ielts-beginner.png?t=4e99648",
         "alt": "IELTS beginners course image"
-      },
-      "link": "./courses/ielts-beginner"
+      }
     },
     "body": {},
     "footer": {
+      "link": {
+        "url": "./courses/ielts-basics"
+      },
       "cta": {
-         "type": "add_to_cart",
+        "type": "add_to_cart",
         "variant": "ternaryBtn",
-        "product": "ielts_beginner_id"
+        "product": "ielts_basics_id"
       }
     }
   },
@@ -59,13 +66,15 @@
       "image": {
         "src": "https://storage.ieltstaipei.com/public/images/home/product-course-ielts-advanced.png?t=4e99648",
         "alt": "IELTS advanced course image"
-      },
-      "link": "./courses/ielts-advanced"
+      }
     },
     "body": {},
     "footer": {
+      "link": {
+        "url": "./courses/ielts-advanced"
+      },
       "cta": {
-         "type": "add_to_cart",
+        "type": "add_to_cart",
         "variant": "ternaryBtn",
         "product": "ielts_advanced_id"
       }
@@ -77,15 +86,17 @@
       "image": {
         "src": "https://storage.ieltstaipei.com/public/images/home/products_IELTS_scored_speaking.png?t=4e99648",
         "alt": "IELTS scored speaking course image"
-      },
-      "link": "./courses/ielts-speaking"
+      }
     },
     "body": {},
     "footer": {
+      "link": {
+        "url": "./courses/scored-speaking"
+      },
       "cta": {
-         "type": "add_to_cart",
+        "type": "add_to_cart",
         "variant": "ternaryBtn",
-        "product": "ielts_speaking_id"
+        "product": "scored_speaking_id"
       }
     }
   },
@@ -95,11 +106,13 @@
       "image": {
         "src": "https://storage.ieltstaipei.com/public/images/home/products_IELTS_scored_essay.png?t=4e99648",
         "alt": "IELTS scored essay course image"
-      },
-      "link": "./courses/ielts-essay"
+      }
     },
     "body": {},
     "footer": {
+      "link": {
+        "url": "./courses/scored-essay"
+      },
       "cta": {
         "type": "add_to_cart",
         "variant": "ternaryBtn",
