@@ -1,8 +1,10 @@
-import { useNavigate } from 'react-router-dom';
+import { Link } from 'react-router-dom';
 import { Button } from '../button/Button';
 // import styles from './Card.module.css'
-export const Card = ({ header, body, footer, cardWidth }) => {
-  const navigate = useNavigate();
+export const Card = (props) => {
+  console.log(props);
+
+  const { title, cardWidth, header, body, footer } = props;
   const { cta } = footer;
 
   return (
@@ -12,14 +14,13 @@ export const Card = ({ header, body, footer, cardWidth }) => {
     >
       <div className="flex flex-col h-full gap-4">
         {/* header */}
-        <header className="w-full rounded-t-2xl border-b-2 border-slate-100">
+        <header className="w-full rounded-t-2xl border-slate-100">
           <img
-            className="inline-block w-full h-auto rounded-t-2xl"
+            className="inline-block w-full h-auto mb-2 rounded-t-2xl"
             src={header.image.src}
             alt={header.image.alt}
-            onClick={() => navigate(header.link)}
           />
-          <h2 className="py-2 text-lg sm:text-sm md:text-base lg:text-lg font-semibold tracking-tight leading-snug text-stone-800 text-center bg-slate-50">
+          <h2 className="text-lg sm:text-sm md:text-base lg:text-lg font-semibold tracking-tight leading-snug text-stone-800 text-center bg-slate-50">
             {body.title}
           </h2>
         </header>
@@ -28,7 +29,14 @@ export const Card = ({ header, body, footer, cardWidth }) => {
           <p className="px-4 sm:text-sm text-stone-700">{body.text}</p>
         </div>
         {/* footer */}
-        <footer className="px-4">
+        <footer className="px-4 flex justify-evenly gap-2">
+          <Link
+            to={footer.link.url}
+            state={{ title }}
+            className="inline-block w-full py-2 text-sm font-semibold text-center text-stone-800 border border-stone-300 bg-slate-50 rounded-lg hover:border-stone-400 transition"
+          >
+            {footer.link.text}
+          </Link>
           <Button variant={cta.variant}>{cta.text}</Button>
         </footer>
       </div>

@@ -1,7 +1,7 @@
 .page {
   padding: 1rem; /* p-4 */
-  margin-block: 4rem; /* mb-6 */
   text-align: center; /* text-center */
+  margin-bottom: 2rem; /* mb-8 */
   font-size: 1.5rem; /* text-2xl */
   font-weight: 600; /* font-semibold */
 }
@@ -23,6 +23,14 @@
 .section {
   font-size: 1rem; /* text-base */
   font-weight: 600; /* font-semibold */
+}
+
+.footer {
+    border-bottom: 1px solid currentColor; /* or a specific color if needed */
+    padding-bottom: 0.5rem; /* pb-2 = 8px */
+    margin-bottom: 1rem;     /* mb-4 = 16px */
+    font-size: 1.5rem;       /* text-2xl */
+    font-weight: 600;        /* font-semibold */
 }
 
 .subsection {

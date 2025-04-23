@@ -1,14 +1,16 @@
 [
   {
     "type": "courses",
-    "header": {
-      "title": "Grammar Basic"
-    },
+    "title": "Grammar Basics",
+    "header": {},
     "body": {
       "title": "Start strong with Grammar Basics",
       "text": "Grammar Basics is the ideal course for beginners. Build a solid foundation in essential vocabulary and grammar, giving you the confidence you need to begin your English journey the right way."
     },
     "footer": {
+      "link": {
+        "text": "Learn More 🚀"
+      },
       "cta": {
         "text": "Add to Cart"
       }
@@ -16,14 +18,16 @@
   },
   {
     "type": "courses",
-    "header": {
-      "title": "Grammar Advanced"
-    },
+    "title": "Grammar Advanced",
+    "header": {},
     "body": {
       "title": "Take your English to the next level",
       "text": "Already know the basics? Grammar Advanced is your next step. You’ll build essential vocabulary and gain a deeper understanding of English grammar—key skills needed to reach IELTS 7.0."
     },
     "footer": {
+      "link": {
+        "text": "Learn More 🚀"
+      },
       "cta": {
         "text": "Add to Cart"
       }
@@ -31,14 +35,16 @@
   },
   {
     "type": "courses",
-    "header": {
-      "title": "IELTS Basic"
-    },
+    "title": "IELTS Basics",
+    "header": {},
     "body": {
       "title": "Master IELTS fundamentals",
       "text": "IELTS Basics introduces you to the test format, scoring criteria, and a step-by-step method to master IELTS reading, speaking, listening, and essay writing."
     },
     "footer": {
+      "link": {
+        "text": "Learn More 🚀"
+      },
       "cta": {
         "text": "Add to Cart"
       }
@@ -46,14 +52,16 @@
   },
   {
     "type": "courses",
-    "header": {
-      "title": "IELTS Advanced"
-    },
+    "title": "IELTS Advanced",
+    "header": {},
     "body": {
       "title": "Target IELTS 7.0 and beyond",
       "text": "If you’re currently at IELTS level 5 or 6, IELTS Advanced is for you. This course offers in-depth materials and expert techniques to help you reach level 7.0 or higher."
     },
     "footer": {
+      "link": {
+        "text": "Learn More 🚀"
+      },
       "cta": {
         "text": "Add to Cart"
       }
@@ -61,14 +69,16 @@
   },
   {
     "type": "courses",
-    "header": {
-      "title": "Scored Speaking"
-    },
+    "title": "Scored Speaking",
+    "header": {},
     "body": {
       "title": "Boost your speaking skills",
       "text": "Boost your IELTS Speaking score with mock tests supervised by professional teachers, featuring personalized feedback."
     },
     "footer": {
+      "link": {
+        "text": "Learn More 🚀"
+      },
       "cta": {
         "text": "Add to Cart"
       }
@@ -76,14 +86,16 @@
   },
   {
     "type": "courses",
-    "header": {
-      "title": "Scored Essay"
-    },
+    "title": "Scored Essay",
+    "header": {},
     "body": {
       "title": "Improve your writing proficiency",
       "text": "IELTS Scored Essay prepares you for the real exam with mock essay tests and detailed, one-on-one feedback from a professional teacher to help you improve."
     },
     "footer": {
+      "link": {
+        "text": "Learn More 🚀"
+      },
       "cta": {
         "text": "Add to Cart"
       }

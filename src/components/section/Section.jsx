@@ -11,7 +11,7 @@ export const Section = ({ section }) => {
   };
   return (
     <section>
-      <Title title={title} variant="section" />
+      <Title variant="footer">{title}</Title>
       {type === 'navigation' ? (
         <ul className="pl-2">
           {links.map((link, i) => {

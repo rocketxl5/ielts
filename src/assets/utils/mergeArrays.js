@@ -51,11 +51,19 @@ export const mergeArrays = (array1, array2, arrayType) => {
             return array1.map((item, index) => ({
                 ...item,
                 ...array2[index],
-                header: { ...item.header, ...array2[index]?.header },
-                body: { ...item.body, ...array2[index]?.body },
+                body: {
+                    ...item.body,
+                    ...array2[index]?.body,
+                },
                 footer: {
                     ...item.footer,
                     ...array2[index]?.footer,
+                    link: {
+                        ...item.footer?.link,
+                        ...array2[index]?.footer?.link,
+                        text: array2[index]?.footer?.link?.text || item.footer?.link?.text,
+                        url: array2[index]?.footer?.link?.url || item.footer?.link?.url,
+                    },
                     cta: {
                         ...item.footer?.cta,
                         ...array2[index]?.footer?.cta,
