@@ -4,10 +4,10 @@
     "text": "Courses",
     "submenu": [
       {
-        "text": "IELTS Grammar Basics"
+        "text": "Grammar Basics"
       },
       {
-        "text": "IELTS Grammar Advanced"
+        "text": "Grammar Advanced"
       },
       {
         "text": "IELTS Basics"
@@ -16,10 +16,10 @@
         "text": "IELTS Advanced"
       },
       {
-        "text": "IELTS Scored Speaking"
+        "text": "Scored Speaking"
       },
       {
-        "text": "IELTS Scored Essay"
+        "text": "Scored Essay"
       }
     ]
   },
@@ -28,13 +28,13 @@
     "text": "Mock Tests",
     "submenu": [
       {
-        "text": "Free Trial"
+        "text": "Budget Plan"
       },
       {
-        "text": "Basic Account"
+        "text": "Professional Plan"
       },
       {
-        "text": "Premium Account"
+        "text": "Executive Plan"
       }
     ]
   },

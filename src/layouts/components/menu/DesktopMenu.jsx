@@ -17,7 +17,11 @@ export const DesktopMenu = ({ options }) => {
             handleMouseEnter={() => setOpenIndex(i)}
             handleMouseLeave={() => setOpenIndex(null)}
           >
-            <NavLink className={styles.navLink} to={option.url}>
+            <NavLink
+              className={styles.navLink}
+              to={option.url}
+              state={{ title: option.text }}
+            >
               <span>{option.text}</span>
             </NavLink>
             {option.submenu && (

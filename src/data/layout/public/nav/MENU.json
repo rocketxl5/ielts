@@ -4,10 +4,10 @@
      "url": "../courses",
      "submenu": [
        {
-         "url": "./courses/ielts-grammar-basics"
+         "url": "./courses/grammar-basics"
        },
        {
-         "url": "./courses/ielts-grammar-advanced"
+         "url": "./courses/grammar-advanced"
        },
        {
          "url": "./courses/ielts-basics"
@@ -16,10 +16,10 @@
          "url": "./courses/ielts-advanced"
        },
        {
-         "url": "./courses/ielts-scored-speaking"
+         "url": "./courses/scored-speaking"
        },
        {
-         "url": "./courses/ielts-scored-essay"
+         "url": "./courses/scored-essay"
        }
      ]
    },
@@ -28,13 +28,13 @@
      "url": "../mocktests",
      "submenu": [
        {
-         "url": "./mocktests/free-trial"
+         "url": "./mocktests/budget-plan"
        },
        {
-         "url": "./mocktests/basic-account"
+         "url": "./mocktests/professional-plan"
        },
        {
-         "url": "./mocktests/premium-account"
+         "url": "./mocktests/executive-plan"
        }
      ]
    },
