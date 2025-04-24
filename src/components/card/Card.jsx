@@ -2,7 +2,7 @@ import { Link } from 'react-router-dom';
 import { Button } from '../button/Button';
 // import styles from './Card.module.css'
 export const Card = (props) => {
-  console.log(props);
+  // console.log(props);
 
   const { title, cardWidth, header, body, footer } = props;
   const { cta } = footer;

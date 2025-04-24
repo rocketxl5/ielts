@@ -4,10 +4,10 @@
     "text": "課程",
     "submenu": [
       {
-        "text": "IELTS 文法基礎"
+        "text": "文法基礎"
       },
       {
-        "text": "IELTS 文法進階"
+        "text": "文法進階"
       },
       {
         "text": "IELTS 基礎"
@@ -16,10 +16,10 @@
         "text": "IELTS 進階"
       },
       {
-        "text": "IELTS 口說測試"
+        "text": "口說測試"
       },
       {
-        "text": "IELTS 作文測試"
+        "text": "作文測試"
       }
     ]
   },
@@ -28,13 +28,13 @@
     "text": "模擬測驗",
     "submenu": [
       {
-        "text": "免費試用"
+        "text": "預算方案"
       },
       {
-        "text": "基礎帳戶"
+        "text": "專業方案"
       },
       {
-        "text": "高級帳戶"
+        "text": "行政方案"
       }
     ]
   },

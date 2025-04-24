@@ -12,15 +12,12 @@ export const Submenu = ({ index, isOpen = false, options, variant }) => {
       {options.map((option, i) => {
         return (
           <ListItem key={i} variant={variant}>
-            <NavLink className={styles.subLink} to={option.url}>
+            <NavLink
+              className={styles.subLink}
+              to={option.url}
+              state={{ title: option.text }}
+            >
               <div className="leading-[3rem] text-lg h-full flex items-center gap-4">
-                {/* {option.image && (
-                  <img
-                    className="max-w-8 h-fit aspect-square rounded-full bg-no-repeat bg-slate-100"
-                    src={option.image.src}
-                    alt={option.image.alt}
-                  />
-                )} */}
                 {option.text}
               </div>
             </NavLink>
