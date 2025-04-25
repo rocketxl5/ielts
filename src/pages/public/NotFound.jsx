@@ -1,5 +1,14 @@
+import { useLocation } from 'react-router-dom';
 import { Page } from '../../components/Page';
+import { Title } from '../../components/title/Title';
 
 export const NotFound = () => {
-  return <Page title="notfound.title"></Page>;
+  const location = useLocation();
+  const { title } = location.state || {};
+
+  return (
+    <Page>
+      <Title variant="page">{title}</Title>
+    </Page>
+  );
 };

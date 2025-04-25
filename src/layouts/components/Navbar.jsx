@@ -1,10 +1,12 @@
-import { useNavigate } from 'react-router-dom';
+import { Link } from 'react-router-dom';
 import { DesktopMenu } from './menu/DesktopMenu';
+import { Icon } from '../../components/icon/Icon';
 import { MobileMenu } from './menu/MobileMenu';
 import { ReactIconBtn } from '../../components/button/reactIconBtn/ReactIconBtn';
 import { HamburgerBtn } from '../../components/button/hamburgerBtn/HamburgerBtn';
 import { TranslationBtn } from '../../components/button/translationBtn/TranslationBtn';
 import { useTranslationContext } from '../../contexts/translation/useTranslationContext';
+import { groupByType } from '../../assets/utils/groupByType';
 
 const value = {
   color: '#F1F5F9',
@@ -12,9 +14,11 @@ const value = {
 };
 
 export const Navbar = ({ auth, isMobile }) => {
-  const navigate = useNavigate();
   const { translate } = useTranslationContext();
-  const menu = translate('publicNav');
+  const menu = translate(!auth ? 'publicMenu' : 'authMenu');
+  const icons = groupByType(translate('icons.navigation'));
+
+  const { signin, cart } = icons;
 
   return (
     <div className="flex gap-8 h-full">
@@ -36,16 +40,22 @@ export const Navbar = ({ auth, isMobile }) => {
         <TranslationBtn />
         {/* Signin button */}
         {!auth && (
-          <ReactIconBtn
-            icon={{ type: 'signin', value: value, variant: 'headerIconBtn' }}
-            handleClick={() => navigate('./signin')}
-          />
+          <Link
+            className="flex items-center justify-center w-full h-full bg-transparent border-none"
+            to={signin.url}
+            state={{ title: signin.text }}
+          >
+            <Icon type={signin.name} value={value} />
+          </Link>
         )}
         {/* Cart button */}
-        <ReactIconBtn
-          icon={{ type: 'cart', value: value, variant: 'headerIconBtn' }}
-          handleClick={() => navigate('./cart')}
-        />
+        <Link
+          className="flex items-center justify-center w-full h-full bg-transparent border-none"
+          to={cart.url}
+          state={{ title: cart.text }}
+        >
+          <Icon type={cart.name} value={value} />
+        </Link>
         {/* Only render HamburgerBtn on mobile */}
         {isMobile && <HamburgerBtn />}
       </div>

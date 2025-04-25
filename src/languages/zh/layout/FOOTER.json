@@ -40,20 +40,6 @@
   },
   {
     "type": "social",
-    "title": "關注我們",
-    "icons": [
-      {
-        "type": "facebook",
-        "title": "Facebook"
-      },
-      {
-        "type": "instagram",
-        "title": "Instagram"
-      },
-      {
-        "type": "youtube",
-        "title": "YouTube"
-      }
-    ]
+    "title": "關注我們"
   }
 ]

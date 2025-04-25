@@ -212,7 +212,7 @@ export const useScroller = (cardList) => {
   // Memoized rendering of cards to optimize re-renders
   const cards = useMemo(() => {
     return extendedCards.map((card, i) => (
-      <Card key={i} {...card} cardWidth={cardWidth} />
+      <Card key={i} {...card} cardWidth={cardWidth} isScrollable={true} />
     ));
   }, [extendedCards]);
 

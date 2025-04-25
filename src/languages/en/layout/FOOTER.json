@@ -40,20 +40,6 @@
   },
   {
     "type": "social",
-    "title": "Follow Us",
-    "icons": [
-      {
-        "type": "facebook",
-        "title": "Facebook"
-      },
-      {
-        "type": "instagram",
-        "title": "Instagram"
-      },
-      {
-        "type": "youtube",
-        "title": "YouTube"
-      }
-    ]
+    "title": "Follow Us"
   }
 ]
