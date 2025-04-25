@@ -38,6 +38,7 @@ export const TranslationProvider = ({ children }) => {
     const lang = getValueByPath(translations[language], path);
     const data = getValueByPath(appData, path);
 
+    // console.log(getFirstKey(path));
     if (lang && data) {
       return mergeArrays(lang, data, getFirstKey(path));
     }

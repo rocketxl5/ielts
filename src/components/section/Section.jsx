@@ -1,10 +1,12 @@
-import { Link, useNavigate } from 'react-router-dom';
+import { Link } from 'react-router-dom';
+import { Icon } from '../icon/Icon';
 import { Title } from '../title/Title';
 import { ReactIconBtn } from '../button/reactIconBtn/ReactIconBtn';
 
-export const Section = ({ section }) => {
-  const { title, type, text = '', links, href, icons } = section;
-  const navigate = useNavigate();
+export const Section = ({ section, icons }) => {
+  const { title, type, text = '', links, href } = section;
+  console.log(icons);
+
   const value = {
     color: '#F1F5F9',
     size: '2rem',
@@ -40,19 +42,18 @@ export const Section = ({ section }) => {
         </div>
       ) : type === 'social' ? (
         <ul className="flex gap-8 pl-2 mb-4">
-          {icons.map((icon, i) => {
-            const { type, url } = icon;
+          {icons?.map((icon, i) => {
+            const { text, type, url } = icon;
             return (
-              <li key={i} className="inline-block">
-                <ReactIconBtn
-                  icon={{
-                    type: type,
-                    value: value,
-                    variant: 'headerIconBtn',
-                  }}
-                  handleClick={() => navigate(url)}
-                />
-              </li>
+              <a
+                key={i}
+                href={url}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={text}
+              >
+                <Icon type={type} value={value} />
+              </a>
             );
           })}
         </ul>

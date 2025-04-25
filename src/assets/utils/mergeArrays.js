@@ -6,7 +6,7 @@ export const mergeArrays = (array1, array2, arrayType) => {
     }
 
     switch (arrayType) {
-        case 'publicNav':
+        case 'publicMenu':
             return array1.map(item1 => {
                 const item2 = array2.find(item => item.type === item1.type) || {};
 
@@ -29,19 +29,22 @@ export const mergeArrays = (array1, array2, arrayType) => {
                     ...(item2.links?.[i] || {})
                 })) || item2.links;
 
-                const mergedIcons = item1.icons?.map((icon, i) => ({
-                    ...icon,
-                    ...(item2.icons?.[i] || {})
-                })) || item2.icons;
-
                 return {
                     ...item1,
                     ...item2,
                     ...(mergedLinks && { links: mergedLinks }),
-                    ...(mergedIcons && { icons: mergedIcons })
                 };
             });
-
+        case 'icons':
+            return array1.map(item1 => {
+                // Find the corresponding item from the second array based on the 'type'
+                const item2 = array2.find(item => item.type === item1.type) || {};
+                // Merge the two items by spreading their properties
+                return {
+                    ...item1,
+                    ...item2 // This will add properties from item2 (e.g., 'text')
+                };
+            });
         case 'hero':
             return array1.map((item, i) => ({
                 ...item,

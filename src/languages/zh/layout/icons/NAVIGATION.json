@@ -1,0 +1,5 @@
+[
+  {"type": "signin", "name": "signin", "text": "登入"},
+  {"type": "cart", "name": "cart", "text": "購物車"}
+]
+
