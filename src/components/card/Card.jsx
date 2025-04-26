@@ -19,7 +19,8 @@ export const Card = ({ title, header, body, footer, cardWidth, isScrollable = fa
 
   return (
     <div
-    className={wrapperClasses} style={isScrollable && { maxWidth: cardWidth }}
+      className={wrapperClasses}
+      style={isScrollable && { maxWidth: cardWidth }}
     >
       <div className="flex flex-col h-full gap-4">
         {/* Header */}
@@ -40,9 +41,7 @@ export const Card = ({ title, header, body, footer, cardWidth, isScrollable = fa
 
         {/* Body */}
         <div className="flex-1 flex flex-col justify-start bg-slate-50 tracking-tight leading-snug">
-          {text && (
-            <p className="px-4 sm:text-sm text-stone-700">{text}</p>
-          )}
+          {text && <p className="px-4 sm:text-sm text-stone-700">{text}</p>}
         </div>
 
         {/* Footer */}
@@ -51,14 +50,13 @@ export const Card = ({ title, header, body, footer, cardWidth, isScrollable = fa
             <Link
               to={link.url}
               state={{ title }}
-              className="inline-block w-full py-2 text-sm font-semibold text-center text-stone-800 border border-stone-300 bg-slate-50 rounded-lg hover:border-stone-400 transition"
+              // className="inline-block w-full py-2 text-sm font-semibold text-center text-stone-800 border border-stone-300 bg-slate-50 rounded-lg hover:border-stone-400 transition"
+              className="linkBtn"
             >
               {link.text}
             </Link>
           )}
-          {cta?.text && (
-            <Button variant={cta.variant}>{cta.text}</Button>
-          )}
+          {cta?.text && <Button variant={cta.variant}>{cta.text}</Button>}
         </footer>
       </div>
     </div>

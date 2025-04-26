@@ -17,7 +17,7 @@ export const Button = forwardRef(
   ) => {
     return (
       <button
-        className={`${styles[variant] || ''} ${className}`.trim()}
+        className={`${variant || ''} ${className}`.trim()}
         name={name}
         type={type}
         disabled={disabled}
