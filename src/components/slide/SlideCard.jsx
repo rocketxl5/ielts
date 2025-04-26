@@ -4,8 +4,6 @@ export const SlideCard = ({ card, link }) => {
   const { position, text, title } = card;
   const { caption, url, variant, state } = link;
 
-  console.log(position);
-
   const positionClasses = {
     left: 'justify-start',
     right: 'justify-end',
@@ -14,9 +12,9 @@ export const SlideCard = ({ card, link }) => {
 
   return (
     <div
-      className={`absolute top-0 flex w-full p-4 md:px-20 md:pt-8 lg:px-36 lg:pt-12 lz-10 ${positionClasses[position]}`}
+      className={`absolute top-0 flex w-full p-4 md:px-20 md:pt-8 lg:px-36 lg:pt-24 3xl:px-[468px] 3xl:pt-40 z-10 ${positionClasses[position]}`}
     >
-      <div className="relative w-full max-w-96 lg:max-w-lg min-w-80 min-h-44">
+      <div className="relative w-full max-w-96 lg:max-w-lg min-w-80 min-h-44 2xl:min-h-52">
         {/* Background "glass" layer */}
         <div className="absolute inset-0 bg-slate-50 opacity-60 rounded z-0" />
 
