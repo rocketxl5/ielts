@@ -46,10 +46,27 @@ export const mergeArrays = (array1, array2, arrayType) => {
                 };
             });
         case 'hero':
-            return array1.map((item, i) => ({
-                ...item,
-                ...array2[i]
-            }));
+            return array1.map((item, i) => {
+                const dataItem = array2[i] || {};
+
+                return {
+                    // Merge all top-level fields from data
+                    ...dataItem,
+
+                    // Deep merge the card object
+                    card: {
+                        ...dataItem.card,
+                        ...item.card,
+                    },
+
+                    // Deep merge the link object
+                    link: {
+                        ...dataItem.link,
+                        ...item.link,
+                    }
+                };
+            });
+
         case 'cards':
             return array1.map((item, index) => ({
                 ...item,

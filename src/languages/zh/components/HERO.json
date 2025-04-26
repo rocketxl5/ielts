@@ -1,23 +1,29 @@
 [
   {
-    "caption": {
+    "card": {
       "title": "無比的 IELTS 模擬考",
-      "text": "準備 IELTS 的最佳方法！",
-      "btn": "試看覓"
+      "text": "準備 IELTS 的最佳方法！"
+    },
+    "link": {
+      "caption": "試看覓"
     }
   },
   {
-    "caption": {
+    "card": {
       "title": "彈性符合恁的需求",
-      "text": "無限制使用線上課程佮練習。",
-      "btn": "進一步了解"
+      "text": "無限制使用線上課程佮練習。"
+    },
+    "link": {
+      "caption": "進一步了解"
     }
   },
   {
-    "caption": {
+    "card": {
       "title": "成功所需要的一切",
-      "text": "從基礎到進階的課程。",
-      "btn": "報名"
+      "text": "從基礎到進階的課程。"
+    },
+    "link": {
+      "caption": "報名"
     }
   }
 ]

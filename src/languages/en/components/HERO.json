@@ -1,26 +1,32 @@
 [
   {
-    "caption": {
-      "position": "right",
+    "card": {
       "title": "IELTS Mock Tests Like No Other",
-      "text": "The best way to be IELTS-prepared!",
-      "btn": "Try Now"
+      "text": "The best way to be IELTS-prepared!"
+    },
+    "link": {
+      "caption": "Try Now",
+      "state": "Free Mock Test Trial"
     }
   },
   {
-    "caption": {
-      "position": "left",
+    "card": {
       "title": "Flexibility To Fit Your Needs",
-      "text": "Unlimited access to online courses and exercises.",
-      "btn": "Learn More"
+      "text": "Unlimited access to online courses and exercises."
+    },
+    "link": {
+      "caption": "Learn More",
+      "state": "Courses"
     }
   },
   {
-    "caption": {
-      "position": "left",
+    "card": {
       "title": "Everything You Need To Succeed",
-      "text": "Basic to Advanced Courses.",
-      "btn": "Sign Up"
+      "text": "Basic to Advanced Courses."
+    },
+    "link": {
+      "caption": "Sign Up",
+      "state": "Sign Up"
     }
   }
 ]
