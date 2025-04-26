@@ -8,3 +8,28 @@
 
 /* Import Tailwind's utility classes */
 @tailwind utilities;
+
+/* Custom styles can be added below this comment */
+@layer components {
+    .baseBtn {
+      @apply inline-block w-32 py-2 text-sm leading-5 text-center font-semibold transition-opacity;
+    }
+  
+    .primaryBtn {
+      @apply baseBtn border border-sky-600 bg-sky-600 text-slate-50;
+    }
+  
+    .secondaryBtn {
+      @apply baseBtn border border-green-600 bg-green-600 text-slate-50;
+    }
+
+    .ternaryBtn {
+        @apply baseBtn border border-yellow-400 bg-yellow-400 text-slate-900;
+      }
+  
+    .linkBtn {
+      @apply baseBtn border-transparent bg-transparent text-sky-600;
+    }
+  }
+  
+  

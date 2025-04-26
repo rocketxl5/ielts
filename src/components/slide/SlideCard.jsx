@@ -1,25 +1,38 @@
-import { useNavigate } from 'react-router-dom';
-import { Button } from '../button/Button';
+import { Link } from 'react-router-dom';
 
-export const SlideCard = ({ button, caption }) => {
-  const {variant, name, url} = button;
-  const { title, text, btn } = caption;
-    const navigate = useNavigate();
-  
-    return (
-      <div className="absolute top-0 flex justify-center w-full min-h-44 min-w-80 p-4 z-10 rounded">
-        <div className="absolute p-4 w-11/12 min-h-44 max-w-md min-w-80 bg-slate-50 opacity-40 z-0"></div>
-        <div className="absolute p-4 w-11/12 min-h-44 max-w-md min-w-80 flex flex-col">
+export const SlideCard = ({ card, link }) => {
+  const { position, text, title } = card;
+  const { caption, url, variant, state } = link;
+
+  console.log(position);
+
+  const positionClasses = {
+    left: 'justify-start',
+    right: 'justify-end',
+    center: 'justify-center',
+  };
+
+  return (
+    <div
+      className={`absolute top-0 flex w-full p-4 md:px-20 md:pt-8 lg:px-36 lg:pt-12 lz-10 ${positionClasses[position]}`}
+    >
+      <div className="relative w-full max-w-96 lg:max-w-lg min-w-80 min-h-44">
+        {/* Background "glass" layer */}
+        <div className="absolute inset-0 bg-slate-50 opacity-60 rounded z-0" />
+
+        {/* Card content */}
+        <div className="relative z-10 p-4 flex flex-col h-full">
           <header className="pb-2 mb-2 border-b border-slate-950">
             <h2 className="font-bold text-xl">{title}</h2>
           </header>
-          <p className="text-sm mb-2">{text}</p>
+          <p className="mb-2 font-semibold text-sm">{text}</p>
           <div className="mt-auto text-right">
-            <Button  variant={variant} name={name} handleClick={() => navigate(url)} >
-              {btn}
-            </Button>
+            <Link className={variant} to={url} state={{ title: state }}>
+              {caption}
+            </Link>
           </div>
         </div>
       </div>
-    );
-  };
+    </div>
+  );
+};

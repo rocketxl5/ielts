@@ -26,10 +26,12 @@
       "src": "https://storage.ieltstaipei.com/public/images/home/IELTS_online_home_im_02.jpg",
       "alt": "Test Your Skills Slide"
     },
-    "button": {
+    "card": {
+      "position": "right"
+    },
+    "link": {
       "variant": "primaryBtn",
-      "name": "trial",
-      "url": "./mocktests"
+      "url": "./mocktests/free-trial"
     }
   },
   {
@@ -59,9 +61,11 @@
       "src": "https://storage.ieltstaipei.com/public/images/home/IELTS_online_home_im_01.jpg",
       "alt": "Flexibility To Fit Your Needs Slide"
     },
-    "button": {
+    "card": {
+      "position": "left"
+    },
+    "link": {
       "variant": "primaryBtn",
-      "name": "more",
       "url": "./courses"
     }
   },
@@ -92,9 +96,11 @@
       "src": "https://storage.ieltstaipei.com/public/images/home/IELTS_online_home_im_03.jpg",
       "alt": "Everything You Need To Succeed Slide"
     },
-    "button": {
+    "card": {
+      "position": "left"
+    },
+    "link": {
       "variant": "secondaryBtn",
-      "name": "signup",
       "url": "./signup"
     }
   }

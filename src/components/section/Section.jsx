@@ -5,7 +5,7 @@ import { ReactIconBtn } from '../button/reactIconBtn/ReactIconBtn';
 
 export const Section = ({ section, icons }) => {
   const { title, type, text = '', links, href } = section;
-  console.log(icons);
+  // console.log(icons);
 
   const value = {
     color: '#F1F5F9',
