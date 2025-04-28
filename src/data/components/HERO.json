@@ -24,7 +24,8 @@
     ],
     "image": {
       "src": "https://storage.ieltstaipei.com/public/images/home/IELTS_online_home_im_02.jpg",
-      "alt": "Test Your Skills Slide"
+      "alt": "Test Your Skills Slide",
+      "position": "right"
     },
     "card": {
       "position": "right"
@@ -59,7 +60,8 @@
     ],
     "image": {
       "src": "https://storage.ieltstaipei.com/public/images/home/IELTS_online_home_im_01.jpg",
-      "alt": "Flexibility To Fit Your Needs Slide"
+      "alt": "Flexibility To Fit Your Needs Slide",
+      "position": "center"
     },
     "card": {
       "position": "left"
@@ -94,7 +96,8 @@
     ],
     "image": {
       "src": "https://storage.ieltstaipei.com/public/images/home/IELTS_online_home_im_03.jpg",
-      "alt": "Everything You Need To Succeed Slide"
+      "alt": "Everything You Need To Succeed Slide",
+      "position": "left"
     },
     "card": {
       "position": "left"

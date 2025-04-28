@@ -1,47 +1,39 @@
 import { useState, useEffect } from 'react';
 import { ViewportContext } from './ViewportContext';
 
+// Utility function to detect touch support
+const detectTouchSupport = () => {
+  return (
+    'ontouchstart' in window ||
+    (navigator.maxTouchPoints && navigator.maxTouchPoints > 1) ||
+    window.matchMedia('(pointer: coarse)').matches
+  );
+};
+
 export const ViewportProvider = ({ children }) => {
-  // --- State setup ---
+  const isClient = typeof window !== 'undefined';
 
-  // Check if the screen width is considered mobile (<= 1024px)
-  const [isMobile, setIsMobile] = useState(false);
+  // State to track viewport width and orientation
+  const [viewportWidth, setViewportWidth] = useState(isClient ? window.innerWidth : 1024);
+  const [isPortrait, setIsPortrait] = useState(isClient ? window.innerHeight > window.innerWidth : false);
 
-  // Detect if the device supports touch input
+  // State to track if the device supports touch input
   const [isTouch, setIsTouch] = useState(false);
 
-  // Is a phone-size screen? (<= 640px)
-  const [isPhone, setIsPhone] = useState(false);
-
-  // Is a tablet-size screen? (> 640px and <= 1024px)
-  const [isTablet, setIsTablet] = useState(false);
-
-  // Is a desktop-size screen? (> 1024px)
-  const [isDesktop, setIsDesktop] = useState(false);
-
-  // Track the current width of the viewport
-  const [viewportWidth, setViewportWidth] = useState(window.innerWidth);
-
-  // Detect if the screen is in portrait orientation
-  const [isPortrait, setIsPortrait] = useState(
-    window.innerHeight > window.innerWidth
-  );
-
-  // --- Effect: On mount, setup listeners for resize/orientation changes ---
+  // Effect to handle window resizing and orientation changes
   useEffect(() => {
-    // Detect if the device is touch-capable
-    setIsTouch('ontouchstart' in window || navigator.maxTouchPoints > 0);
+    if (!isClient) return;
 
-    // Handle changes in window size or orientation
+    // Detect touch support once
+    setIsTouch(detectTouchSupport());
+
     const handleResize = () => {
       setViewportWidth(window.innerWidth);
       setIsPortrait(window.innerHeight > window.innerWidth);
     };
 
-    // Listen for resize (triggered on rotation and resizing)
+    // Listen for resize and orientationchange events
     window.addEventListener('resize', handleResize);
-
-    // Optional: orientationchange for some older devices
     window.addEventListener('orientationchange', handleResize);
 
     // Cleanup listeners on unmount
@@ -49,17 +41,14 @@ export const ViewportProvider = ({ children }) => {
       window.removeEventListener('resize', handleResize);
       window.removeEventListener('orientationchange', handleResize);
     };
-  }, []);
+  }, [isClient]);
 
-  // --- Effect: Update layout flags when viewport width changes ---
-  useEffect(() => {
-    setIsMobile(viewportWidth <= 1024);
-    setIsPhone(viewportWidth <= 480);
-    setIsTablet(viewportWidth > 640 && viewportWidth <= 1024);
-    setIsDesktop(viewportWidth > 1024);
-  }, [viewportWidth]);
+  // Dynamic flags based on viewport width
+  const isPhone = viewportWidth <= 480;
+  const isTablet = viewportWidth > 640 && viewportWidth <= 1024;
+  const isMobile = viewportWidth <= 1024;
+  const isDesktop = viewportWidth > 1024;
 
-  // --- Provide all layout and device info to context consumers ---
   return (
     <ViewportContext.Provider
       value={{
@@ -67,7 +56,7 @@ export const ViewportProvider = ({ children }) => {
         isTouch,
         isPhone,
         isTablet,
-        isDesktop,
+        isDesktop, // this will now update dynamically on resize
         isPortrait,
         viewportWidth,
       }}
