@@ -1,3 +1,6 @@
 {
-    "title": "Courses"
+  "12345": {
+    "category": "science",
+    "level": "beginner"
+  }
 }

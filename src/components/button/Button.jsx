@@ -1,5 +1,4 @@
 import { forwardRef } from 'react';
-import styles from './Button.module.css';
 
 export const Button = forwardRef(
   (
@@ -15,6 +14,8 @@ export const Button = forwardRef(
     },
     ref
   ) => {
+    console.log(variant);
+
     return (
       <button
         className={`${variant || ''} ${className}`.trim()}
