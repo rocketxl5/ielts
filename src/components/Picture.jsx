@@ -1,7 +1,7 @@
 export const Picture = ({ sources, image }) => {
-  const { style, src, alt } = image;
+  const { position, src, alt } = image;
   return (
-    <picture className="relative">
+    <picture className="relative h-full">
       {sources.map((source, i) => {
         return (
           <source
@@ -12,7 +12,17 @@ export const Picture = ({ sources, image }) => {
           />
         );
       })}
-      <img className={style} src={src} alt={alt} />
+      <img
+        className={`w-full h-full object-cover ${
+          position === 'left'
+            ? 'object-right'
+            : position === 'right'
+            ? 'object-left'
+            : 'object-center'
+        }`}
+        src={src}
+        alt={alt}
+      />
     </picture>
   );
 };

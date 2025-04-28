@@ -1,21 +1,29 @@
 import { Link } from 'react-router-dom';
 import { Button } from '../button/Button';
 // import styles from './Card.module.css'
-export const Card = ({ title, header, body, footer, cardWidth, isScrollable = false }) => {
+export const Card = ({
+  isTitle,
+  title,
+  header,
+  body,
+  footer,
+  cardWidth,
+  isScrollable = false,
+}) => {
   const wrapperClasses = [
     'w-full',
     'shadow-md',
     'rounded-2xl',
     'bg-slate-50',
     'pb-4',
-    isScrollable && 'flex-none snap-start'
+    isScrollable && 'flex-none snap-start',
   ]
     .filter(Boolean)
     .join(' ');
 
-    const { image } = header || {};
-    const { text } = body || {};
-    const { cta, link } = footer || {};
+  const { image } = header || {};
+  const { text } = body || {};
+  const { cta, link } = footer || {};
 
   return (
     <div
@@ -27,12 +35,12 @@ export const Card = ({ title, header, body, footer, cardWidth, isScrollable = fa
         <header className="w-full rounded-t-2xl border-slate-100">
           {image?.src && (
             <img
-              className="inline-block w-full h-auto mb-2 rounded-t-2xl"
+              className="inline-block w-full h-auto rounded-t-2xl"
               src={image.src}
               alt={image.alt || 'Card image'}
             />
           )}
-          {title && (
+          {isTitle && (
             <h2 className="text-lg sm:text-sm md:text-base lg:text-lg font-semibold tracking-tight leading-snug text-stone-800 text-center bg-slate-50">
               {title}
             </h2>

@@ -14,8 +14,6 @@ export const Button = forwardRef(
     },
     ref
   ) => {
-    console.log(variant);
-
     return (
       <button
         className={`${variant || ''} ${className}`.trim()}

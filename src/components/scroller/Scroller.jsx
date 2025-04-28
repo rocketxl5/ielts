@@ -16,39 +16,41 @@ export const Scroller = ({ cardList }) => {
     marginFix,
     gapOffset,
   } = useScroller(cardList);
-  const { isDesktop, isMobile, isTouch } = useViewportContext();
+  const { isDesktop, isTouch } = useViewportContext();
 
   return (
-    <section className="relative w-full pt-4 pb-14 snap-x snap-mandatory overscroll-contain [scrollbar-width:none] overflow-x-hidden">
-      <div
-        className="flex w-full transition-transform duration-300 ease-in-out"
-        style={{
-          marginLeft: `${marginFix}px`, // negative value, e.g., -16
-          gap: `${gapOffset}px`, // positive value, e.g., 24
-        }}
-        ref={containerRef}
-      >
-        {cards}
-      </div>
-      {/* Indicators */}
-      {cardList && (
-        <Indicators
-          count={cardList.length}
-          disabled={isTransitioning}
-          indicators={indicators}
-          slideHandler={slideHandler} // Reused slideHandler
-          variant="scroller"
-        />
-      )}
-      {/* Navigation Arrows */}
-      {(isDesktop || !isMobile || !isTouch) && (
+    <section className="relative w-full max-w-[1024px] mx-auto h-auto">
+      {/* Desktop Navigation Arrows */}
+      {isDesktop && !isTouch && (
         <Arrows
           options={['next', 'previous']}
-          coordinates={['right-[-16px]', 'left-[-16px]']}
+          coordinates={['right-0', 'left-0']}
           variant={'sideBtn'}
           slideHandler={slideHandler}
         />
       )}
+      <div className="relative max-w-full lg:max-w-[960px] mx-auto pt-4 pb-14 snap-x snap-mandatory overscroll-contain [scrollbar-width:none] overflow-x-hidden">
+        {/* Indicators */}
+        {cardList && (
+          <Indicators
+            count={cardList.length}
+            disabled={isTransitioning}
+            indicators={indicators}
+            slideHandler={slideHandler} // Reused slideHandler
+            variant="scroller"
+          />
+        )}
+        <div
+          className="flex w-full transition-transform duration-300 ease-in-out"
+          style={{
+            marginLeft: `${marginFix}px`, // negative value, e.g., -16
+            gap: `${gapOffset}px`, // positive value, e.g., 24
+          }}
+          ref={containerRef}
+        >
+          {cards}
+        </div>
+      </div>
     </section>
   );
 };

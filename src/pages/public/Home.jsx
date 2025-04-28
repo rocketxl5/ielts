@@ -11,7 +11,8 @@ export const Home = () => {
     <div className="w-full">
       {/* Load Carousel */}
       {<Carousel slideList={slides} />}
-      <Page>{<Scroller cardList={courses} />}</Page>
+      {<Scroller cardList={courses} />}
+      <Page></Page>
     </div>
   );
 };
