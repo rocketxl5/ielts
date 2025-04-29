@@ -15,9 +15,9 @@ export const Picture = ({ sources, image }) => {
       <img
         className={`w-full h-full object-cover ${
           position === 'left'
-            ? 'object-right'
+            ? 'object-[80%_center]'
             : position === 'right'
-            ? 'object-left'
+            ? 'object-[40%_center]'
             : 'object-center'
         }`}
         src={src}
