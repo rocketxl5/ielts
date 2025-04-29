@@ -4,8 +4,8 @@ export default {
   safelist: [
     // Base positioning (both left and right)
     'left-1/2',
-    '-translate-x-[calc(50%+277px)]',
-    '-translate-x-[calc(50%-275px)]',
+    '-translate-x-[calc(50%+350px)]',
+    '-translate-x-[calc(50%-350px)]',
 
     // 3sm
     '3sm:left-1/2',
