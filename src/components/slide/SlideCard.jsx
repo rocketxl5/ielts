@@ -6,21 +6,22 @@ export const SlideCard = ({ card, link }) => {
   const positionClasses = {
     left: `
       3sm:left-1/2 3sm:-translate-x-1/2
-      sm:left-1/2 -translate-x-[calc(50%+90px)]
-      md:left-1/2 -translate-x-[calc(50%+120px)]
-      lg:left-1/2 -translate-x-[calc(50%+225px)]
-      xl:left-1/2 -translate-x-[calc(50%+275px)]
-      left-1/2 -translate-x-[calc(50%+350px)]
+      sm:left-1/2 sm:-translate-x-[calc(50%+90px)]
+      md:left-1/2 md:-translate-x-[calc(50%+120px)]
+      lg:left-1/2 lg:-translate-x-[calc(50%+225px)]
+      xl:left-1/2 xl:-translate-x-[calc(50%+275px)]
+      3xl:left-1/2 3xl:-translate-x-[calc(50%+350px)]
     `,
     right: `
       3sm:left-1/2 3sm:-translate-x-1/2
-      sm:left-1/2 -translate-x-[calc(50%-90px)]
-      md:left-1/2 -translate-x-[calc(50%-120px)]
-      lg:left-1/2 -translate-x-[calc(50%-225px)]
-      xl:left-1/2 -translate-x-[calc(50%-275px)]
-      left-1/2 -translate-x-[calc(50%-350px)]
+      sm:left-1/2 sm:-translate-x-[calc(50%-90px)]
+      md:left-1/2 md:-translate-x-[calc(50%-120px)]
+      lg:left-1/2 lg:-translate-x-[calc(50%-225px)]
+      xl:left-1/2 xl:-translate-x-[calc(50%-275px)]
+      3xl:left-1/2 3xl:-translate-x-[calc(50%-350px)]
     `,
   };
+  
 
   return (
     <div
