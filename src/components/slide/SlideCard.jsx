@@ -10,7 +10,7 @@ export const SlideCard = ({ card, link }) => {
       md:left-1/2 -translate-x-[calc(50%+120px)]
       lg:left-1/2 -translate-x-[calc(50%+225px)]
       xl:left-1/2 -translate-x-[calc(50%+275px)]
-      left-1/2 -translate-x-[calc(50%+277px)]
+      left-1/2 -translate-x-[calc(50%+350px)]
     `,
     right: `
       3sm:left-1/2 3sm:-translate-x-1/2
@@ -18,7 +18,7 @@ export const SlideCard = ({ card, link }) => {
       md:left-1/2 -translate-x-[calc(50%-120px)]
       lg:left-1/2 -translate-x-[calc(50%-225px)]
       xl:left-1/2 -translate-x-[calc(50%-275px)]
-      left-1/2 -translate-x-[calc(50%-275px)]
+      left-1/2 -translate-x-[calc(50%-350px)]
     `,
   };
 
