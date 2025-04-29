@@ -4,17 +4,37 @@ export const SlideCard = ({ card, link }) => {
   const { position, text, title } = card;
   const { caption, url, variant, state } = link;
   const positionClasses = {
-    left: '3sm:left-1/2 3sm:-translate-x-1/2 md:left-20 md:translate-x-0 lg:left-36 xl:left-[25vw]',
-    right:
-      '3sm:left-1/2 3sm:-translate-x-1/2 md:left-auto md:right-20 md:translate-x-0 lg:right-36 xl:right-[25vw]',
-    center: 'left-1/2 -translate-x-1/2', // This will ensure centering only when required
+    left: `
+      3sm:left-1/2 3sm:-translate-x-1/2
+      2sm: left-1/2 -translate-x-[calc(50%+100px)]
+      md:left-1/2 -translate-x-[calc(45%+125px)]
+      lg:left-1/2 -translate-x-[calc(47%+170px)]
+      xl:left-1/2 -translate-x-[calc(50%+225px)]
+      left-1/2 -translate-x-[calc(50%+277px)]
+    `,
+    right: `
+      3sm:left-1/2 3sm:-translate-x-1/2
+      2sm: left-1/2 -translate-x-[calc(50%-100px)]
+      md:left-1/2 -translate-x-[calc(45%-100px)]
+      lg:left-1/2 -translate-x-[calc(47%-170px)]
+      xl:left-1/2 -translate-x-[calc(50%-225px)]
+      left-1/2 -translate-x-[calc(50%-275px)]
+    `,
   };
 
   return (
     <div
-      className={`absolute top-2 3sm:top-4 md:top-4 lg:top-16 xl:top-24 3xl:top-40 z-10 ${positionClasses[position]}`}
+      className={`
+      absolute 
+      top-1/2 
+      -translate-y-1/2 
+      3sm:top-4 
+      3sm:-translate-y-0 
+      z-10 
+      ${positionClasses[position]}
+    `}
     >
-      <div className="relative w-[30vw] 3sm:w-[90vw] sm:w-[30vw] md:w-[44vw] lg:w-[26rem] xl:w-[30rem] max-w-full min-w-[16rem]">
+      <div className="relative w-[clamp(22rem,35vw,30rem)] 3sm:w-[90vw] max-w-full">
         {/* Background "glass" layer */}
         <div className="absolute inset-0 bg-slate-50 opacity-75 rounded z-0" />
 
