@@ -6,17 +6,18 @@ export const SlideCard = ({ card, link }) => {
   const positionClasses = {
     left: `
       3sm:left-1/2 3sm:-translate-x-1/2
-      md:left-1/2 -translate-x-[calc(50%+100px)]
-      lg:left-1/2 -translate-x-[calc(50%+170px)]
-      xl:left-1/2 -translate-x-[calc(50%+250px)]
+      sm:left-1/2 -translate-x-[calc(50%+90px)]
+      md:left-1/2 -translate-x-[calc(50%+120px)]
+      lg:left-1/2 -translate-x-[calc(50%+225px)]
+      xl:left-1/2 -translate-x-[calc(50%+275px)]
       left-1/2 -translate-x-[calc(50%+277px)]
     `,
     right: `
       3sm:left-1/2 3sm:-translate-x-1/2
-
-      md:left-1/2 -translate-x-[calc(50%-100px)]
-      lg:left-1/2 -translate-x-[calc(50%-170px)]
-      xl:left-1/2 -translate-x-[calc(50%-250px)]
+      sm:left-1/2 -translate-x-[calc(50%-90px)]
+      md:left-1/2 -translate-x-[calc(50%-120px)]
+      lg:left-1/2 -translate-x-[calc(50%-225px)]
+      xl:left-1/2 -translate-x-[calc(50%-275px)]
       left-1/2 -translate-x-[calc(50%-275px)]
     `,
   };
