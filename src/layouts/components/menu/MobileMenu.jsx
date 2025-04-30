@@ -1,6 +1,5 @@
 import { Icon } from '../../../components/icon/Icon';
 import { Button } from '../../../components/button/Button';
-import { ExpandBtn } from '../../../components/button/expandBtn/ExpandBtn';
 import { ListItem } from '../../../components/listItem/ListItem';
 import { NavLink } from 'react-router-dom';
 import { Submenu } from './Submenu';
@@ -38,7 +37,6 @@ export const MobileMenu = ({ options }) => {
                     />
                   }
                 </Button>
-                // <ExpandBtn index={i} isExpanded={openIndex === i} />
               )}
             </div>
             {option.submenu && (
