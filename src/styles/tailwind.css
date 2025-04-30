@@ -11,27 +11,70 @@
 
 /* Custom styles can be added below this comment */
 @layer components {
-  .sideBtn {
+
+  .base-btn {
+    @apply inline-block w-32 py-2 text-sm leading-5 text-center font-semibold rounded transition-opacity;
+  }
+  /* Arrows */
+  .side-btn {
     @apply absolute top-1/2 transform -translate-y-1/2 z-20 p-2;
   }
 
-  .baseBtn {
-    @apply inline-block w-32 py-2 text-sm leading-5 text-center font-semibold rounded transition-opacity;
+  .primary-btn {
+    @apply base-btn border border-sky-600 bg-sky-600 text-slate-100;
   }
 
-  .primaryBtn {
-    @apply baseBtn border border-sky-600 bg-sky-600 text-slate-50;
+  .secondary-btn {
+    @apply base-btn border border-green-600 bg-green-600 text-slate-100;
   }
 
-  .secondaryBtn {
-    @apply baseBtn border border-green-600 bg-green-600 text-slate-50;
+  .ternary-btn {
+    @apply base-btn border border-yellow-400 bg-yellow-400 text-slate-900;
   }
 
-  .ternaryBtn {
-    @apply baseBtn border border-yellow-400 bg-yellow-400 text-slate-900;
+  .link-btn {
+    @apply base-btn border-transparent bg-transparent text-sky-600;
   }
 
-  .linkBtn {
-    @apply baseBtn border-transparent bg-transparent text-sky-600;
+  .expand-btn {
+    @apply flex items-center justify-center w-14 h-12 bg-slate-100 border-b border-slate-200 transition-all duration-[175ms] ease-in-out delay-[25ms];
   }
+
+  /* Icons */
+  .base-icon {
+    @apply flex items-center justify-center text-slate-100 bg-transparent border-none; 
+  }i
+  
+  .dark-icon {
+    @apply text-slate-900;
+  }
+  
+  .light-icon {
+    @apply text-slate-100
+  }
+
+  .icon-xs {
+    @apply w-3 h-3 text-[0.75rem];
+  }
+  
+  .icon-sm {
+    @apply w-4 h-4 text-[1rem];
+  }
+  
+  .icon-md {
+    @apply w-6 h-6 text-[1.5rem];
+  }
+  
+  .icon-lg {
+    @apply w-8 h-8 text-[2rem];
+  }
+  
+  .icon-xl {
+    @apply w-10 h-10 text-[2.5rem];
+  }
+  
+  .icon-2xl {
+    @apply w-12 h-12 text-[3rem];
+  }
+
 }

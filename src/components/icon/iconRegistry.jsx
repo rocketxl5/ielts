@@ -1,22 +1,26 @@
-// Importing icons from react-icons
+// iconRegistry.js
 import { FiShoppingCart } from 'react-icons/fi';
-import { FaUserCircle } from 'react-icons/fa';
-import { FaFacebook, FaYoutube, FaSquareInstagram, FaLinkedin } from 'react-icons/fa6';
+import { FaFacebook, FaYoutube, FaUserCircle } from 'react-icons/fa';
+import { FaSquareInstagram, FaLinkedin } from 'react-icons/fa6';
 import { MdOutlineEmail, MdRocketLaunch } from 'react-icons/md';
 import { TfiAngleLeft, TfiAngleRight } from 'react-icons/tfi';
 import { GoDotFill } from 'react-icons/go';
 
-// Centralized icons object
+import { ExpandIcon } from './custom/ExpandIcon';
+
 export const icons = {
-  cart: <FiShoppingCart />,
-  mail: <MdOutlineEmail />,
-  signin: <FaUserCircle />,
-  facebook: <FaFacebook />,
-  instagram: <FaSquareInstagram />,
-  youtube: <FaYoutube />,
-  linkedin: <FaLinkedin />,
-  previous: <TfiAngleLeft />,
-  next: <TfiAngleRight />,
-  indicator: <GoDotFill />,
-  rocket: <MdRocketLaunch />,
+  cart: { icon: FiShoppingCart, isReactIcon: true },
+  mail: { icon: MdOutlineEmail, isReactIcon: true },
+  signin: { icon: FaUserCircle, isReactIcon: true },
+  facebook: { icon: FaFacebook, isReactIcon: true },
+  instagram: { icon: FaSquareInstagram, isReactIcon: true },
+  youtube: { icon: FaYoutube, isReactIcon: true },
+  linkedin: { icon: FaLinkedin, isReactIcon: true },
+  previous: { icon: TfiAngleLeft, isReactIcon: true },
+  next: { icon: TfiAngleRight, isReactIcon: true },
+  indicator: { icon: GoDotFill, isReactIcon: true },
+  rocket: { icon: MdRocketLaunch, isReactIcon: true },
+
+  // Custom icon
+  expand: { icon: ExpandIcon, isReactIcon: false },
 };

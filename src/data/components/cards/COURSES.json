@@ -15,7 +15,7 @@
       },
       "cta": {
         "type": "add_to_cart",
-        "variant": "ternaryBtn",
+        "variant": "ternary-btn",
         "product": "grammar_basics_id"
       }
     }
@@ -35,7 +35,7 @@
       },
       "cta": {
         "type": "add_to_cart",
-        "variant": "ternaryBtn",
+        "variant": "ternary-btn",
         "product": "grammar_advanced_id"
       }
     }
@@ -55,7 +55,7 @@
       },
       "cta": {
         "type": "add_to_cart",
-        "variant": "ternaryBtn",
+        "variant": "ternary-btn",
         "product": "ielts_basics_id"
       }
     }
@@ -75,7 +75,7 @@
       },
       "cta": {
         "type": "add_to_cart",
-        "variant": "ternaryBtn",
+        "variant": "ternary-btn",
         "product": "ielts_advanced_id"
       }
     }
@@ -95,7 +95,7 @@
       },
       "cta": {
         "type": "add_to_cart",
-        "variant": "ternaryBtn",
+        "variant": "ternary-btn",
         "product": "scored_speaking_id"
       }
     }
@@ -115,7 +115,7 @@
       },
       "cta": {
         "type": "add_to_cart",
-        "variant": "ternaryBtn",
+        "variant": "ternary-btn",
         "product": "ielts_essay_id"
       }
     }

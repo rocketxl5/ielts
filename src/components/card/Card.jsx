@@ -59,7 +59,7 @@ export const Card = ({
               to={link.url}
               state={{ title }}
               // className="inline-block w-full py-2 text-sm font-semibold text-center text-stone-800 border border-stone-300 bg-slate-50 rounded-lg hover:border-stone-400 transition"
-              className="linkBtn"
+              className="link-btn"
             >
               {link.text}
             </Link>

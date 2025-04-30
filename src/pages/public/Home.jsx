@@ -1,5 +1,6 @@
-import { Page } from '../../components/Page';
+import { CardGrid } from '../../components/CardGrid';
 import { Carousel } from '../../components/carousel/Carousel';
+import { Page } from '../../components/Page';
 import { Scroller } from '../../components/scroller/Scroller';
 import { useTranslationContext } from '../../contexts/translation/useTranslationContext';
 
