@@ -4,7 +4,7 @@ import { useViewportContext } from '../contexts/viewport/useViewportContext';
 const settings = {
   phone: {
     visible: 1,
-    gap: 16, // Tailwind gap-4
+    gap: 60, // Tailwind gap-4
   },
   tablet: {
     visible: 3,

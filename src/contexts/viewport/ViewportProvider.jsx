@@ -44,7 +44,8 @@ export const ViewportProvider = ({ children }) => {
   }, [isClient]);
 
   // Dynamic flags based on viewport width
-  const isPhone = viewportWidth <= 480;
+  const isPhone = viewportWidth <= 576;
+  const isMid = viewportWidth > 576 && viewportWidth <= 640;
   const isTablet = viewportWidth > 640 && viewportWidth <= 1024;
   const isMobile = viewportWidth <= 1024;
   const isDesktop = viewportWidth > 1024;
@@ -53,6 +54,7 @@ export const ViewportProvider = ({ children }) => {
     <ViewportContext.Provider
       value={{
         isMobile,
+        isMid,
         isTouch,
         isPhone,
         isTablet,
