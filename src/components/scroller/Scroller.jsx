@@ -23,9 +23,10 @@ export const Scroller = ({ cardList }) => {
       {/* Desktop Navigation Arrows */}
       {isDesktop && !isTouch && (
         <Arrows
-          options={['next', 'previous']}
-          coordinates={['right-0', 'left-0']}
-          variant={'side-btn'}
+          options={[
+            { type: 'next', className: 'right-0' },
+            { type: 'previous', className: 'left-0' },
+          ]}
           slideHandler={slideHandler}
         />
       )}
