@@ -32,8 +32,8 @@
 
 /* Submenu expand button animation */
 .expandBtn .line {
-  transition: transform 175ms ease-in 100ms;
   transform-origin: center;
+  transition: transform 175ms ease-in-out 50ms;
 }
 
 .expandBtn .left {
@@ -44,19 +44,17 @@
   transform: rotate(45deg);
 }
 
-.expandBtn[aria-expanded='true'] .line {
-  transition: all 175ms ease-out 50ms;
-}
-
-.expandBtn[aria-expanded='true'] {
-  background-color: #f8fafc;
-  border-bottom: none;
+.expandBtn[aria-expanded='true'] .left {
+  transform: rotate(0) translate(15px, -15px) scaleX(0.9);
 }
 
 .expandBtn[aria-expanded='true'] .right {
   transform: rotate(0) translate(-15px, -15px) scaleX(0.9);
 }
 
-.expandBtn[aria-expanded='true'] .left {
-  transform: rotate(0) translate(15px, -15px) scaleX(0.9);
+.expandBtn[aria-expanded='true'] {
+  background-color: #f8fafc;
+  border-bottom-color: transparent;
+  /* Optional: background transition if needed */
+  transition: background-color 175ms ease-in-out;
 }

@@ -1,7 +1,6 @@
 import { Link } from 'react-router-dom';
 import { Icon } from '../icon/Icon';
 import { Title } from '../title/Title';
-import { ReactIconBtn } from '../button/reactIconBtn/ReactIconBtn';
 
 export const Section = ({ section, icons }) => {
   const { title, type, text = '', links, href } = section;

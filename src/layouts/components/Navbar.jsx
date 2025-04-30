@@ -2,16 +2,10 @@ import { Link } from 'react-router-dom';
 import { DesktopMenu } from './menu/DesktopMenu';
 import { Icon } from '../../components/icon/Icon';
 import { MobileMenu } from './menu/MobileMenu';
-import { ReactIconBtn } from '../../components/button/reactIconBtn/ReactIconBtn';
 import { HamburgerBtn } from '../../components/button/hamburgerBtn/HamburgerBtn';
 import { TranslationBtn } from '../../components/button/translationBtn/TranslationBtn';
 import { useTranslationContext } from '../../contexts/translation/useTranslationContext';
 import { groupByType } from '../../assets/utils/groupByType';
-
-const value = {
-  color: '#F1F5F9',
-  size: '2rem',
-};
 
 export const Navbar = ({ auth, isMobile }) => {
   const { translate } = useTranslationContext();
@@ -33,7 +27,7 @@ export const Navbar = ({ auth, isMobile }) => {
         )}
       </nav>
       <div
-        className={`grid grid-cols-[48px_48px_48px_48px] justify-items-center items-center h-full ${
+        className={`grid grid-cols-[48px_48px_48px_48px] text-l justify-items-center items-center h-full ${
           !isMobile && 'grid-cols-[56px_56px_56px]'
         }`}
       >
@@ -41,20 +35,16 @@ export const Navbar = ({ auth, isMobile }) => {
         {/* Signin button */}
         {!auth && (
           <Link
-            className="flex items-center justify-center w-full h-full bg-transparent border-none"
+            className="base-icon"
             to={signin.url}
             state={{ title: signin.text }}
           >
-            <Icon type={signin.name} value={value} />
+            <Icon type={signin.name} value={{ className: 'text-[2rem]' }} />
           </Link>
         )}
         {/* Cart button */}
-        <Link
-          className="flex items-center justify-center w-full h-full bg-transparent border-none"
-          to={cart.url}
-          state={{ title: cart.text }}
-        >
-          <Icon type={cart.name} value={value} />
+        <Link className="base-icon" to={cart.url} state={{ title: cart.text }}>
+          <Icon type={cart.name} value={{ className: 'text-[2rem]' }} />
         </Link>
         {/* Only render HamburgerBtn on mobile */}
         {isMobile && <HamburgerBtn />}

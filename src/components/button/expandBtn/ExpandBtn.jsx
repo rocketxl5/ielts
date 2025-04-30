@@ -14,7 +14,7 @@ export const ExpandBtn = ({ index, isExpanded }) => {
       aria-expanded={isExpanded}
       handleClick={() => setOpenIndex(index !== openIndex ? index : null)}
     >
-      <svg fill="#1D293D" viewBox="0 0 100 100" width="30">
+      <svg fill="" viewBox="0 0 100 100" width="30">
         <rect
           className="line left"
           width="50"

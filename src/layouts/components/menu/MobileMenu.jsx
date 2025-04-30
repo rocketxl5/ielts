@@ -1,13 +1,14 @@
-
+import { Icon } from '../../../components/icon/Icon';
+import { Button } from '../../../components/button/Button';
+import { ExpandBtn } from '../../../components/button/expandBtn/ExpandBtn';
+import { ListItem } from '../../../components/listItem/ListItem';
 import { NavLink } from 'react-router-dom';
 import { Submenu } from './Submenu';
-import { ListItem } from '../../../components/listItem/ListItem';
-import { ExpandBtn } from '../../../components/button/expandBtn/ExpandBtn';
 import { useMenuContext } from '../../../contexts/menu/useMenuContext';
 import styles from './Menu.module.css';
 
 export const MobileMenu = ({ options }) => {
-  const { openIndex, isOpenMenu } = useMenuContext();
+  const { openIndex, isOpenMenu, setOpenIndex } = useMenuContext();
 
   return (
     <ul
@@ -23,7 +24,21 @@ export const MobileMenu = ({ options }) => {
                 {option.text}
               </NavLink>
               {option.submenu && (
-                <ExpandBtn index={i} isExpanded={openIndex === i} />
+                <Button
+                  className="expandBtn expand-btn"
+                  name="expandBtn"
+                  aria-controls={`submenu-${i}`}
+                  aria-expanded={openIndex === i}
+                  handleClick={() => setOpenIndex(i !== openIndex ? i : null)}
+                >
+                  {
+                    <Icon
+                      type={'expand'}
+                      value={{ className: 'w-[30px] h-[30px] dark-icon' }}
+                    />
+                  }
+                </Button>
+                // <ExpandBtn index={i} isExpanded={openIndex === i} />
               )}
             </div>
             {option.submenu && (

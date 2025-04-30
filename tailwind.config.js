@@ -30,6 +30,10 @@ export default {
     '3xl:left-1/2',
     '3xl:-translate-x-[calc(50%+350px)]',
     '3xl:-translate-x-[calc(50%-350px)]',
+
+    // icon cole
+    'dark-icon',
+    'light-icon'
   ],
 
   theme: {

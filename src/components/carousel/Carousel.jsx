@@ -31,7 +31,7 @@ export const Carousel = ({ slideList }) => {
         <Arrows
           coordinates={['right-4', 'left-4']}
           options={['next', 'previous']}
-          variant={'sideBtn'}
+          variant={'side-btn'}
           slideHandler={slideHandler}
         />
       )}

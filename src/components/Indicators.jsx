@@ -1,4 +1,3 @@
-// import { ReactIconBtn } from './button/reactIconBtn/ReactIconBtn';
 import { Button } from './button/Button';
 import { Icon } from './icon/Icon';
 const settings = {

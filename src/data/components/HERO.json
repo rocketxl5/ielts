@@ -31,7 +31,7 @@
       "position": "right"
     },
     "link": {
-      "variant": "primaryBtn",
+      "variant": "primary-btn",
       "url": "./mocktests/free-trial"
     }
   },
@@ -67,7 +67,7 @@
       "position": "left"
     },
     "link": {
-      "variant": "primaryBtn",
+      "variant": "primary-btn",
       "url": "./courses"
     }
   },
@@ -103,7 +103,7 @@
       "position": "left"
     },
     "link": {
-      "variant": "secondaryBtn",
+      "variant": "secondary-btn",
       "url": "./signup"
     }
   }

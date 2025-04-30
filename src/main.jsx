@@ -9,6 +9,7 @@ import {
 
 // Providers
 import { AuthProvider } from './contexts/auth/AuthProvider';
+import { CustomIconProvider } from './contexts/icon/CustomIconProvider';
 import { MenuProvider } from './contexts/menu/MenuProvider';
 import { ViewportProvider } from './contexts/viewport/ViewportProvider';
 import { TranslationProvider } from './contexts/translation/TranslationProvider';
@@ -20,18 +21,20 @@ const router = createBrowserRouter(
   createRoutesFromElements(<Route path="/*" element={<App />} />)
 );
 
-const root = ReactDOM.createRoot(document.getElementById('root'))
+const root = ReactDOM.createRoot(document.getElementById('root'));
 
 const app = (
-    <AuthProvider>
-      <MenuProvider>
-        <ViewportProvider>
-          <TranslationProvider>
-          <RouterProvider router={router} />
-          </TranslationProvider>
-        </ViewportProvider>
-      </MenuProvider>
-    </AuthProvider>
+  <AuthProvider>
+    <MenuProvider>
+      <ViewportProvider>
+        <TranslationProvider>
+          <CustomIconProvider>
+            <RouterProvider router={router} />
+          </CustomIconProvider>
+        </TranslationProvider>
+      </ViewportProvider>
+    </MenuProvider>
+  </AuthProvider>
 );
 
 // Check environment based on `VITE_ENV` or `import.meta.env.MODE`

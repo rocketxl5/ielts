@@ -25,7 +25,7 @@ export const Scroller = ({ cardList }) => {
         <Arrows
           options={['next', 'previous']}
           coordinates={['right-0', 'left-0']}
-          variant={'sideBtn'}
+          variant={'side-btn'}
           slideHandler={slideHandler}
         />
       )}
