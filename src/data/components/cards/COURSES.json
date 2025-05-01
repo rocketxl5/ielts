@@ -14,8 +14,7 @@
         "url": "./courses/grammar-basics"
       },
       "cta": {
-        "type": "add_to_cart",
-        "variant": "ternary-btn",
+        "type": "cart",
         "product": "grammar_basics_id"
       }
     }
@@ -34,8 +33,7 @@
         "url": "./courses/grammar-advanced"
       },
       "cta": {
-        "type": "add_to_cart",
-        "variant": "ternary-btn",
+        "type": "cart",
         "product": "grammar_advanced_id"
       }
     }
@@ -54,8 +52,8 @@
         "url": "./courses/ielts-basics"
       },
       "cta": {
-        "type": "add_to_cart",
-        "variant": "ternary-btn",
+        "type": "cart",
+        "className": "ternary-btn",
         "product": "ielts_basics_id"
       }
     }
@@ -74,8 +72,7 @@
         "url": "./courses/ielts-advanced"
       },
       "cta": {
-        "type": "add_to_cart",
-        "variant": "ternary-btn",
+        "type": "cart",
         "product": "ielts_advanced_id"
       }
     }
@@ -94,8 +91,7 @@
         "url": "./courses/scored-speaking"
       },
       "cta": {
-        "type": "add_to_cart",
-        "variant": "ternary-btn",
+        "type": "cart",
         "product": "scored_speaking_id"
       }
     }
@@ -114,8 +110,7 @@
         "url": "./courses/scored-essay"
       },
       "cta": {
-        "type": "add_to_cart",
-        "variant": "ternary-btn",
+        "type": "cart",
         "product": "ielts_essay_id"
       }
     }

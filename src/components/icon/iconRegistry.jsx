@@ -6,7 +6,8 @@ import { MdOutlineEmail, MdRocketLaunch } from 'react-icons/md';
 import { TfiAngleLeft, TfiAngleRight } from 'react-icons/tfi';
 import { GoDotFill } from 'react-icons/go';
 
-import { ExpandIcon } from './custom/ExpandIcon';
+import { ExpandIcon } from './expandIcon/ExpandIcon';
+import { HamburgerIcon } from './hamburgerIcon/HamburgerIcon';
 
 export const icons = {
   cart: { icon: FiShoppingCart, isReactIcon: true },
@@ -23,4 +24,5 @@ export const icons = {
 
   // Custom icon
   expand: { icon: ExpandIcon, isReactIcon: false },
+  hamburger: { icon: HamburgerIcon, isReactIcon: false },
 };

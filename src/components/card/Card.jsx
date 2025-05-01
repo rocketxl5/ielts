@@ -1,4 +1,5 @@
 import { Link } from 'react-router-dom';
+import { LinkBtn } from '../link/LinkBtn';
 import { Button } from '../button/Button';
 // import styles from './Card.module.css'
 export const Card = ({
@@ -53,18 +54,21 @@ export const Card = ({
         </div>
 
         {/* Footer */}
-        <footer className="px-4 flex justify-evenly gap-2">
-          {link?.url && (
-            <Link
-              to={link.url}
-              state={{ title }}
-              // className="inline-block w-full py-2 text-sm font-semibold text-center text-stone-800 border border-stone-300 bg-slate-50 rounded-lg hover:border-stone-400 transition"
-              className="link-btn"
+        <footer className="flex justify-evenly gap-2">
+          {link?.url && <LinkBtn to={link.url} label={link.text} />}
+          {cta?.type && (
+            <Button
+              variant={cta.type}
+              name="cart-btn"
+              handleClick={() =>
+                console.log(
+                  `Product id: ${cta.product} was successfuly added to your cart.`
+                )
+              }
             >
-              {link.text}
-            </Link>
+              {cta.text}
+            </Button>
           )}
-          {cta?.text && <Button variant={cta.variant}>{cta.text}</Button>}
         </footer>
       </div>
     </div>

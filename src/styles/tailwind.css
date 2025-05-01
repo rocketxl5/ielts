@@ -32,25 +32,34 @@
     @apply base-btn border border-yellow-400 bg-yellow-400 text-slate-900;
   }
 
-  .link-btn {
-    @apply base-btn border-transparent bg-transparent text-sky-600;
-  }
-
   .expand-btn {
     @apply flex items-center justify-center w-14 h-12 bg-slate-100 border-b border-slate-200 transition-all duration-[175ms] ease-in-out delay-[25ms];
+  }
+  
+  /* Links */
+  .icon-link {
+    @apply flex items-center justify-center text-slate-100 bg-transparent border-none; 
+  }
+
+  .btn-link {
+    @apply base-btn border-transparent bg-transparent;
+  }
+
+  .btn-link-light {
+    @apply btn-link text-sky-600 border border-slate-300 hover:bg-slate-200;
   }
 
   /* Icons */
   .base-icon {
-    @apply flex items-center justify-center text-slate-100 bg-transparent border-none; 
-  }i
+    @apply h-8 w-8 text-2xl
+  }
   
   .dark-icon {
-    @apply text-slate-900;
+    @apply base-icon text-slate-900;
   }
   
   .light-icon {
-    @apply text-slate-100
+    @apply base-icon text-slate-100
   }
 
   .icon-xs {
