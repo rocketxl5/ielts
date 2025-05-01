@@ -1,5 +1,6 @@
 
 import { Button } from '../Button';
+import { Icon } from '../../icon/Icon';
 import { useMenuContext } from '../../../contexts/menu/useMenuContext';
 
 export const HamburgerBtn = () => {
@@ -7,40 +8,14 @@ export const HamburgerBtn = () => {
 
   return (
     <Button
-      className="hamburgerBtn"
-      variant="headerIconBtn"
-      name="hamburgerBtn"
+      className="hamburger-btn"
+      name="hamburger-btn"
       aria-controls="mobile-menu"
       aria-expanded={isOpenMenu}
       aria-label="Toggle menu"
       handleClick={() => toggleMenu()}
     >
-      <svg viewBox="0 0 100 100" fill="#F1F5F9" width="30">
-        <rect
-          className="line top"
-          width="90"
-          height="12"
-          x="5"
-          y="15"
-          rx="5"
-        ></rect>
-        <rect
-          className="line middle"
-          width="90"
-          height="12"
-          x="5"
-          y="45"
-          rx="5"
-        ></rect>
-        <rect
-          className="line bottom"
-          width="90"
-          height="12"
-          x="5"
-          y="75"
-          rx="5"
-        ></rect>
-      </svg>
+      {<Icon type={'hamburger'} value={{ className: 'light-icon' }} />}
     </Button>
   );
 };

@@ -1,9 +1,8 @@
-import { Link } from 'react-router-dom';
-import { DesktopMenu } from './menu/DesktopMenu';
-import { Icon } from '../../components/icon/Icon';
-import { MobileMenu } from './menu/MobileMenu';
+import { LinkIcon } from '../../components/link/LinkIcon';
 import { HamburgerBtn } from '../../components/button/hamburgerBtn/HamburgerBtn';
 import { TranslationBtn } from '../../components/button/translationBtn/TranslationBtn';
+import { MobileMenu } from './menu/MobileMenu';
+import { DesktopMenu } from './menu/DesktopMenu';
 import { useTranslationContext } from '../../contexts/translation/useTranslationContext';
 import { groupByType } from '../../assets/utils/groupByType';
 
@@ -33,19 +32,9 @@ export const Navbar = ({ auth, isMobile }) => {
       >
         <TranslationBtn />
         {/* Signin button */}
-        {!auth && (
-          <Link
-            className="base-icon"
-            to={signin.url}
-            state={{ title: signin.text }}
-          >
-            <Icon type={signin.name} value={{ className: 'text-[2rem]' }} />
-          </Link>
-        )}
+        {!auth && <LinkIcon icon="signin" to={signin.url} />}
         {/* Cart button */}
-        <Link className="base-icon" to={cart.url} state={{ title: cart.text }}>
-          <Icon type={cart.name} value={{ className: 'text-[2rem]' }} />
-        </Link>
+        <LinkIcon icon="cart" to={cart.url} />
         {/* Only render HamburgerBtn on mobile */}
         {isMobile && <HamburgerBtn />}
       </div>

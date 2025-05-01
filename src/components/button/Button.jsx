@@ -1,10 +1,12 @@
 import { forwardRef } from 'react';
+import { variants } from './variants';
 
 export const Button = forwardRef(
   (
     {
       children,
       className = '',
+      variant = '',
       name = '',
       type = 'button',
       handleClick = () => {},
@@ -15,7 +17,7 @@ export const Button = forwardRef(
   ) => {
     return (
       <button
-        className={`${className}`.trim()}
+        className={`${variant && variants[variant]} ${className}`.trim()}
         name={name}
         type={type}
         disabled={disabled}

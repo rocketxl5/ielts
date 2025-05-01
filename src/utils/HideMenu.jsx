@@ -6,7 +6,7 @@ export const HideMenu = () => {
 
   useEffect(() => {
     const handleClick = (e) => {
-      const targets = ['hamburgerBtn', 'expandBtn'];
+      const targets = ['hamburger-btn', 'expand-btn'];
 
       if (!targets.includes(e.target.name) && isOpenMenu) {
         toggleMenu();

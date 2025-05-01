@@ -1,7 +1,6 @@
 import { useState, useEffect } from 'react';
 import { Button } from '../Button';
 import { useTranslationContext } from '../../../contexts/translation/useTranslationContext';
-import styles from './TranslationBtn.module.css';
 
 export const TranslationBtn = () => {
   const { language, changeLanguage } = useTranslationContext();
@@ -13,7 +12,7 @@ export const TranslationBtn = () => {
 
   return (
     <Button
-      className={styles.translationBtn}
+      class="text-sm font-semibold border-2 border-slate-100 rounded-sm py-[6px] min-w-[30px] text-center text-slate-100 leading-none"
       name="translation"
       handleClick={() => changeLanguage(translation.toLowerCase())}
     >
