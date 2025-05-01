@@ -1,50 +1,51 @@
  [
+   { "type": "home", "url": "/" },
    {
      "type": "courses",
-     "url": "../courses",
+     "url": "/courses",
      "submenu": [
        {
-         "url": "./courses/grammar-basics"
+         "url": "/courses/grammar-basics"
        },
        {
-         "url": "./courses/grammar-advanced"
+         "url": "/courses/grammar-advanced"
        },
        {
-         "url": "./courses/ielts-basics"
+         "url": "/courses/ielts-basics"
        },
        {
-         "url": "./courses/ielts-advanced"
+         "url": "/courses/ielts-advanced"
        },
        {
-         "url": "./courses/scored-speaking"
+         "url": "/courses/scored-speaking"
        },
        {
-         "url": "./courses/scored-essay"
+         "url": "/courses/scored-essay"
        }
      ]
    },
    {
      "type": "mocktests",
-     "url": "../mocktests",
+     "url": "/mocktests",
      "submenu": [
        {
-         "url": "./mocktests/budget-plan"
+         "url": "/mocktests/budget-plan"
        },
        {
-         "url": "./mocktests/professional-plan"
+         "url": "/mocktests/professional-plan"
        },
        {
-         "url": "./mocktests/executive-plan"
+         "url": "/mocktests/executive-plan"
        }
      ]
    },
    {
      "type": "teachers",
-     "url": "../teachers",
+     "url": "/teachers",
      "submenu": [
        {
          "text": "Steven",
-         "url": "./teachers/steven-tessier",
+         "url": "/teachers/steven-tessier",
          "image": {
            "src": "https://storage-school.ieltstaipei.com/ielts-dojo/production/user/ZDaTNQdqBQWPQVUS.png?t=0f58c8a",
            "alt": "Steven Tessier image"
@@ -52,7 +53,7 @@
        },
        {
          "text": "Shad",
-         "url": "./teachers/shad-gilbert",
+         "url": "/teachers/shad-gilbert",
          "image": {
            "src": "https://storage-school.ieltstaipei.com/ielts-dojo/production/user/5QXZ7HiiF7ER3rLM.png?t=0f58c8a",
            "alt": "Shad Gilbert image"
@@ -60,7 +61,7 @@
        },
        {
          "text": "Kate",
-         "url": "./teachers/kate-licup",
+         "url": "/teachers/kate-licup",
          "image": {
            "src": "https://storage-school.ieltstaipei.com/ielts-dojo/production/user/D4nrCI0kapCx2FOk.jpg?t=0f58c8a",
            "alt": "Kate Licup image"

@@ -1,4 +1,5 @@
 [
+  { "type": "home", "text": "Home" },
   {
     "type": "courses",
     "text": "Courses",

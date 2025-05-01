@@ -18,11 +18,13 @@ export const DesktopMenu = ({ options }) => {
             handleMouseLeave={() => setOpenIndex(null)}
           >
             <NavLink
-              className={styles.navLink}
+              className={({ isActive }) =>
+                `${styles.navLink} ${isActive ? 'active-link' : ''}`
+              }
               to={option.url}
               state={{ title: option.text }}
             >
-              <span>{option.text}</span>
+              {option.text}
             </NavLink>
             {option.submenu && (
               <Submenu
