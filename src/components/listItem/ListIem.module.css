@@ -33,30 +33,6 @@ li.desktopMenu {
     color: #F8FAFC; /* Equivalent to text-slate-100 */
 }
 
-li.desktopMenu span::after {
-    content: '';
-    position: absolute;
-    bottom: 0;
-    left: 0;
-    width: 0;
-    height: 2px;
-    background-color: #F8FAFC;
-    transition: width 0.1s;
-}
-
-li.desktopMenu:hover span::after {
-    width: 100%;
-}
-
-
-li.mobileMenu {
- /* display: flex;
- align-items: center;
- justify-content: space-between;
- width: fit-content;
- min-height: 3rem; */
-}
-
 
 
 

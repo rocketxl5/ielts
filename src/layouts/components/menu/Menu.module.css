@@ -29,13 +29,24 @@
   width: 100%;
 }
 
-.desktopMenu .navLink {
+.navLink {
   /* flex: 1; */
   position: relative;
   padding: 0.5rem 1rem;
   font-size: 1.25rem; /* Equivalent to text-xl */
   font-weight: 400; /* Equivalent to font-medium */
+  border-bottom: 2px solid transparent;
 }
+
+.navLink:hover {
+  border-color: #F8FAFC;
+}
+
+
+.active {
+  border-bottom: 2px solid orange;
+}
+
 
 .mobileSubmenu {
   display: flex;
@@ -74,7 +85,5 @@ z-index: 1000; /* Equivalent to z-50 */
 .desktopSubmenu .subLink { 
   flex: 1;
   min-height: 3rem; /* Equivalent to min-h-12 */
-  padding-left: 2rem; /* Equivalent to pl-10 */
-
 }
 

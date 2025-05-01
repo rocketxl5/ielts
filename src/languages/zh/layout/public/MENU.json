@@ -1,4 +1,5 @@
 [
+  { "type": "home", "text": "首頁" },
   {
     "type": "courses",
     "text": "課程",
