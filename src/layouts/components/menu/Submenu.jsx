@@ -13,18 +13,19 @@ export const Submenu = ({ index, isOpen = false, options, variant }) => {
     >
       {options.map((option, i) => {
         const isActive = location.pathname === option.url;
+        const text = option.text;
         console.log(location.pathname === option.url && option.url);
 
         return (
           <ListItem key={i} variant={variant}>
-            <Bullet type={isActive && 'active'} />
             <NavLink
               className={styles.subLink}
               to={option.url}
-              state={{ title: option.text }}
+              state={{ title: text }}
             >
-              <span className="leading-[3rem] font-semibold text-lg h-full flex items-center gap-4">
-                {option.text}
+              <span className="flex items-center gap-2 w-full h-full leading-none px-4">
+                <Bullet type={isActive && 'active'} />
+                <span className="font-semibold text-xl">{text}</span>
               </span>
             </NavLink>
           </ListItem>

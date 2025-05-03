@@ -43,7 +43,7 @@ export const TranslationProvider = ({ children }) => {
       return mergeArrays(lang, data, getFirstKey(path));
     }
 
-    return lang ?? data ?? null;
+    return lang ?? data ?? `${path} (Translation missing)`;
   };
 
   return (
