@@ -1,7 +1,12 @@
 // iconRegistry.js
 import { FiShoppingCart } from 'react-icons/fi';
 import { FaFacebook, FaYoutube, FaUserCircle } from 'react-icons/fa';
-import { FaSquareInstagram, FaLinkedin } from 'react-icons/fa6';
+import {
+  FaSquareInstagram,
+  FaLinkedin,
+  FaGrav,
+  FaCircleCheck,
+} from 'react-icons/fa6';
 import { MdOutlineEmail, MdRocketLaunch } from 'react-icons/md';
 import { TfiAngleLeft, TfiAngleRight } from 'react-icons/tfi';
 import { GoDotFill } from 'react-icons/go';
@@ -21,6 +26,8 @@ export const icons = {
   next: { icon: TfiAngleRight, isReactIcon: true },
   indicator: { icon: GoDotFill, isReactIcon: true },
   rocket: { icon: MdRocketLaunch, isReactIcon: true },
+  current: { icon: FaGrav, isReactIcon: true },
+  check: { icon: FaCircleCheck, isReactIcon: true },
 
   // Custom icon
   expand: { icon: ExpandIcon, isReactIcon: false },

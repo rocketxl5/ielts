@@ -1,5 +1,4 @@
 import components from './components/index.js'
-import entities from './components/entities/index.js'
 import layout from './layout/index.js'
 import pages from './pages/index.js'
 
@@ -12,7 +11,6 @@ const global = {
         appCopyRight: `Copyright \u00A9${new Date().getFullYear()} IELTS7 Taipei All rights reserved`,
     },
     ...components,
-    ...entities,
     ...layout,
     ...pages,
 }

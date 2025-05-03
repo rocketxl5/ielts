@@ -8,11 +8,12 @@ li.mobileSubmenu {
 li.desktopSubmenu {
     display: flex;
     align-items: center;
-    height: 100%;
-    color: #314158; /* Equivalent to text-slate-50 */
-    font-weight: 500; /* Equivalent to font-light */
-    background-color: #F8FAFC; 
-    border-bottom: 1px solid rgba(49, 65, 88, 0.4); 
+    width: 100%; /* `full` is not valid in plain CSS */
+    max-height: 3rem;
+    background-color: #F8FAFC; /* Tailwind's slate-50 */
+    border-bottom: 1px solid rgba(49, 65, 88, 0.4); /* semi-transparent slate */
+    color: #314158; /* Text color */
+    font-weight: 500; /* font-medium */
 }
 
 li.desktopSubmenu:last-child {
