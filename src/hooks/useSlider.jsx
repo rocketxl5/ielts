@@ -1,5 +1,5 @@
 import { useRef, useEffect, useState, useMemo } from "react";
-import { Slide } from "../components/slide/Slide";
+import { Slide } from '@components';
 import { useViewportContext } from '../contexts/viewport/useViewportContext';
 
 export const useSlider = (slideList) => {

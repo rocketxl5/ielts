@@ -1,7 +1,5 @@
 import { Link } from 'react-router-dom';
-import { LinkBtn } from '../link/LinkBtn';
-import { Button } from '../button/Button';
-// import styles from './Card.module.css'
+import { Button, LinkBtn } from '@components';
 export const Card = ({
   isTitle,
   title,
@@ -57,7 +55,7 @@ export const Card = ({
         <footer className="flex justify-evenly gap-2">
           {link?.url && <LinkBtn to={link.url} label={link.text} />}
           {cta?.type && (
-            <Button
+            <Button.Base
               variant={cta.type}
               name="cart-btn"
               handleClick={() =>
@@ -67,7 +65,7 @@ export const Card = ({
               }
             >
               {cta.text}
-            </Button>
+            </Button.Base>
           )}
         </footer>
       </div>

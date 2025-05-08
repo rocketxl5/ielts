@@ -1,12 +1,12 @@
 import { Page } from '../../components/Page';
 import { Title } from '../../components/title/Title';
-import { useTranslationContext } from '../../contexts/translation/useTranslationContext';
+// import { useTranslationContext } from '../../contexts/translation/useTranslationContext';
 
 export const Dashboard = () => {
-  const { translate } = useTranslationContext();
+  // const { translate } = useTranslationContext();
   return (
     <Page>
-      <Title>{translate('dashboard.title')}</Title>
+      {/* <Title>{translate('dashboard.title')}</Title> */}
     </Page>
   );
 };

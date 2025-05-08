@@ -4,11 +4,13 @@ import pages from './pages/index.js'
 
 const global = {
     common: {
-        appTitle: 'IELTS7 online',
-        appDescription: 'IELTS7 online',
-        appKeywords: 'IELTS7 online',
-        appAuthor: 'IELTS7 online',
-        appCopyRight: `Copyright \u00A9${new Date().getFullYear()} IELTS7 Taipei All rights reserved`,
+        app: {
+            title: 'IELTS7 online',
+            description: 'IELTS7 online',
+            keywords: 'IELTS7 online',
+            author: 'IELTS7 online',
+            copyright: `Copyright \u00A9${new Date().getFullYear()} IELTS7 Taipei All rights reserved`,
+        }
     },
     ...components,
     ...layout,

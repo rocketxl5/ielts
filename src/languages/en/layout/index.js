@@ -1,11 +1,18 @@
 import footer from './FOOTER.json'
 import icons from './icons/index.js'
-import authMenu from './auth/MENU.json'
-import publicMenu from './public/MENU.json'
+import authNav from './auth/NAV.json'
+import publicNav from './public/NAV.json'
 
 
 const LAYOUT = {
-    footer, icons, publicMenu, authMenu
+    nav: {
+        menu: {
+            public: publicNav.nav.menu.public,
+            auth: authNav.nav.menu.auth
+        }
+    },
+    footer,
+    icons
 }
 
 export default LAYOUT

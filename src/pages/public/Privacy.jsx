@@ -1,16 +1,16 @@
 import { Page } from '../../components/Page';
 import { Title } from '../../components/title/Title';
-import { useTranslationContext } from '../../contexts/translation/useTranslationContext';
+// import { useTranslationContext } from '../../contexts/translation/useTranslationContext';
 
 export const Privacy = () => {
-  const { translate } = useTranslationContext();
-  const privacy = translate('privacy');
+  // const { translate } = useTranslationContext();
+  // const privacy = translate('privacy');
 
-  const { title, intro, clauses } = privacy;
+  // const { title, intro, clauses } = privacy;
 
   return (
     <Page>
-      <div className="text-sm">
+      {/* <div className="text-sm">
         <Title variant="page">{title}</Title>
         <p dangerouslySetInnerHTML={{ __html: intro }} className="" />
         <div className="flex flex-col gap-8 mt-8">
@@ -35,7 +35,7 @@ export const Privacy = () => {
             </div>
           ))}
         </div>
-      </div>
+      </div> */}
     </Page>
   );
 };

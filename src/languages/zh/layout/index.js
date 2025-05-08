@@ -5,7 +5,14 @@ import publicMenu from './public/MENU.json'
 
 
 const LAYOUT = {
-    footer, icons, publicMenu, authMenu
+    nav: {
+        menu: {
+            public: publicMenu.nav.menu.public,
+            auth: authMenu.nav.menu.auth
+        }
+    },
+    footer,
+    icons
 }
 
 export default LAYOUT

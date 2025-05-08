@@ -1,6 +1,5 @@
 import { NavLink } from 'react-router-dom';
-import { ExpandBtn } from '../../../components/button/expandBtn/ExpandBtn';
-import { ListItem } from '../../../components/listItem/ListItem';
+import { Button, ListItem } from '@components';
 import { Submenu } from './Submenu';
 import { useMenuContext } from '../../../contexts/menu/useMenuContext';
 import styles from './Menu.module.css';
@@ -21,7 +20,7 @@ export const MobileMenu = ({ options }) => {
               <NavLink className={styles.navLink} to={option.url}>
                 {option.text}
               </NavLink>
-              {option.submenu && <ExpandBtn index={i} />}
+              {option.submenu && <Button.Expand index={i} />}
             </div>
             {option.submenu && (
               <Submenu

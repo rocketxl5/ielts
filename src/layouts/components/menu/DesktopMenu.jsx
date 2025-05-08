@@ -1,5 +1,5 @@
 import { NavLink } from 'react-router-dom';
-import { ListItem } from '../../../components/listItem/ListItem';
+import { ListItem } from '@components';
 import { Submenu } from './Submenu';
 import { useMenuContext } from '../../../contexts/menu/useMenuContext';
 import styles from './Menu.module.css';
@@ -22,7 +22,7 @@ export const DesktopMenu = ({ options }) => {
                 `${styles.navLink} ${isActive ? 'active-link' : ''}`
               }
               to={option.url}
-              state={{ title: option.text }}
+              state={{ titleKey: option.key }}
             >
               {option.text}
             </NavLink>

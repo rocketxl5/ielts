@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { Button } from '../button/Button';
+import { Button } from '@components';
 
 export const FlexCard = ({ title, header, body, footer, cardWidth, isScrollable = false }) => {
   const wrapperClasses = [
@@ -57,7 +57,7 @@ export const FlexCard = ({ title, header, body, footer, cardWidth, isScrollable 
             </Link>
           )}
           {cta?.text && (
-            <Button variant={cta.variant}>{cta.text}</Button>
+            <Button.Base variant={cta.variant}>{cta.text}</Button.Base>
           )}
         </footer>
       </div>

@@ -1,8 +1,8 @@
-import { Section } from '../../components/section/Section';
-import { useTranslationContext } from '../../contexts/translation/useTranslationContext';
+import { Section } from '../../components/Section/Section';
+// import { useTranslationContext } from '../../contexts/translation/useTranslationContext';
 
 export const Footer = ({ sections }) => {
-  const { translate } = useTranslationContext();
+  // const { translate } = useTranslationContext();
 
   return (
     <footer className="w-full min-w-[375px] max-w-[1024px] min-h-12 mx-auto mt-4 bg-slate-800 text-slate-100">
@@ -11,12 +11,12 @@ export const Footer = ({ sections }) => {
           <Section
             key={i}
             section={section}
-            icons={translate('icons.social')}
+            // icons={translate('icons.social')}
           />
         ))}
       </div>
       <div className="text-center w-full text-xs p-4">
-        <p>{translate('common.appCopyRight')}</p>
+        {/* <p>{translate('common.app.title')}</p> */}
       </div>
     </footer>
   );

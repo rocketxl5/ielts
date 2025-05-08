@@ -1,0 +1,14 @@
+{
+  "nav": {
+    "menu": {
+      "auth": {
+        "profile": {
+          "text": "Profile"
+        },
+        "settings": {
+          "text": "Settings"
+        }
+      }
+    }
+  }
+}

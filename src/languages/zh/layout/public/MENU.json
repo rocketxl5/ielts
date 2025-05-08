@@ -1,65 +1,64 @@
-[
-  { "type": "home", "text": "首頁" },
-  {
-    "type": "courses",
-    "text": "課程",
-    "submenu": [
-      {
-        "text": "文法基礎"
-      },
-      {
-        "text": "文法進階"
-      },
-      {
-        "text": "IELTS 基礎"
-      },
-      {
-        "text": "IELTS 進階"
-      },
-      {
-        "text": "口說測試"
-      },
-      {
-        "text": "作文測試"
+{
+  "nav": {
+    "menu": {
+      "public": {
+        "courses": {
+          "text": "课程",
+          "submenu": {
+            "grammar-basics": {
+              "text": "语法基础"
+            },
+            "grammar-advanced": {
+              "text": "高级语法"
+            },
+            "ielts-basics": {
+              "text": "雅思基础"
+            },
+            "ielts-advanced": {
+              "text": "雅思高级"
+            },
+            "scored-speaking": {
+              "text": "口语分数"
+            },
+            "scored-essay": {
+              "text": "作文分数"
+            }
+          }
+        },
+        "mocktests": {
+          "text": "模拟测试",
+          "submenu": {
+            "budget-plan": {
+              "text": "预算计划"
+            },
+            "professional-plan": {
+              "text": "专业计划"
+            },
+            "executive-plan": {
+              "text": "执行计划"
+            }
+          }
+        },
+        "teachers": {
+          "text": "教师",
+          "submenu": {
+            "steven-tessier": {
+              "text": "Steven Tessier",
+              "alt": "Steven Tessier"
+            },
+            "shad-gilbert": {
+              "text": "Shad Gilbert",
+              "alt": "Shad Gilbert"
+            },
+            "kate-licup": {
+              "text": "Kate Licup",
+              "alt": "Kate Licup"
+            }
+          }
+        },
+        "about": { "text": "关于我们" },
+        "contact": { "text": "联系我们" }
       }
-    ]
-  },
-  {
-    "type": "mocktests",
-    "text": "模擬測驗",
-    "submenu": [
-      {
-        "text": "預算方案"
-      },
-      {
-        "text": "專業方案"
-      },
-      {
-        "text": "行政方案"
-      }
-    ]
-  },
-  {
-    "type": "teachers",
-    "text": "老師",
-    "submenu": [
-      {
-        "text": "Steven Tessier"
-      },
-      {
-        "text": "Shad Gilbert"
-      },
-      {
-        "text": "Kate Licup"
-      }
-    ]
-  },
-  {
-    "type": "about",
-    "text": "關於我們"
-  },
-  {
-    "type": "contact",
-    "text": "聯絡我們"
+    }
   }
-]
+}

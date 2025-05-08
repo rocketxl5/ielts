@@ -1,6 +1,5 @@
 import { Link } from 'react-router-dom';
-import { Icon } from '../icon/Icon';
-import { Title } from '../title/Title';
+import { Icon, Title } from '@components';
 
 export const Section = ({ section, icons }) => {
   const { title, type, text = '', links, href } = section;
@@ -51,7 +50,7 @@ export const Section = ({ section, icons }) => {
                 rel="noopener noreferrer"
                 aria-label={text}
               >
-                <Icon type={type} value={value} />
+                <Icon.React type={type} value={value} />
               </a>
             );
           })}

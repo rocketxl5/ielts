@@ -1,6 +1,4 @@
-import { Arrows } from '../Arrows';
-import { Button } from '../button/Button';
-import { Indicators } from '../Indicators';
+import { Arrows, Indicators } from '@components';
 import { useViewportContext } from '../../contexts/viewport/useViewportContext';
 import { useSlider } from '../../hooks/useSlider';
 import styles from './Carousel.module.css';

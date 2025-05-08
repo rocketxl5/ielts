@@ -1,16 +1,15 @@
-import { Button } from '../Button';
-import { Icon } from '../../icon/Icon';
+import { Button, Icon} from '@components';
 import { useMenuContext } from '../../../contexts/menu/useMenuContext';
 
 export const ExpandBtn = ({index}) => {
     const {openIndex, setOpenIndex} = useMenuContext();
-  return  <Button
+  return  <Button.Base
   className="expand-btn"
   name="expand-btn"
   aria-controls={`submenu-${index}`}
   aria-expanded={openIndex === index}
   handleClick={() => setOpenIndex(index !== openIndex ? index : null)}
 >
-  {<Icon type={'expand'} value={{ className: 'dark-icon' }} />}
-</Button>
+  {<Icon.Expand value={{ className: 'dark-icon' }} />}
+</Button.Base>
 };
