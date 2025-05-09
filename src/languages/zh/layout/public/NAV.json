@@ -1,5 +1,17 @@
 {
-  "nav": {
+ "nav": {
+    "icon": {
+      "public": {
+        "signin": {
+          "type": "signin",
+          "text": "Sign In"
+        },
+        "cart": {
+          "type": "cart",
+          "text": "Cart"
+        }
+      }
+    },
     "menu": {
       "public": {
         "courses": {

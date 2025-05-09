@@ -20,7 +20,9 @@ export const MobileMenu = ({ options }) => {
               <NavLink className={styles.navLink} to={option.url}>
                 {option.text}
               </NavLink>
-              {option.submenu && <Button.Expand index={i} />}
+              {option.submenu && (
+                <Button.Expand index={i} value={{ className: 'dark-icon' }} />
+              )}
             </div>
             {option.submenu && (
               <Submenu

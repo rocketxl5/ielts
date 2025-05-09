@@ -6,12 +6,8 @@ import { useTranslationContext } from '../../contexts/translation/useTranslation
 export const Courses = () => {
   const location = useLocation();
   const { titleKey } = location.state || {};
-  console.log(location);
-
   const { translate } = useTranslationContext();
   const translatedTitle = titleKey ? translate(titleKey)?.text : '';
-  console.log(translatedTitle);
-
   return (
     <Page>
       <Title variant="page">{translatedTitle}</Title>

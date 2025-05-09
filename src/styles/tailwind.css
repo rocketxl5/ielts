@@ -59,17 +59,22 @@
   }
 
   /* Icons */
-  .base-icon {
-    @apply h-8 w-8 text-2xl
+  .base-size {
+    @apply h-8 w-8
+  }
+
+  .orange-icon {
+    @apply base-size text-orange-500
   }
   
   .dark-icon {
-    @apply base-icon text-slate-900;
+    @apply base-size text-slate-900;
   }
   
   .light-icon {
-    @apply base-icon text-slate-100
+    @apply base-size text-slate-100;
   }
+
 
   .icon-xs {
     @apply w-3 h-3 text-[0.75rem];

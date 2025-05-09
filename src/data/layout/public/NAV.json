@@ -1,5 +1,19 @@
 {
   "nav": {
+    "icon": {
+      "public": [
+        {
+          "type": "signin",
+          "url": "../signin",
+          "key": "nav.icon.public.signin"
+        },
+        {
+          "type": "cart",
+          "url": "../cart",
+          "key": "nav.icon.public.cart"
+        }
+      ]
+    },
     "menu": {
       "public": [
         {

@@ -1,17 +1,16 @@
 import { Link } from 'react-router-dom';
 import { Icon } from '@components';
+import { useTranslationContext } from '../../contexts/translation/useTranslationContext';
+import { Title } from '../Title/Title';
 
-export const LinkIcon = ({
-  to,
-  icon,
-  label = null,
-  className = '',
-  ...props
-}) => {
+export const LinkIcon = ({ icon }) => {
+  const { key, type, url, className = '' } = icon;
+  const { translate } = useTranslationContext();
+  const translatedTitle = key ? translate(key)?.text : '';
+
   return (
-    <Link to={to} className={`icon-link ${className}`} {...props}>
-      <Icon.React type={icon} value={{ className: 'light-icon' }} />
-      {label && <span className="ml-2">{label}</span>}
+    <Link to={url} className={`icon-link ${className}`} title={translatedTitle}>
+      <Icon.React type={type} />
     </Link>
   );
 };

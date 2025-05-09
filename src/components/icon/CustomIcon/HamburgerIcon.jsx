@@ -1,4 +1,5 @@
-export const HamburgerIcon = ({ className = '', style = {} }) => {
+export const HamburgerIcon = ({ value = {} }) => {
+  const { className, style } = value;
   return (
     <svg
       className={className}

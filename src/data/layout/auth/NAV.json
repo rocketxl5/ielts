@@ -1,5 +1,15 @@
 {
   "nav": {
+    "icon": {
+      "auth": {
+        "profile": {
+          "url": "../profile"
+        },
+        "logout": {
+          "url": "../logout"
+        }
+      }
+    },
     "menu": {
       "auth": [
         {

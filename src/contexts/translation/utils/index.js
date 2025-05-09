@@ -1,3 +1,2 @@
-export { mergeArrayTranslations } from './mergeArrayTranslations';
-export { handleSubmenu } from './handleSubmenu';
+export { mergeTranslations } from './mergeTranslations';
 export { getValueByPath } from './getValueByPath';
