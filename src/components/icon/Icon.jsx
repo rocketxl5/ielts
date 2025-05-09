@@ -1,12 +1,11 @@
-import { IconRegistry, ReactIcon } from './ReactIcon';
+import { IconContext } from 'react-icons';
+import { IconRegistry } from './registry';
 import { HamburgerIcon, ExpandIcon } from './CustomIcon';
 import { useIconContext } from '../../contexts/icon/useIconContext';
 
 export const Icon = {
   MergeStyles: (value = {}, iconType) => {
     const { mergeIconStyles } = useIconContext();
-    // console.log(mergeIconStyles(value, iconType));
-
     return mergeIconStyles(value, iconType);
   },
   React: ({ type, value = {} }) => {
@@ -16,7 +15,11 @@ export const Icon = {
       return null;
     }
     const iconProps = Icon.MergeStyles(value, 'react');
-    return <IconComponent {...iconProps} />;
+    return (
+      <IconContext.Provider value={iconProps}>
+        <IconComponent />
+      </IconContext.Provider>
+    );
   },
 
   Hamburger: (value = {}) => {
@@ -25,8 +28,6 @@ export const Icon = {
   },
 
   Expand: (value = {}) => {
-    console.log(value);
-
     const iconProps = Icon.MergeStyles(value, 'custom');
     return <ExpandIcon value={{ ...iconProps }} />;
   },

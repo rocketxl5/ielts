@@ -1,6 +1,6 @@
 export { Arrows } from './Arrows';
 export { Button } from './Button';
-export * from './Icon';
+export { Icon } from './Icon/Icon';
 export { Bullet } from './Bullet';
 export { CardGrid } from './CardGrid';
 export { Indicators } from './Indicators';

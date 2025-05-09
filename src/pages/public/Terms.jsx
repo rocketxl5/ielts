@@ -1,5 +1,5 @@
 import { Page } from '../../components/Page';
-import { Title } from '../../components/title/Title';
+
 // import { useTranslationContext } from '../../contexts/translation/useTranslationContext';
 
 export const Terms = () => {
@@ -11,7 +11,7 @@ export const Terms = () => {
   return (
     <Page>
       {/* <div className="text-sm">
-        <Title variant="page">{title}</Title>
+
         <div className="flex flex-col gap-8 lg:px-4">
           {clauses.map((clause, i) => (
             <div key={i} className="flex flex-col gap-4">

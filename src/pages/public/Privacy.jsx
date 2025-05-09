@@ -1,5 +1,4 @@
 import { Page } from '../../components/Page';
-import { Title } from '../../components/title/Title';
 // import { useTranslationContext } from '../../contexts/translation/useTranslationContext';
 
 export const Privacy = () => {
@@ -11,7 +10,6 @@ export const Privacy = () => {
   return (
     <Page>
       {/* <div className="text-sm">
-        <Title variant="page">{title}</Title>
         <p dangerouslySetInnerHTML={{ __html: intro }} className="" />
         <div className="flex flex-col gap-8 mt-8">
           {clauses.map((clause, i) => (

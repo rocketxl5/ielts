@@ -4,11 +4,11 @@
       "public": {
         "signin": {
           "type": "signin",
-          "text": "Sign In"
+          "text": "登入"
         },
         "cart": {
           "type": "cart",
-          "text": "Cart"
+          "text": "購物車"
         }
       }
     },

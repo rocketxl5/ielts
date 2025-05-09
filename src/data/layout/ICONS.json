@@ -1,0 +1,33 @@
+{
+  "icon": {
+    "nav": [
+      {
+        "type": "signin",
+        "url": "../signin",
+        "key": "icon.nav.signin"
+      },
+      {
+        "type": "cart",
+        "url": "../cart",
+        "key": "icon.nav.cart"
+      }
+    ],
+    "social": [
+      {
+        "type": "facebook",
+        "url": "https://www.facebook.com",
+        "key": "icon.social.facebook"
+      },
+      {
+        "type": "instagram",
+        "url": "https://www.instagram.com",
+        "key": "icon.social.instagramn"
+      },
+      {
+        "type": "youtube",
+        "url": "https://www.youtube.com",
+        "key": "icon.social.youtube"
+      }
+    ]
+  }
+}

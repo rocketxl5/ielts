@@ -1,4 +1,5 @@
 import footer from './FOOTER.json';
+import icons from './ICONS.json';
 import authNav from './auth/NAV.json';
 import publicNav from './public/NAV.json';
 
@@ -12,7 +13,8 @@ const LAYOUT = {
             public: publicNav.nav.icon.public
         }
     },
-    footer
+    footer,
+    icons
 };
 
 export default LAYOUT;

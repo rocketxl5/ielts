@@ -1,0 +1,28 @@
+{
+  "icon": {
+    "nav": {
+      "signin": {
+        "type": "signin",
+        "text": "登入"
+      },
+      "cart": {
+        "type": "cart",
+        "text": "購物車"
+      }
+    },
+    "social": {
+      "facebook": {
+        "type": "facebook",
+        "text": "Facebook"
+      },
+      "instagram": {
+        "type": "instagram",
+        "text": "Instagram"
+      },
+      "youtube": {
+        "type": "youtube",
+        "text": "Youtube"
+      }
+    }
+  }
+}

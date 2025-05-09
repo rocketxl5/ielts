@@ -1,4 +1,0 @@
-[
-  {"type": "signin", "variant": "headerIcon", "url": "../signin"},
-  {"type": "cart", "variant": "headerIcon", "url": "../cart"}
-]
