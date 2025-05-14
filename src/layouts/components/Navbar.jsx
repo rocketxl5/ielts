@@ -1,13 +1,13 @@
-import { LinkIcon } from '../../components/Link/LinkIcon';
-import { Button } from '@components';
-import { MobileMenu } from './menu/MobileMenu';
-import { DesktopMenu } from './menu/DesktopMenu';
-import { useTranslationContext } from '../../contexts/translation/useTranslationContext';
+import { Button, LinkIcon } from '@components';
+import { DesktopMenu, MobileMenu } from '@layouts';
+import { useTranslationContext } from '@contexts';
 
 export const Navbar = ({ auth, isMobile }) => {
   const { translate } = useTranslationContext();
   const menu = translate(!auth ? 'nav.menu.public' : 'nav.menu.auth');
   const icon = translate(!auth ? 'nav.icon.public' : 'nav.icon.auth');
+  console.log(icon);
+
   return (
     <div className="flex gap-8 h-full">
       {/* Ensure the menu expands properly on mobile */}

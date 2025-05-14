@@ -1,5 +1,5 @@
 import { useEffect } from 'react';
-import { useMenuContext } from '../contexts/menu/useMenuContext';
+import { useMenuContext } from '@contexts';
 
 export const HideMenu = () => {
   const { isOpenMenu, toggleMenu } = useMenuContext();

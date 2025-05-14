@@ -1,31 +1,47 @@
 {
-  "icon": {
-    "nav": [
-      {
-        "type": "signin",
-        "url": "../signin",
-        "key": "icon.nav.signin"
-      },
-      {
-        "type": "cart",
-        "url": "../cart",
-        "key": "icon.nav.cart"
-      }
-    ],
-    "social": [
+  "nav": {
+    "icon": {
+      "public": [
+        {
+          "type": "signin",
+          "url": "../signin",
+          "key": "nav.icon.signin"
+        },
+        {
+          "type": "cart",
+          "url": "../cart",
+          "key": "nav.icon.cart"
+        }
+      ],
+      "auth": [
+        {
+          "type": "logout",
+          "url": "../logout",
+          "key": "nav.icon.logout"
+        },
+        {
+          "type": "profile",
+          "url": "../profile",
+          "key": "nav.icon.profile"
+        }
+      ]
+    }
+  },
+  "social": {
+    "icon": [
       {
         "type": "facebook",
-        "url": "https://www.facebook.com",
+        "href": "https://www.facebook.com",
         "key": "icon.social.facebook"
       },
       {
         "type": "instagram",
-        "url": "https://www.instagram.com",
+        "href": "https://www.instagram.com",
         "key": "icon.social.instagramn"
       },
       {
         "type": "youtube",
-        "url": "https://www.youtube.com",
+        "href": "https://www.youtube.com",
         "key": "icon.social.youtube"
       }
     ]

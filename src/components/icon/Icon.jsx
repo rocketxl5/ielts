@@ -1,10 +1,10 @@
+import * as CutstomIcon from './CustomIcon';
 import { IconContext } from 'react-icons';
 import { IconRegistry } from './registry';
-import { HamburgerIcon, ExpandIcon } from './CustomIcon';
-import { useIconContext } from '../../contexts/icon/useIconContext';
+import { useIconContext } from '@contexts';
 
 export const Icon = {
-  MergeStyles: (value = {}, iconType) => {
+  MergeStyles: (iconType, value = {}) => {
     const { mergeIconStyles } = useIconContext();
     return mergeIconStyles(value, iconType);
   },
@@ -14,7 +14,7 @@ export const Icon = {
       console.warn(`React icon "${type}" not found.`);
       return null;
     }
-    const iconProps = Icon.MergeStyles(value, 'react');
+    const iconProps = Icon.MergeStyles('react', value);
     return (
       <IconContext.Provider value={iconProps}>
         <IconComponent />
@@ -23,12 +23,12 @@ export const Icon = {
   },
 
   Hamburger: (value = {}) => {
-    const iconProps = Icon.MergeStyles(value, 'custom');
-    return <HamburgerIcon value={{ ...iconProps }} />;
+    const iconProps = Icon.MergeStyles('custom', value);
+    return <CutstomIcon.Hamburger value={{ ...iconProps }} />;
   },
 
   Expand: (value = {}) => {
-    const iconProps = Icon.MergeStyles(value, 'custom');
-    return <ExpandIcon value={{ ...iconProps }} />;
+    const iconProps = Icon.MergeStyles('custom', value);
+    return <CutstomIcon.Expand value={{ ...iconProps }} />;
   },
 };

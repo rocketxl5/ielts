@@ -1,45 +1,40 @@
-[
-  {
-    "type": "navigation",
-    "title": "IETLS7 online",
-    "links": [
-      {
-        "text": "聯絡我們",
-        "url": "../contact"
+{
+  "footer": {
+    "section": {
+      "nav": {
+        "title": "IETLS7 online",
+        "links": {
+          "contact": {
+            "text": "聯絡我們"
+          },
+          "about": {
+            "text": "關於我們"
+          },
+          "faq": {
+            "text": "常見問題"
+          },
+          "terms": {
+            "text": "條款與條件"
+          },
+          "privacy": {
+            "text": "隱私權政策"
+          },
+          "careers": {
+            "text": "人才招募"
+          },
+          "sitemap": {
+            "text": "網站地圖"
+          }
+        }
       },
-      {
-        "text": "關於我們",
-        "url": "../about"
+      "contact": {
+        "title": "有問題或意見嗎？",
+        "anchor": { "text": "聯絡我們" }
       },
-      {
-        "text": "常見問題",
-        "url": "../faq"
-      },
-      {
-        "text": "條款與條件",
-        "url": "../terms"
-      },
-      {
-        "text": "隱私權政策",
-        "url": "../privacy"
-      },
-      {
-        "text": "人才招募",
-        "url": "../careers"
-      },
-      {
-        "text": "網站地圖",
-        "url": "../map"
+      "social": {
+        "title": "關注我們",
+        "icons": {}
       }
-    ]
-  },
-  {
-    "type": "contact",
-    "title": "有問題或意見嗎？",
-    "text": "聯絡我們"
-  },
-  {
-    "type": "social",
-    "title": "關注我們"
+    }
   }
-]
+}

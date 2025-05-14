@@ -1,28 +1,16 @@
 {
-  "nav": {
-    "icon": {
-      "auth": {
-        "profile": {
-          "url": "../profile"
-        },
-        "logout": {
-          "url": "../logout"
-        }
+  "menu": {
+    "auth": [
+      {
+        "type": "profile",
+        "url": "/profile",
+        "key": "nav.menu.auth.profile"
+      },
+      {
+        "type": "settings",
+        "url": "/settings",
+        "key": "nav.menu.auth.settings"
       }
-    },
-    "menu": {
-      "auth": [
-        {
-          "type": "profile",
-          "url": "/profile",
-          "key": "nav.menu.auth.profile"
-        },
-        {
-          "type": "settings",
-          "url": "/settings",
-          "key": "nav.menu.auth.settings"
-        }
-      ]
-    }
+    ]
   }
 }

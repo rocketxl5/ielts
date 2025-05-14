@@ -1,6 +1,6 @@
 import { useState, useEffect } from 'react';
 import { Button } from '@components';
-import { useTranslationContext } from '../../../contexts/translation/useTranslationContext';
+import { useTranslationContext } from '@contexts';
 
 export const TranslationBtn = () => {
   const { language, changeLanguage } = useTranslationContext();

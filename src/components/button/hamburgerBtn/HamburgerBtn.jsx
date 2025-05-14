@@ -1,5 +1,5 @@
 import { Button, Icon } from '@components';
-import { useMenuContext } from '../../../contexts/menu/useMenuContext';
+import { useMenuContext } from '@contexts';
 
 export const HamburgerBtn = () => {
   const { isOpenMenu, toggleMenu } = useMenuContext();  

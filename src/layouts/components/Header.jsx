@@ -1,8 +1,10 @@
 import { Logo } from '@components';
-import { Navbar } from './Navbar';
-import { useAuthContext } from '../../contexts/auth/useAuthContext';
-import { useViewportContext } from '../../contexts/viewport/useViewportContext';
-// import { useTranslationContext } from '../../contexts/translation/useTranslationContext';
+import { Navbar } from '@layouts';
+import {
+  useAuthContext,
+  // useTranslationContext,
+  useViewportContext,
+} from '@contexts';
 import image from '../../assets/images/logo.png';
 
 export const Header = () => {

@@ -1,45 +1,40 @@
-[
-  {
-    "type": "navigation",
-    "title": "IETLS7 online",
-    "links": [
-      {
-        "type": "contact",
-        "text": "Contact"
+{
+  "footer": {
+    "section": {
+      "nav": {
+        "title": "IETLS7 online",
+        "links": {
+          "contact": {
+            "text": "Contact"
+          },
+          "about": {
+            "text": "About"
+          },
+          "faq": {
+            "text": "FAQ"
+          },
+          "terms": {
+            "text": "Terms & Conditions"
+          },
+          "privacy": {
+            "text": "Privacy Policy"
+          },
+          "careers": {
+            "text": "Careers"
+          },
+          "sitemap": {
+            "text": "Site Map"
+          }
+        }
       },
-      {
-        "type": "about",
-        "text": "About"
+      "contact": {
+        "title": "Questions or Comments",
+        "anchor": { "text": "Contact Us" }
       },
-      {
-        "type": "faq",
-        "text": "FAQ"
-      },
-      {
-        "type": "terms",
-        "text": "Terms & Conditions"
-      },
-      {
-        "type": "privacy",
-        "text": "Privacy Policy"
-      },
-      {
-        "type": "careers",
-        "text": "Careers"
-      },
-      {
-        "type": "sitemap",
-        "text": "Site Map"
+      "social": {
+        "title": "Follow Us",
+        "icons": {}
       }
-    ]
-  },
-  {
-    "type": "contact",
-    "title": "Questions or Comments",
-    "text": "Contact Us"
-  },
-  {
-    "type": "social",
-    "title": "Follow Us"
+    }
   }
-]
+}

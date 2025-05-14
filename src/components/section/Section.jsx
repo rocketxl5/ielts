@@ -1,9 +1,13 @@
 import { Link } from 'react-router-dom';
 import { Icon, Title } from '@components';
+import { useTranslationContext } from '@contexts';
 
-export const Section = ({ section, icons }) => {
-  const { title, type, text = '', links, href } = section;
-  // console.log(icons);
+export const Section = ({ section }) => {
+  console.log(section);
+
+  const { type, title, anchor, links, href } = section;
+  const { translate } = useTranslationContext();
+  const socialIcons = translate('social.icon');
 
   const value = {
     color: '#F1F5F9',
@@ -12,7 +16,7 @@ export const Section = ({ section, icons }) => {
   return (
     <section>
       <Title variant="footer">{title}</Title>
-      {type === 'navigation' ? (
+      {type === 'nav' ? (
         <ul className="pl-2">
           {links.map((link, i) => {
             return (
@@ -22,6 +26,7 @@ export const Section = ({ section, icons }) => {
                   to={{
                     pathname: link.url,
                   }}
+                  state={{ titleKey: link.key }}
                 >
                   {link.text}
                 </Link>
@@ -35,18 +40,19 @@ export const Section = ({ section, icons }) => {
             href={`mailto:${href}`}
             className="inline-block bg-slate-100 text-stone-800 rounded-xl px-5 py-2 font-bold shadow-sm hover:bg-slate-200 transition"
           >
-            {text}
+            {anchor.text}
           </a>
         </div>
       ) : type === 'social' ? (
         <ul className="flex gap-8 pl-2 mb-4">
-          {icons?.map((icon, i) => {
-            const { text, type, url } = icon;
+          {socialIcons.map((icon, i) => {
+            const { text, type, href } = icon;
             return (
               <a
                 key={i}
-                href={url}
+                href={href}
                 target="_blank"
+                title={text}
                 rel="noopener noreferrer"
                 aria-label={text}
               >

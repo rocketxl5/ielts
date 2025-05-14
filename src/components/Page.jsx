@@ -1,6 +1,6 @@
 import { useLocation } from 'react-router-dom';
 import { Title } from './Title/Title';
-import { useTranslationContext } from '../contexts/translation/useTranslationContext';
+import { useTranslationContext } from '@contexts';
 
 export const Page = ({ children }) => {
   const location = useLocation();

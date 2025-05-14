@@ -1,8 +1,6 @@
 import { Outlet } from 'react-router-dom';
-import { HideMenu } from '../utils/HideMenu';
-import { Overlay } from '../utils/Overlay';
-import { ScrollToTop } from '../utils/ScrollToTop';
-import { useViewportContext } from '../contexts/viewport/useViewportContext';
+import { HideMenu, Overlay, ScrollToTop } from '@utils';
+import { useViewportContext } from '@contexts';
 
 export const RootLayout = () => {
   const { isMobile } = useViewportContext();

@@ -1,3 +1,5 @@
 // Custom icons barrel
-export { ExpandIcon } from './ExpandIcon';
-export { HamburgerIcon } from './HamburgerIcon';
+import { ExpandIcon as Expand } from './ExpandIcon';
+import { HamburgerIcon as Hamburger } from './HamburgerIcon';
+
+export { Expand, Hamburger }

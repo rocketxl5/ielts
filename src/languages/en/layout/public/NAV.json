@@ -1,79 +1,65 @@
 {
-  "nav": {
-    "icon": {
-      "public": {
-        "signin": {
-          "type": "signin",
-          "text": "Sign In"
-        },
-        "cart": {
-          "type": "cart",
-          "text": "Cart"
+  "menu": {
+    "public": {
+      "courses": {
+        "text": "Courses",
+        "submenu": {
+          "grammar-basics": {
+            "text": "Grammar Basics"
+          },
+          "grammar-advanced": {
+            "text": "Grammar Advanced"
+          },
+          "ielts-basics": {
+            "text": "IELTS Basics"
+          },
+          "ielts-advanced": {
+            "text": "IELTS Advanced"
+          },
+          "scored-speaking": {
+            "text": "Scored Speaking"
+          },
+          "scored-essay": {
+            "text": "Scored Essay"
+          }
         }
-      }
-    },
-    "menu": {
-      "public": {
-        "courses": {
-          "text": "Courses",
-          "submenu": {
-            "grammar-basics": {
-              "text": "Grammar Basics"
-            },
-            "grammar-advanced": {
-              "text": "Grammar Advanced"
-            },
-            "ielts-basics": {
-              "text": "IELTS Basics"
-            },
-            "ielts-advanced": {
-              "text": "IELTS Advanced"
-            },
-            "scored-speaking": {
-              "text": "Scored Speaking"
-            },
-            "scored-essay": {
-              "text": "Scored Essay"
-            }
+      },
+      "mocktests": {
+        "text": "Mock Tests",
+        "submenu": {
+          "budget-plan": {
+            "text": "Budget Plan"
+          },
+          "professional-plan": {
+            "text": "Professional Plan"
+          },
+          "executive-plan": {
+            "text": "Executive Plan"
           }
-        },
-        "mocktests": {
-          "text": "Mock Tests",
-          "submenu": {
-            "budget-plan": {
-              "text": "Budget Plan"
-            },
-            "professional-plan": {
-              "text": "Professional Plan"
-            },
-            "executive-plan": {
-              "text": "Executive Plan"
-            }
-          }
-        },
-        "teachers": {
-          "text": "Teachers",
-          "submenu": {
-            "steven-tessier": {
-              "text": "Steven Tessier",
-              "alt": "Steven Tessier"
-            },
-            "shad-gilbert": {
-              "text": "Shad Gilbert",
-              "alt": "Shad Gilbert"
-            },
-            "kate-licup": {
-              "text": "Kate Licup",
-              "alt": "Kate Licup"
-            }
-          }
-        },
-        "about": {
-          "text": "About Us"
-        },
-        "contact": {
-          "text": "Contact"
         }
+      },
+      "teachers": {
+        "text": "Teachers",
+        "submenu": {
+          "steven-tessier": {
+            "text": "Steven Tessier",
+            "alt": "Steven Tessier"
+          },
+          "shad-gilbert": {
+            "text": "Shad Gilbert",
+            "alt": "Shad Gilbert"
+          },
+          "kate-licup": {
+            "text": "Kate Licup",
+            "alt": "Kate Licup"
+          }
+        }
+      },
+      "about": {
+        "text": "About Us"
+      },
+      "contact": {
+        "text": "Contact"
       }
     }
   }

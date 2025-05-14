@@ -1,6 +1,6 @@
-import { Page } from '../../components/Page';
+import { Page } from '@components';
 
-// import { useTranslationContext } from '../../contexts/translation/useTranslationContext';
+// import { useTranslationContext } from '@contexts';
 
 export const Terms = () => {
   // const { translate } = useTranslationContext();

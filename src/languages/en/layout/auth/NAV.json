@@ -1,25 +1,11 @@
 {
-  "nav": {
-    "icon": {
-      "auth": {
-        "profile": {
-          "type": "profile",
-          "text": "Profile"
-        },
-        "logout": {
-          "type": "logout",
-          "text": "Log Out"
-        }
-      }
-    },
-    "menu": {
-      "auth": {
-        "profile": {
-          "text": "Profile"
-        },
-        "settings": {
-          "text": "Settings"
-        }
+  "menu": {
+    "auth": {
+      "profile": {
+        "text": "Profile"
+      },
+      "settings": {
+        "text": "Settings"
       }
     }
   }

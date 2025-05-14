@@ -1,7 +1,6 @@
 import { Link } from 'react-router-dom';
-import { Icon } from '@components';
-import { useTranslationContext } from '../../contexts/translation/useTranslationContext';
-import { Title } from '../Title/Title';
+import { Icon, Title } from '@components';
+import { useTranslationContext } from '@contexts';
 
 export const LinkIcon = ({ icon }) => {
   const { key, type, url, className = '' } = icon;

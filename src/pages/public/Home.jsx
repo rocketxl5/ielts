@@ -1,8 +1,6 @@
-import { CardGrid } from '../../components/CardGrid';
-import { Carousel } from '../../components/carousel/Carousel';
-import { Page } from '../../components/Page';
-import { Scroller } from '../../components/scroller/Scroller';
-// import { useTranslationContext } from '../../contexts/translation/useTranslationContext';
+import { CardGrid, Carousel, Page, Scroller } from '@components';
+
+// import { useTranslationContext } from '@contexts';
 
 export const Home = () => {
   // const { translate } = useTranslationContext();

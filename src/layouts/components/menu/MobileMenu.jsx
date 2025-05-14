@@ -1,7 +1,7 @@
 import { NavLink } from 'react-router-dom';
 import { Button, ListItem } from '@components';
 import { Submenu } from './Submenu';
-import { useMenuContext } from '../../../contexts/menu/useMenuContext';
+import { useMenuContext } from '@contexts';
 import styles from './Menu.module.css';
 
 export const MobileMenu = ({ options }) => {

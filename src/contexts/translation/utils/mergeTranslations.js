@@ -1,7 +1,7 @@
 import { arrayToKeyedObject, mapObjectToArray } from '@/assets/utils';
 import { mergeItems } from './mergeItems'
 
-export const mergeTranslations = (lang, data, type) => {
+export const mergeTranslations = (lang, data, path) => {
   // Convert langArray (if object) to array
   if (!Array.isArray(lang)) {
     // console.warn('lang is not an array, attempting conversion...');
@@ -13,18 +13,23 @@ export const mergeTranslations = (lang, data, type) => {
     return lang || [];  // Return langArray or empty array if data isn't valid
   }
 
-  switch (type) {
+  switch (path) {
     case 'nav.menu.public':
     case 'nav.menu.auth':
-        return mergeItems(lang, data, type, true);
+    case 'footer.section':
+    case 'social.icon':
+      return mergeItems(lang, data, path);
 
-    case 'nav.icon.public': {
-        const mergedArray = mergeItems(lang, data, type, false);
-       return arrayToKeyedObject(mergedArray, 'type');
+    case 'nav.icon.public':
+    case 'nav.icon.auth': {
+      const mergedItems = mergeItems(lang, data, path);
+      return arrayToKeyedObject(mergedItems, 'type');
     }
-
+    // case 'footer.sections': {
+    //   return mergeItems(lang, data, path, true)
+    // }
     default:
-      console.warn(`No specific merge logic for arrayType: ${type}, returning app data array.`);
+      console.warn(`No specific merge logic for translation path: ${path}, returning app data array.`);
       return data;  // fallback: just return appData array if no custom logic
   }
 };

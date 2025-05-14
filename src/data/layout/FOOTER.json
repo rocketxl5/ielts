@@ -1,39 +1,72 @@
-[
-  {
-    "type": "navigation",
-    "links": [
+{
+  "footer": {
+    "section": [
+      {
+        "type": "nav",
+        "key": "footer.section.nav",
+        "links": [
+          {
+            "type": "contact",
+            "url": "../contact",
+            "key": "footer.section.nav.links.contact"
+          },
+          {
+            "type": "about",
+            "url": "../about",
+            "key": "footer.section.nav.links.about"
+          },
+          {
+            "type": "faq",
+            "url": "../faq",
+            "key": "footer.section.nav.links.faq"
+          },
+          {
+            "type": "terms",
+            "url": "../terms",
+            "key": "footer.section.nav.links.terms"
+          },
+          {
+            "type": "privacy",
+            "url": "../privacy",
+            "key": "footer.section.nav.links.privacy"
+          },
+          {
+            "type": "careers",
+            "url": "../careers",
+            "key": "footer.section.nav.links.careers"
+          },
+          {
+            "type": "sitemap",
+            "url": "../sitemap",
+            "key": "footer.section.nav.links.sitemap"
+          }
+        ]
+      },
       {
         "type": "contact",
-        "url": "../contact"
+        "key": "footer.section.contact",
+        "anchor": {
+          "href": "info@ielts7.online"
+        }
       },
       {
-        "type": "about",
-        "url": "../about"
-      },
-      {
-        "type": "faq",
-        "url": "../faq"
-      },
-      {
-        "type": "terms",
-        "url": "../terms"
-      },
-      {
-        "type": "privacy",
-        "url": "../privacy"
-      },
-      {
-        "type": "careers",
-        "url": "../careers"
-      },
-      {
-        "type": "sitemap",
-        "url": "../sitemap"
+        "type": "social",
+        "key": "footer.section.social",
+        "icons": [
+          {
+            "type": "facebook",
+            "key": "social.icon.facebook"
+          },
+          {
+            "type": "instagram",
+            "key": "social.icon.instagram"
+          },
+          {
+            "type": "youtube",
+            "key": "social.icon.youtube"
+          }
+        ]
       }
     ]
-  },
-  {
-    "type": "contact",
-    "href": "info@ielts7.online"
   }
-]
+}

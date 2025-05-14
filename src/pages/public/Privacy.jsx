@@ -1,5 +1,5 @@
-import { Page } from '../../components/Page';
-// import { useTranslationContext } from '../../contexts/translation/useTranslationContext';
+import { Page } from '@components';
+// import { useTranslationContext } from '@contexts';
 
 export const Privacy = () => {
   // const { translate } = useTranslationContext();

@@ -1,20 +1,25 @@
-import footer from './FOOTER.json';
-import icons from './ICONS.json';
+import appFooter from './FOOTER.json';
+import appIcons from './ICONS.json';
 import authNav from './auth/NAV.json';
 import publicNav from './public/NAV.json';
 
 const LAYOUT = {
     nav: {
         menu: {
-            public: publicNav.nav.menu.public,
-            auth: authNav.nav.menu.auth
+            public: publicNav.menu.public,
+            auth: authNav.menu.auth
         },
         icon: {
-            public: publicNav.nav.icon.public
+            public: appIcons.nav.icon.public,
+            auth: appIcons.nav.icon.auth
         }
     },
-    footer,
-    icons
+    footer: {
+        section: appFooter.footer.section
+    },
+    social: {
+        icon: appIcons.social.icon
+    }
 };
 
 export default LAYOUT;

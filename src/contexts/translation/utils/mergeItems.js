@@ -1,6 +1,6 @@
 import { recursiveMerge } from './recursiveMerge';
 
-export const mergeItems = (langArrayOrObject, dataArray, path, hasSubmenu = false) => {
+export const mergeItems = (langArrayOrObject, dataArray, path) => {
     return dataArray.map(item => {
         const langItem = Array.isArray(langArrayOrObject)
             ? langArrayOrObject.find(langObj => langObj.type === item.type) || {}
@@ -8,13 +8,20 @@ export const mergeItems = (langArrayOrObject, dataArray, path, hasSubmenu = fals
 
         const mergedItem = {
             ...item,
-            ...langItem
+            ...langItem,
         };
 
-        if (hasSubmenu && item.submenu) {
-            mergedItem.submenu = recursiveMerge(langItem.submenu, item.submenu, `${path}.submenu`);
+        // Auto-detect keys in `item` whose values are arrays of objects
+        Object.keys(item).forEach(key => {
+            if (
+                Array.isArray(item[key]) &&
+                item[key].every(child => typeof child === 'object' && child !== null)
+            ) {
+                mergedItem[key] = recursiveMerge(langItem[key], item[key], `${path}.${key}`);
         }
+        });
 
         return mergedItem;
     });
-}
+};
+
