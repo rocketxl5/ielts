@@ -1,1 +1,0 @@
-import {FooterSections as Footer} from './FooterSections' 

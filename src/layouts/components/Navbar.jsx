@@ -6,15 +6,12 @@ export const Navbar = ({ auth, isMobile }) => {
   const { translate } = useTranslationContext();
   const menu = translate(!auth ? 'nav.menu.public' : 'nav.menu.auth');
   const icon = translate(!auth ? 'nav.icon.public' : 'nav.icon.auth');
-  console.log(icon);
-
   return (
     <div className="flex gap-8 h-full">
       {/* Ensure the menu expands properly on mobile */}
       <nav
         className={isMobile ? 'absolute top-14 h-0 w-0 z-10 sm:w-1/2' : 'flex'}
       >
-        <></>
         {isMobile ? (
           <MobileMenu options={menu} />
         ) : (
