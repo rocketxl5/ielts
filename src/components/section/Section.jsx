@@ -8,21 +8,17 @@ const registry = {
 
 export const Section = {
   Footer: ({ type, section }) => {
-    // console.log(section);
-
     const Component = registry[type];
 
     if (!Component) {
       console.warn(`Section component "${type}" not found.`);
       return null;
-    } else {
-      console.log(Component);
     }
+    const { key, ...rest } = section;
     return (
       <Suspense fallback={null}>
-        <Component {...section} />
+        <Component {...rest} />
       </Suspense>
-      // <></>
     );
   },
 };
