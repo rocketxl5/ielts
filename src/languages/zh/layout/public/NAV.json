@@ -27,6 +27,9 @@
       "mocktests": {
         "text": "模拟测试",
         "submenu": {
+          "free-trial": {
+            "text": "免費試用"
+          },
           "budget-plan": {
             "text": "预算计划"
           },

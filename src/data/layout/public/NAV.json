@@ -44,6 +44,11 @@
         "key": "nav.menu.public.mocktests",
         "submenu": [
           {
+            "type": "free-trial",
+            "url": "/mocktests/free-trial",
+            "key": "nav.menu.public.mocktests.submenu.free-trial"
+          },
+          {
             "type": "budget-plan",
             "url": "/mocktests/budget-plan",
             "key": "nav.menu.public.mocktests.submenu.budget-plan"

@@ -4,7 +4,7 @@ import { useSlider } from '../../hooks/useSlider';
 import styles from './Carousel.module.css';
 
 export const Carousel = ({ slideList }) => {
-  const { isDesktop, isTouch } = useViewportContext();
+  // const { isDesktop, isTouch } = useViewportContext();
   const { slides, indicators, slideHandler, containerRef, isTransitioning } =
     useSlider(slideList);
 
@@ -15,7 +15,7 @@ export const Carousel = ({ slideList }) => {
       </div>
 
       {/* Indicators */}
-      {slideList && (
+      {/* {slideList && (
         <Indicators
           count={slideList.length}
           disabled={isTransitioning}
@@ -23,9 +23,9 @@ export const Carousel = ({ slideList }) => {
           slideHandler={slideHandler}
           variant="carousel"
         />
-      )}
+      )} */}
       {/* Navigation Arrows on wide screen */}
-      {isDesktop && !isTouch && (
+      {/* {isDesktop && !isTouch && (
         <Arrows
           options={[
             { type: 'next', className: 'right-4' },
@@ -33,7 +33,7 @@ export const Carousel = ({ slideList }) => {
           ]}
           slideHandler={slideHandler}
         />
-      )}
+      )} */}
     </section>
   );
 };

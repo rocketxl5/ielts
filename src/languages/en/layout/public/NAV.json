@@ -27,6 +27,9 @@
       "mocktests": {
         "text": "Mock Tests",
         "submenu": {
+          "free-trial": {
+            "text": "Free Trial"
+          },
           "budget-plan": {
             "text": "Budget Plan"
           },

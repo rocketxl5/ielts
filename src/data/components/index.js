@@ -1,8 +1,11 @@
 import cards from './cards/index.js'
-import hero from './HERO.json'
+import heroSlides from './hero/SLIDES.json'
 
 const COMPONENTS = {
-    cards, hero
+    cards,
+    hero: {
+        slide: heroSlides.hero.slide
+    }
 }
 
 export default COMPONENTS;

@@ -44,7 +44,7 @@ export const TranslationProvider = ({ children }) => {
 
     // Case 1: Neither translation nor data exists → warn and fallback
     if (!langSection && !appDataSection) {
-      console.warn(`Translation and data missing for path: ${path}`);
+      // console.warn(`Translation and data missing for path: ${path}`);
       return `${path} (Translation missing)`;
     }
 

@@ -2,8 +2,6 @@ export const getValueByPath = (obj, path) => {
     const keys = path.split('.');
 
     return keys.reduce((current, key) => {
-        // console.log(current);
-
         if (Array.isArray(current)) {
             // Check if key matches a `type` inside the array
             const found = current.find(
