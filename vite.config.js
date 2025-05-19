@@ -13,6 +13,7 @@ export default defineConfig({
       "@": path.resolve(__dirname, "src"), // alias '@' → 'src'
       "@components": path.resolve(__dirname, "src/components"), // Components folder
       "@contexts": path.resolve(__dirname, "src/contexts"), // Components folder
+      "@hooks": path.resolve(__dirname, "src/hooks"), // Components folder
       "@layouts": path.resolve(__dirname, "src/layouts"), // Components folder
       "@utils": path.resolve(__dirname, "src/utils"), // Components folder
     },
