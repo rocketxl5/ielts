@@ -3,13 +3,14 @@ import { Header, Footer } from '@layouts';
 import { useTranslationContext } from '@contexts';
 export const PublicLayout = () => {
   const { translate } = useTranslationContext();
-  const sections = translate('footer.section');
-
   return (
     <div className="flex flex-col h-full min-h-screen">
       <Header />
       <Outlet />
-      <Footer sections={sections} />
+      <Footer
+        sections={translate('footer.section')}
+        copyright={translate('common.appCopyRight')}
+      />
     </div>
   );
 };

@@ -5,31 +5,31 @@
         "title": "IETLS7 online",
         "links": {
           "contact": {
-            "text": "Contact"
+            "label": "Contact"
           },
           "about": {
-            "text": "About"
+            "label": "About"
           },
           "faq": {
-            "text": "FAQ"
+            "label": "FAQ"
           },
           "terms": {
-            "text": "Terms & Conditions"
+            "label": "Terms & Conditions"
           },
           "privacy": {
-            "text": "Privacy Policy"
+            "label": "Privacy Policy"
           },
           "careers": {
-            "text": "Careers"
+            "label": "Careers"
           },
           "sitemap": {
-            "text": "Site Map"
+            "label": "Site Map"
           }
         }
       },
       "contact": {
         "title": "Questions or Comments",
-        "anchor": { "text": "Contact Us" }
+        "anchor": { "label": "Contact Us" }
       },
       "social": {
         "title": "Follow Us",

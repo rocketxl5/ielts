@@ -3,7 +3,7 @@
     "slide": [
       {
         "type": "trial",
-        "key": "hero.slide.image.trial",
+        "key": "hero.slide.trial",
         "card": {
           "position": "right",
           "link": {
@@ -41,7 +41,7 @@
       },
       {
         "type": "courses",
-        "key": "hero.slide.image.courses",
+        "key": "hero.slide.courses",
         "card": {
           "position": "left",
           "link": {
@@ -79,7 +79,7 @@
       },
       {
         "type": "signup",
-        "key": "hero.slide.image.signup",
+        "key": "hero.slide.signup",
         "card": {
           "position": "left",
           "link": {

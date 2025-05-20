@@ -8,8 +8,8 @@
           "title": "前所未有的 IELTS 模擬測驗",
           "text": "讓你充分準備 IELTS 的最佳方式！",
           "link": {
-            "text": "立即試用",
-            "title": { "text": "免費試用" }
+            "label": "立即試用",
+            "title": { "label": "免費試用" }
           }
         }
       },
@@ -20,8 +20,8 @@
           "title": "符合你需求的彈性課程",
           "text": "無限存取線上課程與練習。",
           "link": {
-            "text": "了解更多",
-            "title": { "text": "課程" }
+            "label": "了解更多",
+            "title": { "label": "課程" }
           }
         }
       },
@@ -32,8 +32,8 @@
           "title": "成功所需的一切",
           "text": "從基礎到進階的完整課程。",
           "link": {
-            "text": "立即註冊",
-            "title": { "text": "註冊" }
+            "label": "立即註冊",
+            "title": { "label": "註冊" }
           }
         }
       }

@@ -24,7 +24,7 @@ export const DesktopMenu = ({ options }) => {
               to={option.url}
               state={{ titleKey: option.key }}
             >
-              {option.text}
+              {option.label}
             </NavLink>
             {option.submenu && (
               <Submenu

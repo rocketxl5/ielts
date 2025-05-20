@@ -6,8 +6,8 @@
           "title": "IELTS Mock Tests Like No Other",
           "text": "The best way to be IELTS-prepared!",
           "link": {
-            "text": "Try Now",
-            "title": {"text": "Free Trial"}
+            "label": "Try Now",
+            "title": { "label": "Free Trial" }
           }
         },
         "image": {
@@ -20,8 +20,8 @@
           "title": "Flexibility To Fit Your Needs",
           "text": "Unlimited access to online courses and exercises.",
           "link": {
-            "text": "Learn More",
-                "title": {"text": "Courses"}
+            "label": "Learn More",
+            "title": { "label": "Courses" }
           }
         },
         "image": {
@@ -34,8 +34,8 @@
           "title": "Everything You Need To Succeed",
           "text": "Basic to Advanced Courses.",
           "link": {
-            "text": "Sign Up",
-                "title": {"text": "Sign Up"}
+            "label": "Sign Up",
+            "title": { "label": "Sign Up" }
           }
         },
         "image": {

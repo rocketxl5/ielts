@@ -3,18 +3,18 @@
     "icon": {
       "public": {
         "signin": {
-          "text": "Sign In"
+          "label": "Sign In"
         },
         "cart": {
-          "text": "Cart"
+          "label": "Cart"
         }
       },
       "auth": {
         "profile": {
-          "text": "Profile"
+          "label": "Profile"
         },
         "logout": {
-          "text": "Logout"
+          "label": "Logout"
         }
       }
     }
@@ -22,13 +22,13 @@
   "social": {
     "icon": {
       "facebook": {
-        "text": "Facebook"
+        "label": "Facebook"
       },
       "instagram": {
-        "text": "Instagram"
+        "label": "Instagram"
       },
       "youtube": {
-        "text": "Youtube"
+        "label": "Youtube"
       }
     }
   }

@@ -5,24 +5,24 @@
         {
           "type": "signin",
           "url": "../signin",
-          "key": "nav.icon.signin"
+          "key": "nav.icon.public.signin"
         },
         {
           "type": "cart",
           "url": "../cart",
-          "key": "nav.icon.cart"
+          "key": "nav.icon.public.cart"
         }
       ],
       "auth": [
         {
           "type": "logout",
           "url": "../logout",
-          "key": "nav.icon.logout"
+          "key": "nav.icon.auth.logout"
         },
         {
           "type": "profile",
           "url": "../profile",
-          "key": "nav.icon.profile"
+          "key": "nav.icon.auth.profile"
         }
       ]
     }

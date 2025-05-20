@@ -53,7 +53,7 @@ export const Card = ({
 
         {/* Footer */}
         <footer className="flex justify-evenly gap-2">
-          {link?.url && <LinkBtn to={link.url} label={link.text} />}
+          {link?.url && <LinkBtn to={link.url} text={link.text} />}
           {cta?.type && (
             <Button.Base
               variant={cta.type}

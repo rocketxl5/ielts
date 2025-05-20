@@ -1,7 +1,7 @@
 import { Title } from '@components';
 
 const Contact = ({ title, anchor }) => {
-    const {href, text} = anchor
+    const {href, label} = anchor
     
   return <section>
     <Title variant="section">{title}</Title>
@@ -10,7 +10,7 @@ const Contact = ({ title, anchor }) => {
         href={`mailto:${href}`}
         className="inline-block bg-slate-100 text-stone-800 rounded-xl px-5 py-2 font-bold shadow-sm hover:bg-slate-200 transition"
       >
-        {text}
+        {label}
       </a>
     </div>
   </section>

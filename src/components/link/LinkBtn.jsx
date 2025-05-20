@@ -9,9 +9,8 @@ export const LinkBtn = ({
   ...props
 }) => {
   return (
-    <Link to={to} className={`btn-link-light ${className}`} {...props}>
-      <Icon.React type={icon} />
-      {label && <span className="ml-2">{label}</span>}
+    <Link to={to} className={`${className}`} {...props}>
+      {label ? <span>{label}</span> : <Icon.React type={icon} />}
     </Link>
   );
 };

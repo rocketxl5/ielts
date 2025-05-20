@@ -23,7 +23,7 @@ export const Submenu = ({ index, isOpen = false, options, variant }) => {
             >
               <span className="flex items-center gap-2 w-full h-full leading-none px-4">
                 <Bullet type={isActive && 'active'} />
-                <span className="font-semibold text-xl">{option.text}</span>
+                <span className="font-semibold text-xl">{option.label}</span>
               </span>
             </NavLink>
           </ListItem>

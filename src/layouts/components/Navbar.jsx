@@ -26,9 +26,9 @@ export const Navbar = ({ auth, isMobile }) => {
       >
         <Button.Translation />
         {/* Signin button */}
-        {!auth && <LinkIcon icon={icon.signin} />}
+        {!auth && <LinkIcon className={'light-icon'} icon={icon.signin} />}
         {/* Cart button */}
-        <LinkIcon icon={icon.cart} />
+        <LinkIcon className={'light-icon'} icon={icon.cart} />
         {/* Only render HamburgerBtn on mobile */}
         {isMobile && <Button.Hamburger />}
       </div>

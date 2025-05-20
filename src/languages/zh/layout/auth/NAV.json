@@ -2,10 +2,10 @@
   "menu": {
     "auth": {
       "profile": {
-        "text": "Profile"
+        "label": "Profile"
       },
       "settings": {
-        "text": "Settings"
+        "label": "Settings"
       }
     }
   }

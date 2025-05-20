@@ -5,31 +5,31 @@
         "title": "IETLS7 online",
         "links": {
           "contact": {
-            "text": "聯絡我們"
+            "label": "聯絡我們"
           },
           "about": {
-            "text": "關於我們"
+            "label": "關於我們"
           },
           "faq": {
-            "text": "常見問題"
+            "label": "常見問題"
           },
           "terms": {
-            "text": "條款與條件"
+            "label": "條款與條件"
           },
           "privacy": {
-            "text": "隱私權政策"
+            "label": "隱私權政策"
           },
           "careers": {
-            "text": "人才招募"
+            "label": "人才招募"
           },
           "sitemap": {
-            "text": "網站地圖"
+            "label": "網站地圖"
           }
         }
       },
       "contact": {
         "title": "有問題或意見嗎？",
-        "anchor": { "text": "聯絡我們" }
+        "anchor": { "label": "聯絡我們" }
       },
       "social": {
         "title": "關注我們",

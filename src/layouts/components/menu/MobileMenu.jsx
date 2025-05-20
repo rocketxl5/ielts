@@ -18,7 +18,7 @@ export const MobileMenu = ({ options }) => {
           <ListItem key={i}>
             <div className="flex items-center justify-between w-full">
               <NavLink className={styles.navLink} to={option.url}>
-                {option.text}
+                {option.label}
               </NavLink>
               {option.submenu && (
                 <Button.Expand index={i} value={{ className: 'dark-icon' }} />

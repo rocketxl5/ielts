@@ -2,67 +2,64 @@
   "menu": {
     "public": {
       "courses": {
-        "text": "Courses",
+        "label": "Courses",
         "submenu": {
           "grammar-basics": {
-            "text": "Grammar Basics"
+            "label": "Grammar Basics"
           },
           "grammar-advanced": {
-            "text": "Grammar Advanced"
+            "label": "Grammar Advanced"
           },
           "ielts-basics": {
-            "text": "IELTS Basics"
+            "label": "IELTS Basics"
           },
           "ielts-advanced": {
-            "text": "IELTS Advanced"
+            "label": "IELTS Advanced"
           },
           "scored-speaking": {
-            "text": "Scored Speaking"
+            "label": "Scored Speaking"
           },
           "scored-essay": {
-            "text": "Scored Essay"
+            "label": "Scored Essay"
           }
         }
       },
       "mocktests": {
-        "text": "Mock Tests",
+        "label": "Mock Tests",
         "submenu": {
           "free-trial": {
-            "text": "Free Trial"
+            "label": "Free Trial"
           },
           "budget-plan": {
-            "text": "Budget Plan"
+            "label": "Budget Plan"
           },
           "professional-plan": {
-            "text": "Professional Plan"
+            "label": "Professional Plan"
           },
           "executive-plan": {
-            "text": "Executive Plan"
+            "label": "Executive Plan"
           }
         }
       },
       "teachers": {
-        "text": "Teachers",
+        "label": "Teachers",
         "submenu": {
           "steven-tessier": {
-            "text": "Steven Tessier",
-            "alt": "Steven Tessier"
+            "label": "Steven Tessier"
           },
           "shad-gilbert": {
-            "text": "Shad Gilbert",
-            "alt": "Shad Gilbert"
+            "label": "Shad Gilbert"
           },
           "kate-licup": {
-            "text": "Kate Licup",
-            "alt": "Kate Licup"
+            "label": "Kate Licup"
           }
         }
       },
       "about": {
-        "text": "About Us"
+        "label": "About Us"
       },
       "contact": {
-        "text": "Contact"
+        "label": "Contact"
       }
     }
   }

@@ -3,18 +3,18 @@
     "icon": {
       "public": {
         "signin": {
-          "text": "登入"
+          "label": "登入"
         },
         "cart": {
-          "text": "購物車"
+          "label": "購物車"
         }
       },
       "auth": {
         "profile": {
-          "text": "Profile"
+          "label": "Profile"
         },
         "logout": {
-          "text": "Logout"
+          "label": "Logout"
         }
       }
     }
@@ -22,13 +22,13 @@
   "social": {
     "icon": {
       "facebook": {
-        "text": "Facebook"
+        "label": "Facebook"
       },
       "instagram": {
-        "text": "Instagram"
+        "label": "Instagram"
       },
       "youtube": {
-        "text": "Youtube"
+        "label": "Youtube"
       }
     }
   }

@@ -1,7 +1,7 @@
 import { Section } from '@components';
 import { capitalize } from '../../assets/utils/capitalize';
 
-export const Footer = ({ sections }) => {
+export const Footer = ({ sections, copyright }) => {
   return (
     <footer className="w-full min-w-[375px] max-w-[1024px] min-h-12 mx-auto mt-4 bg-slate-800 text-slate-100">
       <div className="w-full grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 px-6 py-8">
@@ -13,8 +13,8 @@ export const Footer = ({ sections }) => {
           />
         ))}
       </div>
-      <div className="text-center w-full text-xs p-4">
-        {/* <p>{translate('common.app.title')}</p> */}
+      <div className="text-center w-full text-xs font-semibold p-4">
+        <p>{copyright}</p>
       </div>
     </footer>
   );
