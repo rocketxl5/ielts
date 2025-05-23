@@ -1,19 +1,44 @@
-export { Arrows } from './Arrows';
-export { Button } from './Button';
-export { Icon } from './Icon/Icon';
-export { Bullet } from './Bullet';
-export { CardGrid } from './CardGrid';
-export { Indicators } from './Indicators';
-export { Logo } from './Logo';
-export { Page } from './Page';
-export { Picture } from './Picture';
-export { Card } from './Card/Card';
-export { Carousel } from './Carousel/Carousel';
-export { LinkBtn } from './Link/LinkBtn';
-export { LinkIcon } from './Link/LinkIcon';
-export { ListItem } from './ListItem/ListItem';
-export { Scroller } from './Scroller/Scroller';
-export { Section } from './Section/Section';
-export { Slide } from './Slide/Slide';
-export { SlideCard } from './Slide/SlideCard';
-export { Title } from './Title/Title';
+import { Arrows } from './Arrows';
+import { Bullet } from './Bullet';
+import { Button } from './Button';
+import { Card } from './Card/Card';
+import { CardGrid } from './CardGrid';
+import { CardWrapper } from './Card/CardWrapper';
+import { Carousel } from './Carousel/Carousel';
+import { Icon } from './Icon/Icon';
+import { Image } from './Image'
+import { Indicators } from './Indicators';
+import { LinkBtn } from './Link/LinkBtn';
+import { LinkIcon } from './Link/LinkIcon';
+import { ListItem } from './ListItem/ListItem';
+import { Logo } from './Logo';
+import { Page } from './Page';
+import { Picture } from './Picture';
+import { Section } from './Section/Section';
+import { Scroller } from './Scroller/Scroller';
+import { Slide } from './Slide/Slide';
+import { SlideCard } from './Slide/SlideCard';
+import { Title } from './Title/Title';
+
+export {
+    Arrows,
+    Bullet,
+    Button,
+    Card,
+    CardGrid,
+    CardWrapper,
+    Carousel,
+    Icon,
+    Image,
+    Indicators,
+    LinkBtn,
+    LinkIcon,
+    ListItem,
+    Logo, Page,
+    Picture,
+    Section,
+    Scroller,
+    Slide,
+    SlideCard,
+    Title
+}

@@ -1,4 +1,4 @@
-import { useRef, useEffect, useState, useMemo } from "react";
+import { useRef, useEffect, useState, useMemo } from 'react';
 import { Slide } from '@components';
 import { useViewportContext } from '../contexts/viewport/useViewportContext';
 
@@ -15,8 +15,6 @@ export const useSlider = (slideList) => {
   const { isTouch } = useViewportContext();
 
   const slideHandler = (slide) => {
-    console.log(slide);
-
     setIsTransitioning(true);
 
     if (slide === 'previous') {

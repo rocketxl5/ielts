@@ -2,14 +2,14 @@ import { Link } from 'react-router-dom';
 import { Icon } from '@components';
 
 export const LinkBtn = ({
-  to,
-  icon,
+  icon = null,
   label = null,
-  className = '',
   ...props
 }) => {
+  // console.log(props);
+  
   return (
-    <Link to={to} className={`${className}`} {...props}>
+    <Link {...props}>
       {label ? <span>{label}</span> : <Icon.React type={icon} />}
     </Link>
   );

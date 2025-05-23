@@ -16,6 +16,7 @@ export default defineConfig({
       "@hooks": path.resolve(__dirname, "src/hooks"), // Components folder
       "@layouts": path.resolve(__dirname, "src/layouts"), // Components folder
       "@utils": path.resolve(__dirname, "src/utils"), // Components folder
+      "@hoc": path.resolve(__dirname, "src/hoc"), // Components folder
     },
   },
   server: {

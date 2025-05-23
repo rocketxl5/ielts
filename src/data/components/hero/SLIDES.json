@@ -7,9 +7,9 @@
         "card": {
           "position": "right",
           "link": {
-            "variant": "primary-btn",
-            "url": "./mocktests/free-trial",
-            "key": "hero.slide.trial.card.link.title"
+            "className": "primary-btn",
+            "to": "./mocktests/free-trial",
+            "key": "hero.slide.trial.card.link"
           }
         },
         "image": {
@@ -45,9 +45,9 @@
         "card": {
           "position": "left",
           "link": {
-            "variant": "primary-btn",
-            "url": "./courses",
-            "key": "hero.slide.courses.card.link.title"
+            "className": "primary-btn",
+            "to": "./courses",
+            "key": "hero.slide.courses.card.link"
           }
         },
         "image": {
@@ -83,9 +83,9 @@
         "card": {
           "position": "left",
           "link": {
-            "variant": "secondary-btn",
-            "url": "./signup",
-            "key": "hero.slide.signup.card.link.title"
+            "className": "secondary-btn",
+            "to": "./signup",
+            "key": "hero.slide.signup.card.link"
           }
         },
         "image": {

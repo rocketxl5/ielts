@@ -2,7 +2,6 @@ import { recursiveMerge } from './recursiveMerge';
 import { deepMergeObjects } from '../../../assets/utils/deepMergeObjects';
 export const mergeItems = (langData, baseData, path) => {
 
-
     return baseData.map(baseItem => {
         const langItem = Array.isArray(langData)
             ? langData.find(langObj => langObj.type === baseItem.type) || {}
@@ -20,7 +19,7 @@ export const mergeItems = (langData, baseData, path) => {
                 baseItem[key].every(child => typeof child === 'object' && child !== null)
             ) {
                 mergedItem[key] = recursiveMerge(langItem[key], baseItem[key], `${path}.${key}`);
-            } 
+            }
             else if (
                 typeof baseItem[key] === 'object' &&
                 baseItem[key] !== null &&
@@ -34,5 +33,6 @@ export const mergeItems = (langData, baseData, path) => {
 
         return mergedItem;
     });
+
 };
 

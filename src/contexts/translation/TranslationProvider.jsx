@@ -6,7 +6,7 @@ import {
   getValueByPath,
   mergeTranslations,
 } from '@/contexts/translation/utils';
-import { isObject, mergeObjects } from '@/assets/utils';
+// import { isObject, mergeObjects } from '@/assets/utils';
 // import { mergeObjects } from '../../assets/utils/mergeObjects';
 
 import { appData } from '../../data/index';
@@ -48,19 +48,7 @@ export const TranslationProvider = ({ children }) => {
       return `${path} (Translation missing)`;
     }
 
-    // Case 2: appDataSection is an array → merge array with langSection
-    if (Array.isArray(appDataSection)) {
-      const langData = langSection || {}; // usually an object
-      return mergeTranslations(langData, appDataSection, path);
-    }
-
-    // Case 3: both are objects → merge objects (shallow)
-    if (isObject(langSection) && isObject(appDataSection)) {
-      return mergeObjects(langSection, appDataSection);
-    }
-
-    // Case 4: primitives or only one side present → prioritize langSection
-    return langSection ?? appDataSection;
+     return mergeTranslations(langSection, appDataSection, path);
   };
 
   return (

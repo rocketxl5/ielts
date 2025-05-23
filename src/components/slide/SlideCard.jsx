@@ -3,7 +3,7 @@ import { LinkBtn } from '../Link/LinkBtn';
 
 export const SlideCard = ({ card }) => {
   const { position, text, title, link } = card;
-  const {key, label, url, variant, } = link;
+  const {key} = link;
   
   const positionClasses = {
     left: `
@@ -46,7 +46,7 @@ export const SlideCard = ({ card }) => {
           </header>
           <p className="mb-2 font-semibold text-sm">{text}</p>
           <div className=" flex flex-1 flex-col justify-end ml-auto">
-            <LinkBtn className={variant} to={url} label={label} state={{ titleKey: key }} />
+            <LinkBtn {...link} state={{ titleKey: key }} />
           </div>
         </div>
       </div>

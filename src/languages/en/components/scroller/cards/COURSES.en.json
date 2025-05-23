@@ -1,0 +1,130 @@
+{
+  "scroller": {
+    "courses": {
+      "title": "IELTS Courses",
+      "cards": {
+        "grammar_basics": {
+          "header": {
+            "title": "Grammar Basics",
+            "image": {
+              "alt": "IELTS beginners grammar course image"
+            }
+          },
+          "body": {
+            "title": "Start strong with Grammar Basics",
+            "text": "Grammar Basics is the ideal course for beginners. Build a solid foundation in essential vocabulary and grammar, giving you the confidence you need to begin your English journey the right way."
+          },
+          "footer": {
+            "link": {
+              "label": "Learn More 🚀"
+            },
+            "button": {
+              "label": "Add to Cart"
+            }
+          }
+        },
+        "grammar_advanced": {
+          "header": {
+            "title": "Grammar Advanced",
+            "image": {
+              "alt": "IELTS Grammar Advanced course image"
+            }
+          },
+          "body": {
+            "title": "Take your English to the next level",
+            "text": "Already know the basics? Grammar Advanced is your next step. You’ll build essential vocabulary and gain a deeper understanding of English grammar—key skills needed to reach IELTS 7.0."
+          },
+          "footer": {
+            "link": {
+              "label": "Learn More 🚀"
+            },
+            "button": {
+              "label": "Add to Cart"
+            }
+          }
+        },
+        "ielts_basics": {
+          "header": {
+            "title": "IELTS Basics",
+            "image": {
+              "alt": "IELTS Basics course image"
+            }
+          },
+          "body": {
+            "title": "Master IELTS fundamentals",
+            "text": "IELTS Basics introduces you to the test format, scoring criteria, and a step-by-step method to master IELTS reading, speaking, listening, and essay writing."
+          },
+          "footer": {
+            "link": {
+              "label": "Learn More 🚀"
+            },
+            "button": {
+              "label": "Add to Cart"
+            }
+          }
+        },
+        "ielts_advanced": {
+          "header": {
+            "title": "IELTS Advanced",
+            "image": {
+              "alt": "IELTS advanced course image"
+            }
+          },
+          "body": {
+            "title": "Target IELTS 7.0 and beyond",
+            "text": "If you’re currently at IELTS level 5 or 6, IELTS Advanced is for you. This course offers in-depth materials and expert techniques to help you reach level 7.0 or higher."
+          },
+          "footer": {
+            "link": {
+              "label": "Learn More 🚀"
+            },
+            "button": {
+              "label": "Add to Cart"
+            }
+          }
+        },
+        "ielts_scored_speaking": {
+          "header": {
+            "title": "IELTS Scored Speaking",
+            "image": {
+              "alt": "IELTS Scored Speaking course image"
+            }
+          },
+          "body": {
+            "title": "Boost your speaking skills",
+            "text": "Boost your IELTS Speaking score with mock tests supervised by professional teachers, featuring personalized feedback."
+          },
+          "footer": {
+            "link": {
+              "label": "Learn More 🚀"
+            },
+            "button": {
+              "label": "Add to Cart"
+            }
+          }
+        },
+
+        "ielts_scored_essay": {
+          "header": {
+            "title": "IELTS Scored Essay",
+            "image": {
+              "alt": "IELTS Scored Essay course image"
+            }
+          },
+          "body": {
+            "title": "Improve your writing proficiency",
+            "text": "IELTS Scored Essay prepares you for the real exam with mock essay tests and detailed, one-on-one feedback from a professional teacher to help you improve."
+          },
+          "footer": {
+            "link": {
+              "label": "Learn More 🚀"
+            },
+            "button": {
+              "label": "Add to Cart"
+            }
+          }
+        }
+      }
+    }
+  }
+}

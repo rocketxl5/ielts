@@ -1,5 +1,5 @@
 import { Section } from '@components';
-import { capitalize } from '../../assets/utils/capitalize';
+import { capitalize } from '@/assets/utils';
 
 export const Footer = ({ sections, copyright }) => {
   return (

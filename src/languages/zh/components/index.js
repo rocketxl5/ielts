@@ -1,11 +1,15 @@
-import cards from './cards/index.js'
 import heroSlides from './hero/SLIDES.json'
+import scrollerCards from './scroller/cards/COURSES.zh.json'
 
-const COMPONENTS = {
-    cards,
+const components = {
     hero: {
         slide: heroSlides.hero.slide
+    },
+    scroller: {
+        courses: {
+            cards: scrollerCards.scroller.courses
+        }
     }
 }
 
-export default COMPONENTS;
+export default components
