@@ -1,0 +1,30 @@
+{
+  "app": {
+    "icon": {
+      "public": {
+        "signin": {
+          "type": "signin",
+          "url": "../signin",
+          "key": "app.icon.public.signin"
+        },
+        "cart": {
+          "type": "cart",
+          "url": "../cart",
+          "key": "app.icon.public.cart"
+        }
+      },
+      "auth": {
+        "logout": {
+          "type": "logout",
+          "url": "../logout",
+          "key": "app.icon.auth.logout"
+        },
+        "profile": {
+          "type": "profile",
+          "url": "../profile",
+          "key": "app.icon.auth.profile"
+        }
+      }
+    }
+  }
+}

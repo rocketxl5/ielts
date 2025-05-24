@@ -3,10 +3,13 @@ export const recursiveMerge = (langObj, dataArray) => {
         const langItem = langObj[item.type] || {};
         const mergedItem = { ...item, ...langItem };
 
-        if (item.submenu && langItem.submenu) {
-            mergedItem.submenu = recursiveMerge(langItem.submenu, item.submenu);
-        }
+      // Recursively merge any shared property that is an array in `item`
+      for (const key in item) {
+          if (Array.isArray(item[key]) && key in langItem) {
+              mergedItem[key] = recursiveMerge(langItem[key], item[key]);
+          }
+      }
 
-        return mergedItem;
-    });
+      return mergedItem;
+  });
 };

@@ -1,5 +1,5 @@
 {
-  "nav": {
+  "app": {
     "icon": {
       "public": {
         "signin": {
@@ -18,19 +18,5 @@
         }
       }
     }
-  },
-  "social": {
-    "icon": {
-      "facebook": {
-        "label": "Facebook"
-      },
-      "instagram": {
-        "label": "Instagram"
-      },
-      "youtube": {
-        "label": "Youtube"
-      }
-    }
   }
 }
-

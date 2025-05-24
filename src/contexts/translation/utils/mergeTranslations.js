@@ -1,29 +1,64 @@
-import { arrayToKeyedObject } from '@/assets/utils';
-import { mergeItems } from './mergeItems'
+import { recursiveMerge } from './recursiveMerge';
+import { deepMergeObjects, isObject, mergeObjects } from '@/assets/utils';
+export const mergeTranslations = (langData, baseData, path) => {
+  if (Array.isArray(baseData)) {
+    return baseData.map(baseItem => {
+      const langItem = Array.isArray(langData)
+        ? langData.find(langObj => langObj.type === baseItem.type) || {}
+        : langData[baseItem.type] || {};
 
-export const mergeTranslations = (lang, data, path) => {
-  switch (path) {
-    case 'scroller.courses.cards': {
-      const merged = mergeItems(lang.cards, data.cards, path);
-      return {
-        ...data,
-        ...lang,
-        cards: merged
+      const mergedItem = {
+        ...baseItem,
+        ...langItem,
       };
-    }
-    case 'nav.menu.public':
-    case 'nav.menu.auth':
-    case 'footer.section':
-    case 'social.icon':
-    case 'hero.slide':
-      return mergeItems(lang, data, path);
-    case 'nav.icon.public':
-    case 'nav.icon.auth': {
-      const mergedItems = mergeItems(lang, data, path);
-      return arrayToKeyedObject(mergedItems, 'type');
-    };
-    default:
-      console.warn(`No specific merge logic for translation path: ${path}, returning app data array.`);
-      return data;  // fallback: just return appData array if no custom logic
+
+      // Auto-detect keys in `baseItem` whose values are arrays of objects
+      Object.keys(baseItem).forEach(key => {
+        if (
+          Array.isArray(baseItem[key]) &&
+          baseItem[key].every(child => typeof child === 'object' && child !== null)
+        ) {
+          mergedItem[key] = recursiveMerge(langItem[key], baseItem[key], `${path}.${key}`);
+        }
+        else if (
+          typeof baseItem[key] === 'object' &&
+          baseItem[key] !== null &&
+          !Array.isArray(baseItem[key])
+        ) {
+          // Use deepMergeObjects for nested plain objects
+          mergedItem[key] = deepMergeObjects(baseItem[key], langItem[key] || {});
+        }
+
+      });
+
+      return mergedItem;
+    });
   }
+
+
+  if (isObject(baseData) && isObject(langData)) {
+    const result = { ...baseData, ...langData };
+
+    Object.keys(baseData).forEach(key => {
+      const baseValue = baseData[key];
+      const langValue = langData[key];
+
+      if (Array.isArray(baseValue)) {
+        // Recursively merge arrays of objects
+        result[key] = mergeTranslations(langValue, baseValue);
+      } else if (isObject(baseValue)) {
+        // Deep merge nested objects
+        result[key] = mergeObjects(baseValue, langValue || {});
+      } else {
+        // Primitive value: lang overrides base
+        result[key] = langValue ?? baseValue;
+      }
+    });
+
+    return result;
+  }
+
+
+
 };
+

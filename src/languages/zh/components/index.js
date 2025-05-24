@@ -1,5 +1,7 @@
 import heroSlides from './hero/SLIDES.json'
-import scrollerCards from './scroller/cards/COURSES.zh.json'
+import coursesCards from './scroller/cards/COURSES.zh.json'
+import socialIcons from './icon/SOCIAL.json'
+import appIcons from './icon/NAV.json'
 
 const components = {
     hero: {
@@ -7,7 +9,16 @@ const components = {
     },
     scroller: {
         courses: {
-            cards: scrollerCards.scroller.courses
+            cards: coursesCards.scroller.courses
+        }
+    },
+    social: {
+        icon: socialIcons.social.icon,
+    },
+    app: {
+        icon: {
+            public: appIcons.app.icon.public,
+            auth: appIcons.app.icon.auth
         }
     }
 }

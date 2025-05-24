@@ -5,9 +5,9 @@ export const Home = () => {
   const { translate } = useTranslationContext();
   const slides = translate('hero.slide');
   const courses = translate('scroller.courses.cards');
-  // console.log(courses);
-  
- const {cards, title, type} = courses;
+  console.log(courses);
+
+  const { cards, title, type } = courses;
 
   return (
     <div className="w-full">
