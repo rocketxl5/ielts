@@ -13,7 +13,7 @@
 @layer components {
   /* Buttons */
   .base-btn {
-    @apply inline-block w-32 py-2 text-sm leading-5 text-center font-semibold rounded transition-opacity;
+    @apply flex justify-center items-center w-32 min-h-9 text-sm leading-5 font-semibold rounded transition-opacity;
   }
   .side-btn {
     /* arrows */
@@ -35,10 +35,10 @@
   .expand-btn {
     @apply flex items-center justify-center w-14 h-12 bg-slate-100 border-b border-slate-200 transition-all duration-[175ms] ease-in-out delay-[25ms];
   }
-  
+
   /* Links */
   .icon-link {
-    @apply flex items-center justify-center text-slate-100 bg-transparent border-none; 
+    @apply flex items-center justify-center text-slate-100 bg-transparent border-none;
   }
 
   .btn-link {
@@ -50,49 +50,51 @@
   }
 
   .active-sublink {
-    @apply text-orange-500
+    @apply text-orange-500;
   }
 
-
-  .btn-link-light {
+  .light-link-btn {
     @apply btn-link text-sky-600 border border-slate-300 hover:bg-slate-200;
   }
 
   /* Icons */
-  .base-icon {
-    @apply h-8 w-8 text-2xl
+  .base-size {
+    @apply h-8 w-8;
   }
-  
+
+  .orange-icon {
+    @apply base-size text-orange-500;
+  }
+
   .dark-icon {
-    @apply base-icon text-slate-900;
+    @apply base-size text-slate-900;
   }
-  
+
   .light-icon {
-    @apply base-icon text-slate-100
+    @apply base-size text-slate-100;
   }
 
   .icon-xs {
     @apply w-3 h-3 text-[0.75rem];
   }
-  
+
   .icon-sm {
     @apply w-4 h-4 text-[1rem];
   }
-  
+
   .icon-md {
     @apply w-6 h-6 text-[1.5rem];
   }
-  
+
   .icon-lg {
     @apply w-8 h-8 text-[2rem];
   }
-  
+
   .icon-xl {
     @apply w-10 h-10 text-[2.5rem];
   }
-  
+
   .icon-2xl {
     @apply w-12 h-12 text-[3rem];
   }
-
 }

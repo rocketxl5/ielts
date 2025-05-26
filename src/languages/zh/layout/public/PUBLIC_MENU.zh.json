@@ -1,0 +1,78 @@
+{
+  "public": {
+    "menu": {
+      "courses": {
+        "label": "课程",
+        "title": "课程",
+        "submenu": {
+          "grammar-basics": {
+            "label": "语法基础",
+            "title": "语法基础"
+          },
+          "grammar-advanced": {
+            "label": "高级语法",
+            "title": "高级语法"
+          },
+          "ielts-basics": {
+            "label": "雅思基础",
+            "title": "雅思基础"
+          },
+          "ielts-advanced": {
+            "label": "雅思高级",
+            "title": "雅思高级"
+          },
+          "scored-speaking": {
+            "label": "口语分数",
+            "title": "口语分数"
+          },
+          "scored-essay": {
+            "label": "作文分数",
+            "title": "作文分数"
+          }
+        }
+      },
+      "mocktests": {
+        "label": "模拟测试",
+        "title": "模拟测试",
+        "submenu": {
+          "free-trial": {
+            "label": "免費試用",
+            "title": "免費試用"
+          },
+          "budget-plan": {
+            "label": "预算计划",
+            "title": "预算计划"
+          },
+          "professional-plan": {
+            "label": "专业计划",
+            "title": "专业计划"
+          },
+          "executive-plan": {
+            "label": "执行计划",
+            "title": "执行计划"
+          }
+        }
+      },
+      "teachers": {
+        "label": "教师",
+        "title": "教师",
+        "submenu": {
+          "steven": {
+            "label": "Steven Tessier",
+            "title": "Steven Tessier"
+          },
+          "shad": {
+            "label": "Shad Gilbert",
+            "title": "Shad Gilbert"
+          },
+          "kate": {
+            "label": "Kate Licup",
+            "title": "Kate Licup"
+          }
+        }
+      },
+      "about": { "label": "关于我们", "title": "关于我们" },
+      "contact": { "label": "联系我们", "title": "联系我们" }
+    }
+  }
+}

@@ -1,17 +1,17 @@
-import { Page } from '../../components/Page';
-import { Title } from '../../components/title/Title';
-import { useTranslationContext } from '../../contexts/translation/useTranslationContext';
+import { Page } from '@components';
+
+// import { useTranslationContext } from '@contexts';
 
 export const Terms = () => {
-  const { translate } = useTranslationContext();
-  const terms = translate('terms');
+  // const { translate } = useTranslationContext();
+  // const terms = translate('terms');
 
-  const { title, clauses } = terms;
+  // const { title, clauses } = terms;
 
   return (
     <Page>
-      <div className="text-sm">
-        <Title variant="page">{title}</Title>
+      {/* <div className="text-sm">
+
         <div className="flex flex-col gap-8 lg:px-4">
           {clauses.map((clause, i) => (
             <div key={i} className="flex flex-col gap-4">
@@ -83,7 +83,7 @@ export const Terms = () => {
             </div>
           ))}
         </div>
-      </div>
+      </div> */}
     </Page>
   );
 };

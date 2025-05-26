@@ -1,8 +1,6 @@
-import { Arrows } from '../Arrows';
-import { Button } from '../button/Button';
-import { Indicators } from '../Indicators';
-import { useViewportContext } from '../../contexts/viewport/useViewportContext';
-import { useSlider } from '../../hooks/useSlider';
+import { Arrows, Indicators } from '@components';
+import { useViewportContext } from '@contexts';
+import { useSlider } from '@hooks';
 import styles from './Carousel.module.css';
 
 export const Carousel = ({ slideList }) => {
@@ -15,7 +13,6 @@ export const Carousel = ({ slideList }) => {
       <div ref={containerRef} className={styles.slider}>
         {slides}
       </div>
-
       {/* Indicators */}
       {slideList && (
         <Indicators

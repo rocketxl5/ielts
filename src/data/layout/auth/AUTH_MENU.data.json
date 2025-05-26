@@ -1,0 +1,16 @@
+{
+  "auth": {
+    "menu": [
+      {
+        "type": "profile",
+        "url": "/profile",
+        "titleKey": "auth.menu.profile"
+      },
+      {
+        "type": "settings",
+        "url": "/settings",
+        "titleKey": "auth.menu.settings"
+      }
+    ]
+  }
+}

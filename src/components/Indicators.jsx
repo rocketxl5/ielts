@@ -1,5 +1,5 @@
-import { Button } from './button/Button';
-import { Icon } from './icon/Icon';
+import { Button, Icon } from '@components';
+
 const settings = {
   carousel: {
     bottom: '2rem',
@@ -21,20 +21,20 @@ export const Indicators = ({
       style={{ bottom: settings[variant].bottom }}
     >
       {[...Array(count).keys()].map((_, i) => (
-        <Button
+        <Button.Base
           key={i}
           variant="headerIconBtn"
           disabled={disabled}
           handleClick={() => slideHandler(parseInt(i))}
         >
-          <Icon
-            type="indicator"
+          <Icon.React
+            type="dot"
             value={{
               size: '1.5rem',
               color: indicators.includes(i) ? '#0080c8' : '#e2e8f0',
             }}
           />
-        </Button>
+        </Button.Base>
       ))}
     </div>
   );

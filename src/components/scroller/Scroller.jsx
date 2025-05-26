@@ -1,12 +1,11 @@
 import { Arrows } from '../Arrows';
-import { Card } from '../card/Card';
 import { Indicators } from '../Indicators';
 import { Overlay } from '../../utils/Overlay';
 import { useScroller } from '../../hooks/useScroller';
 import { useViewportContext } from '../../contexts/viewport/useViewportContext';
 // import styles from './Scroller.module.css';
 
-export const Scroller = ({ cardList }) => {
+export const Scroller = ({ cardList, cardType }) => {
   const {
     containerRef,
     indicators,
@@ -15,9 +14,9 @@ export const Scroller = ({ cardList }) => {
     cards,
     marginFix,
     gapOffset,
-  } = useScroller(cardList);
+  } = useScroller(cardList, cardType);
   const { isDesktop, isTouch } = useViewportContext();
-
+  
   return (
     <section className="relative w-full max-w-[1024px] mx-auto h-auto">
       {/* Desktop Navigation Arrows */}

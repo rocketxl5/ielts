@@ -1,18 +1,18 @@
 import components from './components/index.js'
 import layout from './layout/index.js'
 import pages from './pages/index.js'
+import common from './COMMON.en.json'
+
+const resolvedCommon = {
+    ...common,
+    appCopyRight: common.appCopyRight.replace('{{year}}', new Date().getFullYear())
+}
 
 const global = {
-    common: {
-        appTitle: 'IELTS7 online',
-        appDescription: 'IELTS7 online',
-        appKeywords: 'IELTS7 online',
-        appAuthor: 'IELTS7 online',
-        appCopyRight: `Copyright \u00A9${new Date().getFullYear()} IELTS7 Taipei All rights reserved`,
-    },
+    common: { ...resolvedCommon },
     ...components,
     ...layout,
-    ...pages,
+    ...pages
 }
 
 export default global;

@@ -1,45 +1,47 @@
-[
-  {
-    "type": "navigation",
-    "title": "IETLS7 online",
-    "links": [
-      {
-        "type": "contact",
-        "text": "Contact"
+{
+  "footer": {
+    "section": {
+      "nav": {
+        "title": "IETLS7 online",
+        "links": {
+          "contact": {
+            "label": "Contact",
+            "title": "Contact"
+          },
+          "about": {
+            "label": "About",
+            "title": "About"
+          },
+          "faq": {
+            "label": "FAQ",
+            "title": "FAQ"
+          },
+          "terms": {
+            "label": "Terms & Conditions",
+            "title": "Terms & Conditions"
+          },
+          "privacy": {
+            "label": "Privacy Policy",
+            "title": "Privacy Policy"
+          },
+          "careers": {
+            "label": "Careers",
+            "title": "Careers"
+          },
+          "sitemap": {
+            "label": "Site Map",
+            "title": "Site Ma"
+          }
+        }
       },
-      {
-        "type": "about",
-        "text": "About"
+      "contact": {
+        "title": "Questions or Comments",
+        "anchor": { "label": "Contact Us", "title": "Contact Us" }
       },
-      {
-        "type": "faq",
-        "text": "FAQ"
-      },
-      {
-        "type": "terms",
-        "text": "Terms & Conditions"
-      },
-      {
-        "type": "privacy",
-        "text": "Privacy Policy"
-      },
-      {
-        "type": "careers",
-        "text": "Careers"
-      },
-      {
-        "type": "sitemap",
-        "text": "Site Map"
+      "social": {
+        "title": "Follow Us",
+        "icons": {}
       }
-    ]
-  },
-  {
-    "type": "contact",
-    "title": "Questions or Comments",
-    "text": "Contact Us"
-  },
-  {
-    "type": "social",
-    "title": "Follow Us"
+    }
   }
-]
+}

@@ -1,4 +1,4 @@
-import { useMenuContext } from '../contexts/menu/useMenuContext';
+import { useMenuContext } from '@contexts';
 
 export const Overlay = (props) => {
   const { variant, side = 'left', width = 0, className = '' } = props;

@@ -9,7 +9,7 @@ import {
 
 // Providers
 import { AuthProvider } from './contexts/auth/AuthProvider';
-import { CustomIconProvider } from './contexts/icon/CustomIconProvider';
+import { IconProvider } from './contexts/icon/IconProvider';
 import { MenuProvider } from './contexts/menu/MenuProvider';
 import { ViewportProvider } from './contexts/viewport/ViewportProvider';
 import { TranslationProvider } from './contexts/translation/TranslationProvider';
@@ -28,9 +28,9 @@ const app = (
     <MenuProvider>
       <ViewportProvider>
         <TranslationProvider>
-          <CustomIconProvider>
+          <IconProvider>
             <RouterProvider router={router} />
-          </CustomIconProvider>
+          </IconProvider>
         </TranslationProvider>
       </ViewportProvider>
     </MenuProvider>
