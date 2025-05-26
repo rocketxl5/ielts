@@ -1,0 +1,25 @@
+.carousel {
+    position: relative;
+    display: grid;
+    grid-auto-columns: 100%;
+    grid-auto-flow: column;
+    min-height: 350px;
+    scroll-snap-type: x mandatory; /* Ensures slides snap into place */
+    overscroll-behavior-inline: contain; /* Prevents scroll chaining */
+    overflow-x: hidden;
+    scrollbar-width: none;
+}
+
+.carousel::-webkit-scrollbar {
+  display: none; /* Hide scrollbar in webkit browsers */
+}
+
+.slider {
+    display: flex;
+    width: 100%;
+    height: 100%;
+    transition: transform 300ms ease-in-out;
+}
+
+
+
