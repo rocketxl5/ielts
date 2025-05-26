@@ -1,14 +1,20 @@
 export const recursiveMerge = (langObj, dataArray) => {
-    return dataArray.map(item => {
-        const langItem = langObj[item.type] || {};
-        const mergedItem = { ...item, ...langItem };
+    if (!Array.isArray(dataArray)) return [];
 
-      // Recursively merge any shared property that is an array in `item`
+    return dataArray.map(item => {
+      const langItem = langObj?.[item.type] || {};
+      const mergedItem = { ...item, ...langItem };
+
       for (const key in item) {
-          if (Array.isArray(item[key]) && key in langItem) {
-              mergedItem[key] = recursiveMerge(langItem[key], item[key]);
-          }
-      }
+        const dataVal = item[key];
+        const langVal = langItem[key];
+
+        if (Array.isArray(dataVal) && langVal && typeof langVal === 'object' && !Array.isArray(langVal)) {
+            mergedItem[key] = recursiveMerge(langVal, dataVal);
+        } else if (dataVal && typeof dataVal === 'object' && !Array.isArray(dataVal)) {
+            mergedItem[key] = { ...dataVal, ...langVal };
+        }
+    }
 
       return mergedItem;
   });

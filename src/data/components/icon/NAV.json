@@ -4,25 +4,29 @@
       "public": {
         "signin": {
           "type": "signin",
+          "className": "light-icon",
           "url": "../signin",
-          "key": "app.icon.public.signin"
+          "titleKey": "app.icon.public.signin"
         },
         "cart": {
           "type": "cart",
+          "className": "light-icon",
           "url": "../cart",
-          "key": "app.icon.public.cart"
+          "titleKey": "app.icon.public.cart"
         }
       },
       "auth": {
         "logout": {
           "type": "logout",
+          "className": "light-icon",
           "url": "../logout",
-          "key": "app.icon.auth.logout"
+          "titleKey": "app.icon.auth.logout"
         },
         "profile": {
           "type": "profile",
+          "className": "light-icon",
           "url": "../profile",
-          "key": "app.icon.auth.profile"
+          "titleKey": "app.icon.auth.profile"
         }
       }
     }

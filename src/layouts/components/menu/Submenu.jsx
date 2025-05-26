@@ -19,7 +19,7 @@ export const Submenu = ({ index, isOpen = false, options, variant }) => {
             <NavLink
               className={styles.subLink}
               to={option.url}
-              state={{ titleKey: option.key }}
+              state={{ titleKey: option.titleKey }}
             >
               <span className="flex items-center gap-2 w-full h-full leading-none px-4">
                 <Bullet type={isActive && 'active'} />

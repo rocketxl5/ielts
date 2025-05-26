@@ -1,5 +1,5 @@
 import heroSlides from './hero/SLIDES.json'
-import coursesCards from './scroller/cards/COURSES.data.json'
+import course from './cards/COURSE.data.json'
 import socialIcons from './icon/SOCIAL.json'
 import appIcons from './icon/NAV.json'
 
@@ -8,9 +8,7 @@ const components = {
         slide: heroSlides.hero.slide
     },
     scroller: {
-        courses: {
-            cards: coursesCards.scroller.courses
-        }
+        course: course
     },
     social: {
         icon: socialIcons.social.icon,
@@ -18,12 +16,6 @@ const components = {
     app: {
         icon: appIcons.app.icon
     }
-    // app: {
-    //     icon: {
-    //         public: appIcons.app.icon.public,
-    //         auth: appIcons.app.icon.auth
-    //     }
-    // }
 }
 
 export default components

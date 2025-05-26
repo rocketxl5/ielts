@@ -1,15 +1,15 @@
 {
-  "menu": {
-    "auth": [
+  "auth": {
+    "menu": [
       {
         "type": "profile",
         "url": "/profile",
-        "key": "nav.menu.auth.profile"
+        "titleKey": "auth.menu.profile"
       },
       {
         "type": "settings",
         "url": "/settings",
-        "key": "nav.menu.auth.settings"
+        "titleKey": "auth.menu.settings"
       }
     ]
   }

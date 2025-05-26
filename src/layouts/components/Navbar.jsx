@@ -4,8 +4,9 @@ import { useTranslationContext } from '@contexts';
 
 export const Navbar = ({ auth, isMobile }) => {
   const { translate } = useTranslationContext();
-  const menu = translate(!auth ? 'nav.menu.public' : 'nav.menu.auth');
   const icon = translate(!auth ? 'app.icon.public' : 'app.icon.auth');
+  const menu = translate(!auth ? 'public.menu' : 'auth.menu');
+  console.log(menu);
 
   return (
     <div className="flex gap-8 h-full">
@@ -27,9 +28,9 @@ export const Navbar = ({ auth, isMobile }) => {
       >
         <Button.Translation />
         {/* Signin button */}
-        {!auth && <LinkIcon className={'light-icon'} icon={icon?.signin} />}
+        {!auth && <LinkIcon {...icon?.signin} />}
         {/* Cart button */}
-        <LinkIcon className={'light-icon'} icon={icon?.cart} />
+        <LinkIcon {...icon?.cart} />
         {/* Only render HamburgerBtn on mobile */}
         {isMobile && <Button.Hamburger />}
       </div>

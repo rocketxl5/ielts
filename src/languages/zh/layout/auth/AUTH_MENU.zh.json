@@ -1,0 +1,14 @@
+{
+  "auth": {
+    "menu": {
+      "profile": {
+        "label": "個人檔案",
+        "title": "個人檔案"
+      },
+      "settings": {
+        "label": "設定",
+        "title": "設定"
+      }
+    }
+  }
+}

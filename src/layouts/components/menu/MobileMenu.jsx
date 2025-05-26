@@ -17,7 +17,11 @@ export const MobileMenu = ({ options }) => {
         return (
           <ListItem key={i}>
             <div className="flex items-center justify-between w-full">
-              <NavLink className={styles.navLink} to={option.url}>
+              <NavLink
+                className={styles.navLink}
+                to={option.url}
+                state={{ titleKey: option.titleKey }}
+              >
                 {option.label}
               </NavLink>
               {option.submenu && (

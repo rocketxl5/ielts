@@ -1,13 +1,13 @@
 import appFooter from './FOOTER.json';
-import authNav from './auth/NAV.json';
-import publicNav from './public/NAV.json';
+import authMenu from './auth/AUTH_MENU.data.json';
+import publicMenu from './public/PUBLIC_MENU.data.json';
 
 const LAYOUT = {
-    nav: {
-        menu: {
-            public: publicNav.menu.public,
-            auth: authNav.menu.auth
-        }
+    public: {
+        menu: publicMenu.public.menu,
+    },
+    auth: {
+        menu: authMenu.auth.menu
     },
     footer: {
         section: appFooter.footer.section

@@ -4,31 +4,20 @@ import { useTranslationContext } from '@contexts';
 export const Home = () => {
   const { translate } = useTranslationContext();
   const slides = translate('hero.slide');
-  const courses = translate('scroller.courses.cards');
-  console.log(courses);
+  const course = translate('scroller.course');
+  // console.log(translate('scroller.course'));
+  // console.log(translate('scroller.course.cards.grammar_basics.footer.link'));
+  // console.log(course);
 
-  const { cards, title, type } = courses;
+  // const { cards, type } = course;
+  // const { type } = appData;
 
   return (
     <div className="w-full">
       {/* Load Carousel */}
       {<Carousel slideList={slides} />}
-      {<Scroller cardType={type} cardList={cards} />}
+      {<Scroller cardType={course.type} cardList={course.cards} />}
       <Page></Page>
     </div>
   );
 };
-   // ***** ALTERNATE CODE ***** //
-            // Object.keys(baseItem).forEach(key => {
-            //     const baseValue = baseItem[key];
-            //     const langValue = langItem[key];
-
-            //     if (
-            //       Array.isArray(baseValue) &&
-            //       baseValue.every(child => typeof child === 'object' && child !== null)
-            //   ) {
-            //       merged[key] = recursiveMerge(langValue, baseValue, `${path}.${key}`);
-            //   } else if (typeof baseValue === 'object' && baseValue !== null && !Array.isArray(baseValue)) {
-            //       merged[key] = deepMergeObjects(baseValue, langValue || {});
-            //   }
-            // });

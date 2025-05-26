@@ -3,18 +3,22 @@
     "icon": {
       "public": {
         "signin": {
-          "label": "Sign In"
+          "label": "Sign In",
+          "title": "Sign In"
         },
         "cart": {
-          "label": "Cart"
+          "label": "Cart",
+          "title": "Cart"
         }
       },
       "auth": {
         "profile": {
-          "label": "Profile"
+          "label": "Profile",
+          "title": "Profile"
         },
         "logout": {
-          "label": "Logout"
+          "label": "Logout",
+          "title": "Logout"
         }
       }
     }

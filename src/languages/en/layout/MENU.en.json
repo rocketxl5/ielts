@@ -1,0 +1,94 @@
+{
+  "public": {
+    "menu": {
+      "courses": {
+        "label": "Courses",
+        "title": "Courses",
+        "submenu": {
+          "grammar-basics": {
+            "label": "Grammar Basics",
+            "title": "Grammar Basics"
+          },
+          "grammar-advanced": {
+            "label": "Grammar Advanced",
+            "title": "Grammar Advanced"
+          },
+          "ielts-basics": {
+            "label": "IELTS Basics",
+            "title": "IELTS Basics"
+          },
+          "ielts-advanced": {
+            "label": "IELTS Advanced",
+            "title": "IELTS Advanced"
+          },
+          "scored-speaking": {
+            "label": "Scored Speaking",
+            "title": "Scored Speakin"
+          },
+          "scored-essay": {
+            "label": "Scored Essay",
+            "title": "Scored Essay"
+          }
+        }
+      },
+      "mocktests": {
+        "label": "Mock Tests",
+        "title": "Mock Tests",
+        "submenu": {
+          "free-trial": {
+            "label": "Free Trial",
+            "title": "Free Trial"
+          },
+          "budget-plan": {
+            "label": "Budget Plan",
+            "title": "Budget Plan"
+          },
+          "professional-plan": {
+            "label": "Professional Plan",
+            "title": "Professional Plan"
+          },
+          "executive-plan": {
+            "label": "Executive Plan",
+            "title": "Executive Plan"
+          }
+        }
+      },
+      "teachers": {
+        "label": "Teachers",
+        "title": "Teachers",
+        "steven": {
+          "label": "Steven Tessier",
+          "title": "Steven Tessier"
+        },
+        "shad": {
+          "label": "Shad Gilbert",
+          "title": "Shad Gilbert"
+        },
+        "kate": {
+          "label": "Kate Licup",
+          "title": "Kate Licup"
+        }
+      },
+      "about": {
+        "label": "About Us",
+        "title": "About Us"
+      },
+      "contact": {
+        "label": "Contact",
+        "title": "Contact"
+      }
+    }
+  },
+   "auth": {
+    "menu": {
+      "profile": {
+        "label": "Profile",
+        "title": "Profile"
+      },
+      "settings": {
+        "label": "Settings",
+        "title": "Settings"
+      }
+    }
+  }
+}

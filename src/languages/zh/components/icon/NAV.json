@@ -3,18 +3,22 @@
     "icon": {
       "public": {
         "signin": {
-          "label": "登入"
+          "label": "登入",
+          "title": "登入"
         },
         "cart": {
-          "label": "購物車"
+          "label": "購物車",
+          "title": "購物車"
         }
       },
       "auth": {
         "profile": {
-          "label": "Profile"
+          "label": "個人資料",
+          "title": "個人資料"
         },
         "logout": {
-          "label": "Logout"
+          "label": "登出",
+          "title": "登出"
         }
       }
     }

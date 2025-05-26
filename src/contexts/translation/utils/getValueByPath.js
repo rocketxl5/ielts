@@ -1,17 +1,16 @@
 export const getValueByPath = (obj, path) => {
     const keys = path.split('.');
-    // console.log(path);
 
     return keys.reduce((current, key) => {
-        // console.log(path, current);
+        console.log('Current:', current, 'Key:', key);
 
         if (!current) return undefined;
 
         if (Array.isArray(current)) {
-            // Allow array lookup only when path key matches a `type` value
             const found = current.find(
                 item => item && typeof item === 'object' && item.type === key
             );
+            // console.log('Found in array:', found);
             return found || undefined;
         }
 

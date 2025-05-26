@@ -3,67 +3,64 @@
     "section": [
       {
         "type": "nav",
-        "key": "footer.section.nav",
         "links": [
           {
             "type": "contact",
             "url": "../contact",
-            "key": "footer.section.nav.links.contact"
+            "titleKey": "footer.section.nav.links.contact"
           },
           {
             "type": "about",
             "url": "../about",
-            "key": "footer.section.nav.links.about"
+            "titleKey": "footer.section.nav.links.about"
           },
           {
             "type": "faq",
             "url": "../faq",
-            "key": "footer.section.nav.links.faq"
+            "titleKey": "footer.section.nav.links.faq"
           },
           {
             "type": "terms",
             "url": "../terms",
-            "key": "footer.section.nav.links.terms"
+            "titleKey": "footer.section.nav.links.terms"
           },
           {
             "type": "privacy",
             "url": "../privacy",
-            "key": "footer.section.nav.links.privacy"
+            "titleKey": "footer.section.nav.links.privacy"
           },
           {
             "type": "careers",
             "url": "../careers",
-            "key": "footer.section.nav.links.careers"
+            "titleKey": "footer.section.nav.links.careers"
           },
           {
             "type": "sitemap",
             "url": "../sitemap",
-            "key": "footer.section.nav.links.sitemap"
+            "titleKey": "footer.section.nav.links.sitemap"
           }
         ]
       },
       {
         "type": "contact",
-        "key": "footer.section.contact",
         "anchor": {
           "href": "info@ielts7.online"
         }
       },
       {
         "type": "social",
-        "key": "footer.section.social",
         "icons": [
           {
             "type": "facebook",
-            "key": "social.icon.facebook"
+            "titleKey": "social.icon.facebook"
           },
           {
             "type": "instagram",
-            "key": "social.icon.instagram"
+            "titleKey": "social.icon.instagram"
           },
           {
             "type": "youtube",
-            "key": "social.icon.youtube"
+            "titleKey": "social.icon.youtube"
           }
         ]
       }

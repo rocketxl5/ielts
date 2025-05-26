@@ -7,7 +7,7 @@
           "text": "The best way to be IELTS-prepared!",
           "link": {
             "label": "Try Now",
-            "title": { "label": "Free Trial" }
+            "title": "Free Trial"
           }
         },
         "image": {
@@ -21,7 +21,7 @@
           "text": "Unlimited access to online courses and exercises.",
           "link": {
             "label": "Learn More",
-            "title": { "label": "Courses" }
+            "title": "IELTS7.online Courses"
           }
         },
         "image": {
@@ -35,7 +35,7 @@
           "text": "Basic to Advanced Courses.",
           "link": {
             "label": "Sign Up",
-            "title": { "label": "Sign Up" }
+            "title": "Sign Up"
           }
         },
         "image": {

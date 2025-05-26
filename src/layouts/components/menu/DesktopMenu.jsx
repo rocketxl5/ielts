@@ -22,7 +22,7 @@ export const DesktopMenu = ({ options }) => {
                 `${styles.navLink} ${isActive ? 'active-link' : ''}`
               }
               to={option.url}
-              state={{ titleKey: option.key }}
+              state={{ titleKey: option.titleKey }}
             >
               {option.label}
             </NavLink>

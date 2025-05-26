@@ -12,11 +12,13 @@ const Course = ({ card, cardWidth, isScrollable = false }) => {
   ]
     .filter(Boolean)
     .join(' ');
+  // console.log(card);
 
   const { header, body, footer } = card;
   const { button, link } = footer;
-  const { key, label, url, variant } = link;
-  // console.log(card);
+  const { label, ...rest} = button;
+// console.log(button);
+
   
   return (
     <div
@@ -37,13 +39,8 @@ const Course = ({ card, cardWidth, isScrollable = false }) => {
           </p>
         </section>
         <footer className="flex justify-evenly gap-2">
-          <LinkBtn
-            className={variant}
-            to={url}
-            label={label}
-            state={{ titleKey: key }}
-          />
-          <Button.Base>{}</Button.Base>
+          <LinkBtn {...link} />
+          <Button.Base {...rest}>{label}</Button.Base>
         </footer>
       </div>
     </div>

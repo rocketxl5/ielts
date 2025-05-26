@@ -16,7 +16,6 @@ export const Header = () => {
     <header className="flex items-stretch w-full min-h-14 bg-slate-800">
       <div className="flex items-center w-full lg:mx-1">
         <Logo logo={image} />
-        {/* <Logo logo={image} title={translate('common.app.title')} /> */}
         <Navbar auth={auth} isMobile={isMobile} />
       </div>
     </header>

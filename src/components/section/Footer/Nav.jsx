@@ -6,13 +6,13 @@ const Nav = ({ links, title }) => {
     <section>
       <Title variant="section">{title}</Title>
       <ul className="pl-2">
-        {links.map((link) => {
-          const { key, label, url } = link;          
+        {links.map((link, i) => {
+          const { titleKey, label, url } = link;          
           return (
-            <li key={key}>
+            <li key={i}>
               <Link
                 to={url}
-                state={{ titleKey: key }}
+                state={{ titleKey: titleKey }}
                 className="inline-block py-1 w-full text-base"
               >
                 {label}
