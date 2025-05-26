@@ -2,7 +2,7 @@ export const getValueByPath = (obj, path) => {
     const keys = path.split('.');
 
     return keys.reduce((current, key) => {
-        console.log('Current:', current, 'Key:', key);
+        // console.log('Current:', current, 'Key:', key);
 
         if (!current) return undefined;
 
