@@ -1,11 +1,17 @@
-import footer from './FOOTER.json'
-import icons from './icons/index.js'
-import authMenu from './auth/MENU.json'
-import publicMenu from './public/MENU.json'
-
+import appFooter from './FOOTER.json';
+import authMenu from './auth/AUTH_MENU.data.json';
+import publicMenu from './public/PUBLIC_MENU.data.json';
 
 const LAYOUT = {
-    footer, icons, publicMenu, authMenu
-}
+    public: {
+        menu: publicMenu.public.menu,
+    },
+    auth: {
+        menu: authMenu.auth.menu
+    },
+    footer: {
+        section: appFooter.footer.section
+    }
+};
 
-export default LAYOUT
+export default LAYOUT;

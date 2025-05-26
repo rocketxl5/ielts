@@ -1,8 +1,12 @@
 import { Link } from 'react-router-dom';
+import { LinkBtn } from '../Link/LinkBtn';
 
-export const SlideCard = ({ card, link }) => {
-  const { position, text, title } = card;
-  const { caption, url, variant, state } = link;
+export const SlideCard = ({ card }) => {
+  const { position, text, title, link } = card;
+  const {key} = link;
+  // console.log(link);
+  
+  
   const positionClasses = {
     left: `
       3sm:left-1/2 3sm:-translate-x-1/2
@@ -21,8 +25,6 @@ export const SlideCard = ({ card, link }) => {
       3xl:left-1/2 3xl:-translate-x-[calc(50%-350px)]
     `,
   };
-  
-
   return (
     <div
       className={`
@@ -46,9 +48,7 @@ export const SlideCard = ({ card, link }) => {
           </header>
           <p className="mb-2 font-semibold text-sm">{text}</p>
           <div className=" flex flex-1 flex-col justify-end ml-auto">
-            <Link className={variant} to={url} state={{ title: state }}>
-              {caption}
-            </Link>
+            <LinkBtn {...link} />
           </div>
         </div>
       </div>

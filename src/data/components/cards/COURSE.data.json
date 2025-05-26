@@ -1,0 +1,124 @@
+{
+  "type": "course",
+  "cards": [
+    {
+      "type": "grammar_basics",
+      "header": {
+        "image": {
+          "src": "https://storage.ieltstaipei.com/public/images/home/product-course-grammar-beginner.png?t=4e99648"
+        }
+      },
+      "body": {},
+      "footer": {
+        "link": {
+          "className": "light-link-btn",
+          "to": "./courses/grammar-basics",
+          "titleKey": "scroller.course.cards.grammar_basics.footer.link"
+        },
+        "button": {
+          "className": "ternary-btn",
+          "product": "grammar_basics_id"
+        }
+      }
+    },
+    {
+      "type": "grammar_advanced",
+      "header": {
+        "image": {
+          "src": "https://storage.ieltstaipei.com/public/images/home/product-course-grammar-advanced.png?t=4e99648"
+        }
+      },
+      "body": {},
+      "footer": {
+        "link": {
+          "className": "light-link-btn",
+          "to": "./courses/grammar-advanced",
+          "titleKey": "scroller.course.cards.grammar_advanced.footer.link"
+        },
+        "button": {
+          "className": "ternary-btn",
+          "product": "grammar_basics_id"
+        }
+      }
+    },
+    {
+      "type": "ielts_basics",
+      "header": {
+        "image": {
+          "src": "https://storage.ieltstaipei.com/public/images/home/product-course-ielts-beginner.png?t=4e99648"
+        }
+      },
+      "body": {},
+      "footer": {
+        "link": {
+          "className": "light-link-btn",
+          "to": "./courses/grammar-advanced",
+          "titleKey": "scroller.course.cards.ielts_basics.footer.link"
+        },
+        "button": {
+          "className": "ternary-btn",
+          "product": "ielts_basics_id"
+        }
+      }
+    },
+    {
+      "type": "ielts_advanced",
+      "header": {
+        "image": {
+          "src": "https://storage.ieltstaipei.com/public/images/home/product-course-ielts-advanced.png?t=4e99648"
+        }
+      },
+      "body": {},
+      "footer": {
+        "link": {
+          "className": "light-link-btn",
+          "to": "./courses/ielts-advanced",
+          "titleKey": "scroller.course.cards.ielts_advanced.footer.link"
+        },
+        "button": {
+          "className": "ternary-btn",
+          "product": "ielts_advanced_id"
+        }
+      }
+    },
+    {
+      "type": "ielts_scored_speaking",
+      "header": {
+        "image": {
+          "src": "https://storage.ieltstaipei.com/public/images/home/products_IELTS_scored_speaking.png?t=4e99648"
+        }
+      },
+      "body": {},
+      "footer": {
+        "link": {
+          "className": "light-link-btn",
+          "to": "./courses/ielts-scored-speaking",
+          "titleKey": "scroller.course.cards.ielts_scored_speaking.footer.link"
+        },
+        "button": {
+          "className": "ternary-btn",
+          "product": "ielts_scored_speaking_id"
+        }
+      }
+    },
+    {
+      "type": "ielts_scored_essay",
+      "header": {
+        "image": {
+          "src": "https://storage.ieltstaipei.com/public/images/home/products_IELTS_scored_essay.png?t=4e99648"
+        }
+      },
+      "body": {},
+      "footer": {
+        "link": {
+          "className": "light-link-btn",
+          "to": "./courses/ielts-scored-essay"
+        },
+        "button": {
+          "className": "ternary-btn",
+          "product": "ielts_scored_essay_id"
+        }
+      }
+    }
+  ]
+}

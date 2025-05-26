@@ -1,0 +1,26 @@
+{
+  "app": {
+    "icon": {
+      "public": {
+        "signin": {
+          "label": "Sign In",
+          "title": "Sign In"
+        },
+        "cart": {
+          "label": "Cart",
+          "title": "Cart"
+        }
+      },
+      "auth": {
+        "profile": {
+          "label": "Profile",
+          "title": "Profile"
+        },
+        "logout": {
+          "label": "Logout",
+          "title": "Logout"
+        }
+      }
+    }
+  }
+}

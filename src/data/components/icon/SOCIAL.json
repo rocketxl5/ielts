@@ -1,0 +1,21 @@
+{
+  "social": {
+    "icon": [
+      {
+        "type": "facebook",
+        "href": "https://www.facebook.com",
+        "key": "icon.social.facebook"
+      },
+      {
+        "type": "instagram",
+        "href": "https://www.instagram.com",
+        "key": "icon.social.instagramn"
+      },
+      {
+        "type": "youtube",
+        "href": "https://www.youtube.com",
+        "key": "icon.social.youtube"
+      }
+    ]
+  }
+}

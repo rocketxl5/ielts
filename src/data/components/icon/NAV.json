@@ -1,0 +1,34 @@
+{
+  "app": {
+    "icon": {
+      "public": {
+        "signin": {
+          "type": "signin",
+          "className": "light-icon",
+          "url": "../signin",
+          "titleKey": "app.icon.public.signin"
+        },
+        "cart": {
+          "type": "cart",
+          "className": "light-icon",
+          "url": "../cart",
+          "titleKey": "app.icon.public.cart"
+        }
+      },
+      "auth": {
+        "logout": {
+          "type": "logout",
+          "className": "light-icon",
+          "url": "../logout",
+          "titleKey": "app.icon.auth.logout"
+        },
+        "profile": {
+          "type": "profile",
+          "className": "light-icon",
+          "url": "../profile",
+          "titleKey": "app.icon.auth.profile"
+        }
+      }
+    }
+  }
+}

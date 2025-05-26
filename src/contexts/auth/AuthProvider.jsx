@@ -2,35 +2,45 @@ import { useState, useEffect } from 'react';
 import { AuthContext } from './AuthContext';
 
 export const AuthProvider = ({ children }) => {
-  // Get the auth state from the local storage (lazy initialization)
-  const [auth, setAuth] = useState(
-    () => JSON.parse(localStorage.getItem('auth')) || null
-  );
+  const [auth, setAuth] = useState(null);
+  const [loading, setLoading] = useState(true);
 
-  const logout = () => {
-    setAuth(null);
-  };
-
-  const login = (authData) => {
-    setAuth(authData);
-  };
+  useEffect(() => {
+    const stored = localStorage.getItem('auth');
+    if (stored) {
+      setAuth(JSON.parse(stored));
+    }
+    setLoading(false);
+  }, []);
 
   useEffect(() => {
     if (auth) {
-      // Save to localStorage when auth state changes
       localStorage.setItem('auth', JSON.stringify(auth));
     } else {
-      // Remove from localStorage when auth state is null
       localStorage.removeItem('auth');
     }
-  }, [auth]); // Only re-run the effect if auth changes
+  }, [auth]);
+
+  //   const isTokenExpired = (token) => {
+  //   const [, payload] = token.split('.')
+  //   const { exp } = JSON.parse(atob(payload))
+  //   return Date.now() >= exp * 1000
+  // }
+
+  const login = (authData) => setAuth(authData);
+  const logout = () => setAuth(null);
 
   return (
     <AuthContext.Provider
       value={{
         auth,
+        user: auth?.user || null,
+        role: auth?.role || null,
+        token: auth?.token || null,
+        isAuthenticated: !!auth,
         login,
         logout,
+        loading,
       }}
     >
       {children}
