@@ -15,12 +15,12 @@ export const Scroller = ({ cardList, cardType }) => {
     marginFix,
     gapOffset,
   } = useScroller(cardList, cardType);
-  const { isDesktop, isTouch } = useViewportContext();
-  
+  const { isXLargeViewport, isTouch } = useViewportContext();
+
   return (
     <section className="relative w-full max-w-[1024px] mx-auto h-auto">
       {/* Desktop Navigation Arrows */}
-      {isDesktop && !isTouch && (
+      {isXLargeViewport && !isTouch && (
         <Arrows
           options={[
             { type: 'next', className: 'right-0' },

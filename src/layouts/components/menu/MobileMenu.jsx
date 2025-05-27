@@ -33,7 +33,7 @@ export const MobileMenu = ({ options }) => {
                 variant="mobileSubmenu"
                 options={option.submenu}
                 index={i}
-                isMobile={true}
+                isLargeViewport={true}
                 isOpen={openIndex === i}
               />
             )}
