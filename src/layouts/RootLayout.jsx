@@ -3,11 +3,11 @@ import { HideMenu, Overlay, ScrollToTop } from '@utils';
 import { useViewportContext } from '@contexts';
 
 export const RootLayout = () => {
-  const { isMobile } = useViewportContext();
+  const { isLargeViewport } = useViewportContext();
 
   return (
     <div className="min-h-screen w-full">
-      {isMobile && (
+      {isLargeViewport && (
         <>
           <HideMenu />
           <Overlay variant="menu" />

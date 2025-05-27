@@ -3,17 +3,25 @@ import { Card } from '@components';
 import { useViewportContext } from '@contexts';
 import { CardWrapper } from '@components';
 const settings = {
-  phone: {
+  small: {
     visible: 1,
-    gap: 60, // Tailwind gap-4
+    space: 0.05, // 5% of container width
   },
-  tablet: {
-    visible: 3,
-    gap: 16, // gap-6
+  compact: {
+    visible: 1,
+    space: 0.08, // 8%
   },
-  desktop: {
+  medium: {
+    visible: 2,
+    space: 0.05,
+  },
+  large: {
     visible: 3,
-    gap: 32, // gap-8
+    space: 0.03,
+  },
+  xlarge: {
+    visible: 3,
+    space: 0.04,
   },
 };
 
@@ -30,7 +38,7 @@ export const useScroller = (cardList, cardType) => {
   const [marginFix, setMarginFix] = useState(0);
   const [gapOffset, setGapOffset] = useState(0);
   const [scrollStep, setScrollStep] = useState(0);
-  const { isTouch, isPhone, isTablet, isDesktop } = useViewportContext();
+  const { isTouch, size } = useViewportContext();
 
   // Infinite looping logic and slide handling
   const slideHandler = (slide) => {
@@ -70,17 +78,12 @@ export const useScroller = (cardList, cardType) => {
   useEffect(() => {
     if (!containerRef.current) return;
 
-    let active = settings.phone; // Default fallback
+    let active = settings[size] ?? settings.small;
 
-    if (isTablet) {
-      active = settings.tablet;
-    } else if (isDesktop) {
-      active = settings.desktop;
-    }
-
-    const { gap, visible } = active;
-
+    const { space, visible } = active;
     const containerWidth = containerRef.current.clientWidth;
+
+    const gap = space * containerWidth;
     const totalGapWidth = (visible - 1) * gap;
     const newCardWidth = (containerWidth - totalGapWidth - gap) / visible;
 
@@ -89,7 +92,7 @@ export const useScroller = (cardList, cardType) => {
     setScrollStep(newCardWidth + gap);
     setMarginFix(gap / 2);
     setGapOffset(gap);
-  }, [isPhone, isTablet, isDesktop]);
+  }, [size]);
 
   useEffect;
 

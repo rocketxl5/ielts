@@ -31,7 +31,7 @@ export const DesktopMenu = ({ options }) => {
                 variant="desktopSubmenu"
                 options={option.submenu}
                 index={i}
-                isMobile={true}
+                isLargeViewport={true}
                 isOpen={openIndex === i}
               />
             )}

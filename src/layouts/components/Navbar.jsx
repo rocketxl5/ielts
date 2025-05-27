@@ -2,18 +2,20 @@ import { Button, LinkIcon } from '@components';
 import { DesktopMenu, MobileMenu } from '@layouts';
 import { useTranslationContext } from '@contexts';
 
-export const Navbar = ({ auth, isMobile }) => {
+export const Navbar = ({ auth, isLargeViewport }) => {
   const { translate } = useTranslationContext();
   const icon = translate(!auth ? 'app.icon.public' : 'app.icon.auth');
   const menu = translate(!auth ? 'public.menu' : 'auth.menu');
-  
+
   return (
     <div className="flex gap-8 h-full">
       {/* Ensure the menu expands properly on mobile */}
       <nav
-        className={isMobile ? 'absolute top-14 h-0 w-0 z-10 sm:w-1/2' : 'flex'}
+        className={
+          isLargeViewport ? 'absolute top-14 h-0 w-0 z-10 sm:w-1/2' : 'flex'
+        }
       >
-        {isMobile ? (
+        {isLargeViewport ? (
           <MobileMenu options={menu} />
         ) : (
           <DesktopMenu options={menu} />
@@ -22,7 +24,7 @@ export const Navbar = ({ auth, isMobile }) => {
       {/* Header Icons */}
       <div
         className={`grid grid-cols-[48px_48px_48px_48px] text-l justify-items-center items-center h-full ${
-          !isMobile && 'grid-cols-[56px_56px_56px]'
+          !isLargeViewport && 'grid-cols-[56px_56px_56px]'
         }`}
       >
         <Button.Translation />
@@ -31,7 +33,7 @@ export const Navbar = ({ auth, isMobile }) => {
         {/* Cart button */}
         <LinkIcon {...icon?.cart} />
         {/* Only render HamburgerBtn on mobile */}
-        {isMobile && <Button.Hamburger />}
+        {isLargeViewport && <Button.Hamburger />}
       </div>
     </div>
   );

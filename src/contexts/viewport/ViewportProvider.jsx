@@ -43,27 +43,36 @@ export const ViewportProvider = ({ children }) => {
     };
   }, [isClient]);
 
-  // Dynamic flags based on viewport width
-  const isPhone = viewportWidth <= 576;
-  const isMid = viewportWidth > 576 && viewportWidth <= 640;
-  const isTablet = viewportWidth > 640 && viewportWidth <= 1024;
-  const isMobile = viewportWidth <= 1024;
-  const isDesktop = viewportWidth > 1024;
+const size =
+  viewportWidth <= 480
+    ? 'small'
+    : viewportWidth <= 578
+    ? 'compact'
+    : viewportWidth <= 768
+    ? 'medium'
+    : viewportWidth <= 1024
+    ? 'large'
+    : 'xlarge';
 
-  return (
-    <ViewportContext.Provider
-      value={{
-        isMobile,
-        isMid,
-        isTouch,
-        isPhone,
-        isTablet,
-        isDesktop, // this will now update dynamically on resize
-        isPortrait,
-        viewportWidth,
-      }}
-    >
-      {children}
-    </ViewportContext.Provider>
-  );
+// Dynamic flags based on viewport width
+const isSmallViewport = viewportWidth <= 480;
+const isMediumViewport = viewportWidth > 578 && viewportWidth <= 640;
+const isLargeViewport = viewportWidth <= 1024;
+const isXLargeViewport = viewportWidth > 1024;
+
+return (
+  <ViewportContext.Provider
+    value={{
+      isLargeViewport,
+      isMediumViewport,
+      isTouch,
+      isSmallViewport,
+      isXLargeViewport, // this will now update dynamically on resize
+      isPortrait,
+      size,
+    }}
+  >
+    {children}
+  </ViewportContext.Provider>
+);
 };

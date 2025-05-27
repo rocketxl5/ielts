@@ -1,5 +1,6 @@
 import { recursiveMerge } from './recursiveMerge';
 import { deepMergeObjects, isObject, mergeObjects } from '@/assets/utils';
+
 export const mergeTranslations = (langData, baseData, path) => {
   if (Array.isArray(baseData)) {
     return baseData.map(baseItem => {
