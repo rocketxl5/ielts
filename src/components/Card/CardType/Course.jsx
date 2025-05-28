@@ -38,7 +38,7 @@ const Course = ({ card, cardWidth, isScrollable = false }) => {
             {body.text}
           </p>
         </section>
-        <footer className="flex justify-evenly gap-2">
+        <footer className="flex justify-evenly gap-2 px-4">
           <LinkBtn {...link} />
           <Button.Base {...rest}>{label}</Button.Base>
         </footer>

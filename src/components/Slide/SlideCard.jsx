@@ -3,10 +3,9 @@ import { LinkBtn } from '../Link/LinkBtn';
 
 export const SlideCard = ({ card }) => {
   const { position, text, title, link } = card;
-  const {key} = link;
+  const { key } = link;
   // console.log(link);
-  
-  
+
   const positionClasses = {
     left: `
       3sm:left-1/2 3sm:-translate-x-1/2
