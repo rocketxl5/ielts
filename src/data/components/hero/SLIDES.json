@@ -9,7 +9,8 @@
           "link": {
             "className": "primary-btn",
             "to": "./mocktests/free-trial",
-            "titleKey": "hero.slide.trial.card.link"
+            "titleKey": "hero.slide.trial.card.link",
+            "titleStyle": "page-title"
           }
         },
         "image": {
@@ -47,7 +48,8 @@
           "link": {
             "className": "primary-btn",
             "to": "./courses",
-            "titleKey": "hero.slide.courses.card.link"
+            "titleKey": "hero.slide.courses.card.link",
+            "titleStyle": "page-title"
           }
         },
         "image": {
@@ -85,12 +87,13 @@
           "link": {
             "className": "secondary-btn",
             "to": "./signup",
-            "titleKey": "hero.slide.signup.card.link"
+            "titleKey": "hero.slide.signup.card.link",
+            "titleStyle": "page-title"
           }
         },
         "image": {
           "src": "https://storage.ieltstaipei.com/public/images/home/IELTS_online_home_im_01.jpg",
-          "position": "center"
+          "position": "left"
         },
         "sources": [
           {

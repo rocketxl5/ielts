@@ -4,10 +4,10 @@ import { Title } from '@components';
 const Nav = ({ links, title }) => {
   return (
     <section>
-      <Title variant="section">{title}</Title>
+      <Title className="section">{title}</Title>
       <ul className="pl-2">
         {links.map((link, i) => {
-          const { titleKey, label, url } = link;          
+          const { titleKey, label, url } = link;
           return (
             <li key={i}>
               <Link

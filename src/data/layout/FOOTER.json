@@ -3,6 +3,8 @@
     "section": [
       {
         "type": "nav",
+        "titleStyle": "page-title",
+
         "links": [
           {
             "type": "contact",
@@ -43,12 +45,14 @@
       },
       {
         "type": "contact",
+        "titleStyle": "page-title",
         "anchor": {
           "href": "info@ielts7.online"
         }
       },
       {
         "type": "social",
+        "titleStyle": "page-title",
         "icons": [
           {
             "type": "facebook",

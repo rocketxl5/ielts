@@ -13,7 +13,8 @@
         "link": {
           "className": "light-link-btn",
           "to": "./courses/grammar-basics",
-          "titleKey": "scroller.course.cards.grammar_basics.footer.link"
+          "titleKey": "course.cards.grammar_basics.footer.link",
+          "titleStyle": "page-title"
         },
         "button": {
           "className": "ternary-btn",
@@ -33,7 +34,8 @@
         "link": {
           "className": "light-link-btn",
           "to": "./courses/grammar-advanced",
-          "titleKey": "scroller.course.cards.grammar_advanced.footer.link"
+          "titleKey": "course.cards.grammar_advanced.footer.link",
+          "titleStyle": "page-title"
         },
         "button": {
           "className": "ternary-btn",
@@ -53,7 +55,8 @@
         "link": {
           "className": "light-link-btn",
           "to": "./courses/grammar-advanced",
-          "titleKey": "scroller.course.cards.ielts_basics.footer.link"
+          "titleKey": "course.cards.ielts_basics.footer.link",
+          "titleStyle": "page-title"
         },
         "button": {
           "className": "ternary-btn",
@@ -73,7 +76,8 @@
         "link": {
           "className": "light-link-btn",
           "to": "./courses/ielts-advanced",
-          "titleKey": "scroller.course.cards.ielts_advanced.footer.link"
+          "titleKey": "course.cards.ielts_advanced.footer.link",
+          "titleStyle": "page-title"
         },
         "button": {
           "className": "ternary-btn",
@@ -93,7 +97,8 @@
         "link": {
           "className": "light-link-btn",
           "to": "./courses/ielts-scored-speaking",
-          "titleKey": "scroller.course.cards.ielts_scored_speaking.footer.link"
+          "titleKey": "course.cards.ielts_scored_speaking.footer.link",
+          "titleStyle": "page-title"
         },
         "button": {
           "className": "ternary-btn",
@@ -112,7 +117,9 @@
       "footer": {
         "link": {
           "className": "light-link-btn",
-          "to": "./courses/ielts-scored-essay"
+          "to": "./courses/ielts-scored-essay",
+          "titleKey": "course.cards.ielts_scored_essay.footer.link",
+          "titleStyle": "page-title"
         },
         "button": {
           "className": "ternary-btn",

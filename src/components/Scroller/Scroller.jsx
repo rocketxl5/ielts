@@ -1,24 +1,23 @@
-import { Arrows } from '../Arrows';
-import { Indicators } from '../Indicators';
-import { Overlay } from '../../utils/Overlay';
-import { useScroller } from '../../hooks/useScroller';
-import { useViewportContext } from '../../contexts/viewport/useViewportContext';
+import { Arrows, Indicators, Title } from '@components';
+import { useScroller } from '@hooks';
+import { useViewportContext } from '@contexts';
 // import styles from './Scroller.module.css';
 
-export const Scroller = ({ cardList, cardType }) => {
+export const Scroller = ({ title, type, cards }) => {
   const {
     containerRef,
     indicators,
     slideHandler,
     isTransitioning,
-    cards,
+    currentCards,
     marginFix,
     gapOffset,
-  } = useScroller(cardList, cardType);
+  } = useScroller(cards, type);
   const { isXLargeViewport, isTouch } = useViewportContext();
 
   return (
-    <section className="relative w-full max-w-[1024px] mx-auto h-auto">
+    <section className="relative w-full max-w-[1024px] h-auto mx-auto">
+      <Title className="section-title">{title}</Title>
       {/* Desktop Navigation Arrows */}
       {isXLargeViewport && !isTouch && (
         <Arrows
@@ -31,9 +30,9 @@ export const Scroller = ({ cardList, cardType }) => {
       )}
       <div className="relative max-w-full lg:max-w-[960px] mx-auto pt-4 pb-14 snap-x snap-mandatory overscroll-contain [scrollbar-width:none] overflow-x-hidden">
         {/* Indicators */}
-        {cardList && (
+        {cards && (
           <Indicators
-            count={cardList.length}
+            count={cards.length}
             disabled={isTransitioning}
             indicators={indicators}
             slideHandler={slideHandler} // Reused slideHandler
@@ -48,7 +47,7 @@ export const Scroller = ({ cardList, cardType }) => {
           }}
           ref={containerRef}
         >
-          {cards}
+          {currentCards}
         </div>
       </div>
     </section>

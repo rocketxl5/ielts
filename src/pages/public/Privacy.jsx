@@ -14,7 +14,7 @@ export const Privacy = () => {
         <div className="flex flex-col gap-8 mt-8">
           {clauses.map((clause, i) => (
             <div key={i} className="flex flex-col gap-4">
-              <Title variant="clause">{clause.title}</Title>
+              <Title className="clause">{clause.title}</Title>
               <div
                 dangerouslySetInnerHTML={{ __html: clause.paragraph }}
                 className="pl-2"

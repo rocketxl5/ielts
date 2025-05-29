@@ -9,14 +9,14 @@
 /* Import Tailwind's utility classes */
 @tailwind utilities;
 
-/* Custom styles can be added below this comment */
+
+/* Custom components layer */
 @layer components {
   /* Buttons */
   .base-btn {
     @apply flex justify-center items-center w-32 min-h-9 text-sm leading-5 font-semibold rounded transition-opacity;
   }
   .side-btn {
-    /* arrows */
     @apply absolute top-1/2 transform -translate-y-1/2 z-20 p-2;
   }
 
@@ -97,4 +97,36 @@
   .icon-2xl {
     @apply w-12 h-12 text-[3rem];
   }
+
+   /* Title */
+  .page-title {
+    @apply p-4 mb-8 text-center text-responsive-xl font-semibold;
+  }
+
+  .section-title {
+    @apply text-responsive-lg text-center py-4 mx-2 font-bold leading-none text-stone-800;
+  }
+
+  .card-title {
+    @apply text-responsive-md mt-4 text-center font-semibold;
+  }
 }
+
+/* Custom utilities layer */
+/* @layer utilities {
+  .small-title {
+    @apply text-responsive-sm;
+  }
+
+  .base-title {
+    @apply text-responsive-base;
+  }
+
+  .large-title {
+    @apply text-responsive-lg;
+  }
+
+  .xlarge-title {
+    @apply text-responsive-xl;
+  }
+} */
