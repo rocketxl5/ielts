@@ -1,0 +1,22 @@
+// {
+//   "compilerOptions": {
+//     "target": "ES2020",                 // Modern JS output
+//     "module": "ESNext",                 // For bundlers like Vite or Webpack
+//     "lib": ["DOM", "DOM.Iterable", "ESNext"],
+
+//     "jsx": "react-jsx",                 // Use the new React 17+ JSX transform
+//     "moduleResolution": "node",
+//     "allowSyntheticDefaultImports": true,
+//     "esModuleInterop": true,
+//     "strict": true,                    // Enable all strict type-checking options
+//     "forceConsistentCasingInFileNames": true,
+//     "skipLibCheck": true,              
+
+//     "noEmit": true,                    // Don't output compiled files (Vite handles this)
+//     "isolatedModules": true,           // Required for tools like Babel or Vite
+
+//     "resolveJsonModule": true          // Allows importing JSON as modules
+//   },
+//   "include": ["src/**/*"],                // Adjust if your source folder is different
+//   "exclude": ["node_modules", "dist"]
+// }
