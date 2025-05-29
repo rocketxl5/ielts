@@ -7,7 +7,7 @@ const Social = ({ title }) => {
 
   return (
     <section>
-      <Title variant="section">{title}</Title>
+      <Title className="section">{title}</Title>
       <ul className="flex gap-8 pl-2 mb-4">
         {icons.map((icon) => {
           const { key, href, text, type } = icon;

@@ -12,36 +12,37 @@ const Course = ({ card, cardWidth, isScrollable = false }) => {
   ]
     .filter(Boolean)
     .join(' ');
-  // console.log(card);
 
   const { header, body, footer } = card;
   const { button, link } = footer;
-  const { label, ...rest} = button;
-// console.log(button);
+  const { label, ...rest } = button;
 
-  
+  // console.log(link);
+
   return (
     <div
       className={wrapperClasses}
       style={isScrollable && { maxWidth: cardWidth }}
     >
-      <div className="flex flex-col h-full gap-2">
+      <div className="flex flex-col h-full">
         <header className="w-full rounded-t-2xl border-slate-100">
           <Image
             className="inline-block w-full h-auto rounded-t-2xl"
             {...header.image}
           />
         </header>
-        <section className="flex-1 flex flex-col justify-start bg-slate-50 tracking-tight leading-snug">
-          <Title variant="card">{body.title}</Title>
-          <p className="px-4 py-2 sm:text-sm text-stone-700 leading-snug">
-            {body.text}
-          </p>
-        </section>
-        <footer className="flex justify-evenly gap-2 px-4">
-          <LinkBtn {...link} />
-          <Button.Base {...rest}>{label}</Button.Base>
-        </footer>
+        <div className="flex flex-col gap-4 h-full">
+          <Title className="card-title">{body.title}</Title>
+          <section className="flex-1 bg-slate-50 tracking-tight leading-snug">
+            <p className="px-4 mx-2 text-stone-700 leading-5 text-responsive-sm">
+              {body.text}
+            </p>
+          </section>
+          <footer className="flex justify-evenly gap-2 px-4">
+            <LinkBtn {...link} />
+            <Button.Base {...rest}>{label}</Button.Base>
+          </footer>
+        </div>
       </div>
     </div>
   );

@@ -4,6 +4,7 @@
     grid-auto-columns: 100%;
     grid-auto-flow: column;
     min-height: 350px;
+    margin-bottom: 2rem;
     scroll-snap-type: x mandatory; /* Ensures slides snap into place */
     overscroll-behavior-inline: contain; /* Prevents scroll chaining */
     overflow-x: hidden;

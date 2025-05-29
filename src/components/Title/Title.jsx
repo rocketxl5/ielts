@@ -1,5 +1,3 @@
-import styles from './Title.module.css';
-
-export const Title = ({ children, variant }) => {
-  return  <h2 className={styles[variant]}>{children}</h2>
+export const Title = ({ children, className }) => {
+  return <h2 className={className}>{children}</h2>;
 };

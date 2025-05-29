@@ -8,7 +8,8 @@ export const SlideCard = ({ card }) => {
 
   const positionClasses = {
     left: `
-      3sm:left-1/2 3sm:-translate-x-1/2
+      2xsm:left-1/2 2xsm:-translate-x-1/2
+      xsm:left-1/2 xsm:-translate-x-[calc(50%+100px)]
       sm:left-1/2 sm:-translate-x-[calc(50%+90px)]
       md:left-1/2 md:-translate-x-[calc(50%+120px)]
       lg:left-1/2 lg:-translate-x-[calc(50%+225px)]
@@ -16,7 +17,8 @@ export const SlideCard = ({ card }) => {
       3xl:left-1/2 3xl:-translate-x-[calc(50%+350px)]
     `,
     right: `
-      3sm:left-1/2 3sm:-translate-x-1/2
+      2xsm:left-1/2 2xsm:-translate-x-1/2
+      xsm:left-1/2 xsm:-translate-x-[calc(50%-100px)]
       sm:left-1/2 sm:-translate-x-[calc(50%-90px)]
       md:left-1/2 md:-translate-x-[calc(50%-120px)]
       lg:left-1/2 lg:-translate-x-[calc(50%-225px)]
@@ -30,13 +32,13 @@ export const SlideCard = ({ card }) => {
       absolute 
       top-1/2 
       -translate-y-1/2 
-      3sm:top-4 
-      3sm:-translate-y-0 
+      2xsm:top-4 
+      2xsm:-translate-y-0 
       z-10 
       ${positionClasses[position]}
     `}
     >
-      <div className="relative w-[clamp(22rem,35vw,30rem)] 3sm:w-[90vw] max-w-full">
+      <div className="relative w-[clamp(22rem,35vw,30rem)] 2xsm:w-[90vw] max-w-full">
         {/* Background "glass" layer */}
         <div className="absolute inset-0 bg-slate-50 opacity-75 rounded z-0" />
 

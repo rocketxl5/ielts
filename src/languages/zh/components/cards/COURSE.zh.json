@@ -105,26 +105,26 @@
           "label": "加入購物車"
         }
       }
-    }
-  },
-  "ielts_scored_essay": {
-    "header": {
-      "title": "IELTS 評分寫作",
-      "image": {
-        "alt": "IELTS 評分寫作課程圖片"
-      }
     },
-    "body": {
-      "title": "強化你的寫作能力",
-      "text": "IELTS 寫作評分課程提供模擬測驗與專業教師一對一回饋，幫助你針對真實考試做好萬全準備。"
-    },
-    "footer": {
-      "link": {
-        "label": "了解更多 🚀",
-        "title": "IELTS 評分寫作"
+    "ielts_scored_essay": {
+      "header": {
+        "title": "IELTS 評分寫作",
+        "image": {
+          "alt": "IELTS 評分寫作課程圖片"
+        }
       },
-      "button": {
-        "label": "加入購物車"
+      "body": {
+        "title": "強化你的寫作能力",
+        "text": "IELTS 寫作評分課程提供模擬測驗與專業教師一對一回饋，幫助你針對真實考試做好萬全準備。"
+      },
+      "footer": {
+        "link": {
+          "label": "了解更多 🚀",
+          "title": "IELTS 評分寫作"
+        },
+        "button": {
+          "label": "加入購物車"
+        }
       }
     }
   }

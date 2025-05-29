@@ -15,7 +15,7 @@ export const Terms = () => {
         <div className="flex flex-col gap-8 lg:px-4">
           {clauses.map((clause, i) => (
             <div key={i} className="flex flex-col gap-4">
-              <Title variant="clause">{clause.title}</Title>
+              <Title className="clause">{clause.title}</Title>
               <div>
                 {clause.text ? (
                   <p
@@ -25,7 +25,7 @@ export const Terms = () => {
                 ) : (
                   clause.articles.map((article, j) => (
                     <div key={j} className="flex flex-col gap-4 px-4 mb-4">
-                      <Title variant="article">{article.title}</Title>
+                      <Title className="article">{article.title}</Title>
                       {article.text ? (
                         <div
                           dangerouslySetInnerHTML={{
@@ -36,7 +36,7 @@ export const Terms = () => {
                       ) : (
                         article.sections.map((section, k) => (
                           <div key={k} className="flex flex-col gap-4 mb-4">
-                            <Title variant="section">{section.title}</Title>
+                            <Title className="section">{section.title}</Title>
                             <div
                               dangerouslySetInnerHTML={{
                                 __html: section.text,
