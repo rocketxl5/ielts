@@ -13,6 +13,8 @@
 }
 
 .mobileMenu .navLink {
+  display: flex;
+  align-items: center;
   height: 3rem; /* Equivalent to h-12 */
   width: 100%;
   font-size: 1.25rem; /* Equivalent to text-xl */
@@ -37,6 +39,8 @@
   font-weight: 400; /* Equivalent to font-medium */
   border-bottom: 2px solid transparent;
 }
+
+
 
 .navLink:hover {
   border-color: #F8FAFC;
@@ -89,4 +93,5 @@ z-index: 1000; /* Equivalent to z-50 */
   text-decoration: none;
   min-height: 3rem;
 }
+
 

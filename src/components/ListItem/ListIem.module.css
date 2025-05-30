@@ -5,6 +5,10 @@ li.mobileSubmenu {
     background-color: #F8FAFC; /* Equivalent to bg-slate-50 */
 }
 
+li.mobileMenu {
+ height: 100%;
+}
+
 li.desktopSubmenu {
     display: flex;
     align-items: center;

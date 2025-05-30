@@ -4,7 +4,6 @@ import styles from './Menu.module.css';
 
 export const Submenu = ({ index, isOpen = false, options, variant }) => {
   const location = useLocation();
-
   return (
     <ul
       id={`submenu-${index}`}
@@ -23,7 +22,7 @@ export const Submenu = ({ index, isOpen = false, options, variant }) => {
             >
               <span className="flex items-center gap-2 w-full h-full leading-none px-4">
                 <Bullet type={isActive && 'active'} />
-                <span className="font-semibold text-xl">{label}</span>
+                <span className="font-medium text-xl">{label}</span>
               </span>
             </NavLink>
           </ListItem>
