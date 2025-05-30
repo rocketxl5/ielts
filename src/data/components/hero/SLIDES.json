@@ -10,7 +10,7 @@
             "className": "primary-btn",
             "to": "./mocktests/free-trial",
             "titleKey": "hero.slide.trial.card.link",
-            "titleStyle": "page-title"
+            "titleStyle": "main-title"
           }
         },
         "image": {
@@ -49,7 +49,7 @@
             "className": "primary-btn",
             "to": "./courses",
             "titleKey": "hero.slide.courses.card.link",
-            "titleStyle": "page-title"
+            "titleStyle": "main-title"
           }
         },
         "image": {
@@ -88,7 +88,7 @@
             "className": "secondary-btn",
             "to": "./signup",
             "titleKey": "hero.slide.signup.card.link",
-            "titleStyle": "page-title"
+            "titleStyle": "main-title"
           }
         },
         "image": {

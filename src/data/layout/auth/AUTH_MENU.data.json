@@ -4,12 +4,14 @@
       {
         "type": "profile",
         "url": "/profile",
-        "titleKey": "auth.menu.profile"
+        "titleKey": "auth.menu.profile",
+        "titleStyle": "main-title"
       },
       {
         "type": "settings",
         "url": "/settings",
-        "titleKey": "auth.menu.settings"
+        "titleKey": "auth.menu.settings",
+        "titleStyle": "main-title"
       }
     ]
   }

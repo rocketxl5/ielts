@@ -7,14 +7,14 @@
           "className": "light-icon",
           "url": "../signin",
           "titleKey": "app.icon.public.signin",
-          "titleStyle": "page-title"
+          "titleStyle": "main-title"
         },
         "cart": {
           "type": "cart",
           "className": "light-icon",
           "url": "../cart",
           "titleKey": "app.icon.public.cart",
-          "titleStyle": "page-title"
+          "titleStyle": "main-title"
         }
       },
       "auth": {
@@ -23,14 +23,14 @@
           "className": "light-icon",
           "url": "../logout",
           "titleKey": "app.icon.auth.logout",
-          "titleStyle": "page-title"
+          "titleStyle": "main-title"
         },
         "profile": {
           "type": "profile",
           "className": "light-icon",
           "url": "../profile",
           "titleKey": "app.icon.auth.profile",
-          "titleStyle": "page-title"
+          "titleStyle": "main-title"
         }
       }
     }

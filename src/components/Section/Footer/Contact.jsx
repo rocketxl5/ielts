@@ -5,7 +5,7 @@ const Contact = ({ title, anchor }) => {
     
   return (
     <section>
-      <Title className="section">{title}</Title>
+      <Title className="section-title__left--light">{title}</Title>
       <div className="px-2">
         <a
           href={`mailto:${href}`}

@@ -14,24 +14,25 @@ export const MobileMenu = ({ options }) => {
       }`}
     >
       {options.map((option, i) => {
+        const { label, submenu, titleKey, titleStyle, url } = option;
         return (
           <ListItem key={i}>
             <div className="flex items-center justify-between w-full">
               <NavLink
                 className={styles.navLink}
-                to={option.url}
-                state={{ titleKey: option.titleKey }}
+                to={url}
+                state={{ titleKey: titleKey, titleStyle: titleStyle }}
               >
-                {option.label}
+                {label}
               </NavLink>
-              {option.submenu && (
+              {submenu && (
                 <Button.Expand index={i} value={{ className: 'dark-icon' }} />
               )}
             </div>
-            {option.submenu && (
+            {submenu && (
               <Submenu
                 variant="mobileSubmenu"
-                options={option.submenu}
+                options={submenu}
                 index={i}
                 isLargeViewport={true}
                 isOpen={openIndex === i}

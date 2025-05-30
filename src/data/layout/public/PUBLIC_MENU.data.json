@@ -5,36 +5,43 @@
         "type": "courses",
         "url": "/courses",
         "titleKey": "public.menu.courses",
+        "titleStyle": "main-title",
         "submenu": [
           {
             "type": "grammar-basics",
             "url": "/courses/grammar-basics",
-            "titleKey": "public.menu.courses.submenu.grammar-basics"
+            "titleKey": "public.menu.courses.submenu.grammar-basics",
+            "titleStyle": "main-title"
           },
           {
             "type": "grammar-advanced",
             "url": "/courses/grammar-advanced",
-            "titleKey": "public.menu.courses.submenu.grammar-advanced"
+            "titleKey": "public.menu.courses.submenu.grammar-advanced",
+            "titleStyle": "main-title"
           },
           {
             "type": "ielts-basics",
             "url": "/courses/ielts-basics",
-            "titleKey": "public.menu.courses.submenu.ielts-basics"
+            "titleKey": "public.menu.courses.submenu.ielts-basics",
+            "titleStyle": "main-title"
           },
           {
             "type": "ielts-advanced",
             "url": "/courses/ielts-advanced",
-            "titleKey": "public.menu.courses.submenu.ielts-advanced"
+            "titleKey": "public.menu.courses.submenu.ielts-advanced",
+            "titleStyle": "main-title"
           },
           {
             "type": "scored-speaking",
             "url": "/courses/scored-speaking",
-            "titleKey": "public.menu.courses.submenu.scored-speaking"
+            "titleKey": "public.menu.courses.submenu.scored-speaking",
+            "titleStyle": "main-title"
           },
           {
             "type": "scored-essay",
             "url": "/courses/scored-essay",
-            "titleKey": "public.menu.courses.submenu.scored-essay"
+            "titleKey": "public.menu.courses.submenu.scored-essay",
+            "titleStyle": "main-title"
           }
         ]
       },
@@ -42,26 +49,31 @@
         "type": "mocktests",
         "url": "/mocktests",
         "titleKey": "public.menu.mocktests",
+        "titleStyle": "main-title",
         "submenu": [
           {
             "type": "free-trial",
             "url": "/mocktests/free-trial",
-            "titleKey": "public.menu.mocktests.submenu.free-trial"
+            "titleKey": "public.menu.mocktests.submenu.free-trial",
+            "titleStyle": "main-title"
           },
           {
             "type": "budget-plan",
             "url": "/mocktests/budget-plan",
-            "titleKey": "public.menu.mocktests.submenu.budget-plan"
+            "titleKey": "public.menu.mocktests.submenu.budget-plan",
+            "titleStyle": "main-title"
           },
           {
             "type": "professional-plan",
             "url": "/mocktests/professional-plan",
-            "titleKey": "public.menu.mocktests.submenu.professional-plan"
+            "titleKey": "public.menu.mocktests.submenu.professional-plan",
+            "titleStyle": "main-title"
           },
           {
             "type": "executive-plan",
             "url": "/mocktests/executive-plan",
-            "titleKey": "public.menu.mocktests.submenu.executive-plan"
+            "titleKey": "public.menu.mocktests.submenu.executive-plan",
+            "titleStyle": "main-title"
           }
         ]
       },
@@ -69,11 +81,13 @@
         "type": "teachers",
         "url": "/teachers",
         "titleKey": "public.menu.teachers",
+        "titleStyle": "main-title",
         "submenu": [
           {
             "type": "steven",
             "url": "/teachers/steven-tessier",
             "titleKey": "public.menu.teachers.submenu.steven",
+            "titleStyle": "main-title",
             "image": {
               "src": "https://storage-school.ieltstaipei.com/ielts-dojo/production/user/ZDaTNQdqBQWPQVUS.png?t=0f58c8a"
             }
@@ -82,6 +96,7 @@
             "type": "shad",
             "url": "/teachers/shad-gilbert",
             "titleKey": "public.menu.teachers.submenu.shad",
+            "titleStyle": "main-title",
             "image": {
               "src": "https://storage-school.ieltstaipei.com/ielts-dojo/production/user/5QXZ7HiiF7ER3rLM.png?t=0f58c8a"
             }
@@ -90,6 +105,7 @@
             "type": "kate",
             "url": "/teachers/kate-licup",
             "titleKey": "public.menu.teachers.submenu.kate",
+            "titleStyle": "main-title",
             "image": {
               "src": "https://storage-school.ieltstaipei.com/ielts-dojo/production/user/D4nrCI0kapCx2FOk.jpg?t=0f58c8a"
             }
@@ -99,12 +115,14 @@
       {
         "type": "about",
         "url": "/about",
-        "titleKey": "public.menu.about"
+        "titleKey": "public.menu.about",
+        "titleStyle": "main-title"
       },
       {
         "type": "contact",
         "url": "/contact",
-        "titleKey": "public.menu.contact"
+        "titleKey": "public.menu.contact",
+        "titleStyle": "main-title"
       }
     ]
   }

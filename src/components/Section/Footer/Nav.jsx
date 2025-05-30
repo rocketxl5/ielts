@@ -4,16 +4,16 @@ import { Title } from '@components';
 const Nav = ({ links, title }) => {
   return (
     <section>
-      <Title className="section">{title}</Title>
+      <Title className="section-title__left--light">{title}</Title>
       <ul className="pl-2">
         {links.map((link, i) => {
-          const { titleKey, label, url } = link;
+          const { label, titleKey, titleStyle, url } = link;
           return (
             <li key={i}>
               <Link
                 to={url}
-                state={{ titleKey: titleKey }}
-                className="inline-block py-1 w-full text-base"
+                state={{ titleKey: titleKey, titleStyle: titleStyle }}
+                className="inline-block py-1 w-full text-responsive-base font-semibold"
               >
                 {label}
               </Link>
