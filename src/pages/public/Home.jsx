@@ -5,7 +5,6 @@ export const Home = () => {
   const { translate } = useTranslationContext();
   const slides = translate('hero.slide');
   const course = translate('course');
-
   return (
     <div className="w-full">
       {/* Load Carousel */}
