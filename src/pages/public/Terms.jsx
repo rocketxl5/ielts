@@ -1,10 +1,10 @@
 import { Page } from '@components';
-
-// import { useTranslationContext } from '@contexts';
+import { useTranslationContext } from '@contexts';
 
 export const Terms = () => {
-  // const { translate } = useTranslationContext();
-  // const terms = translate('terms');
+  const { translate } = useTranslationContext();
+  const terms = translate('terms.page');
+  console.log(terms);
 
   // const { title, clauses } = terms;
 
@@ -15,7 +15,7 @@ export const Terms = () => {
         <div className="flex flex-col gap-8 lg:px-4">
           {clauses.map((clause, i) => (
             <div key={i} className="flex flex-col gap-4">
-              <Title className="clause">{clause.title}</Title>
+              <Title variant="clause">{clause.title}</Title>
               <div>
                 {clause.text ? (
                   <p
@@ -25,7 +25,7 @@ export const Terms = () => {
                 ) : (
                   clause.articles.map((article, j) => (
                     <div key={j} className="flex flex-col gap-4 px-4 mb-4">
-                      <Title className="article">{article.title}</Title>
+                      <Title variant="article">{article.title}</Title>
                       {article.text ? (
                         <div
                           dangerouslySetInnerHTML={{
@@ -36,7 +36,7 @@ export const Terms = () => {
                       ) : (
                         article.sections.map((section, k) => (
                           <div key={k} className="flex flex-col gap-4 mb-4">
-                            <Title className="section">{section.title}</Title>
+                            <Title variant="section">{section.title}</Title>
                             <div
                               dangerouslySetInnerHTML={{
                                 __html: section.text,
