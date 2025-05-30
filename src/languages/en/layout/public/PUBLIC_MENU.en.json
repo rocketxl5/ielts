@@ -56,17 +56,19 @@
       "teachers": {
         "label": "Teachers",
         "title": "Teachers",
-        "steven": {
-          "label": "Steven Tessier",
-          "title": "Steven Tessier"
-        },
-        "shad": {
-          "label": "Shad Gilbert",
-          "title": "Shad Gilbert"
-        },
-        "kate": {
-          "label": "Kate Licup",
-          "title": "Kate Licup"
+        "submenu": {
+          "steven": {
+            "label": "Steven Tessier",
+            "title": "Steven Tessier"
+          },
+          "shad": {
+            "label": "Shad Gilbert",
+            "title": "Shad Gilbert"
+          },
+          "kate": {
+            "label": "Kate Licup",
+            "title": "Kate Licup"
+          }
         }
       },
       "about": {
