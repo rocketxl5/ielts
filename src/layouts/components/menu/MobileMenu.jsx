@@ -23,7 +23,9 @@ export const MobileMenu = ({ options }) => {
                 to={url}
                 state={{ titleKey: titleKey, titleStyle: titleStyle }}
               >
-                {label}
+                <span className="text-xl font-semibold text-slate-900">
+                  {label}
+                </span>
               </NavLink>
               {submenu && (
                 <Button.Expand index={i} value={{ className: 'dark-icon' }} />
