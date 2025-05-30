@@ -14,7 +14,7 @@
           "className": "light-link-btn",
           "to": "./courses/grammar-basics",
           "titleKey": "course.cards.grammar_basics.footer.link",
-          "titleStyle": "page-title"
+          "titleStyle": "main-title"
         },
         "button": {
           "className": "ternary-btn",
@@ -35,7 +35,7 @@
           "className": "light-link-btn",
           "to": "./courses/grammar-advanced",
           "titleKey": "course.cards.grammar_advanced.footer.link",
-          "titleStyle": "page-title"
+          "titleStyle": "main-title"
         },
         "button": {
           "className": "ternary-btn",
@@ -56,7 +56,7 @@
           "className": "light-link-btn",
           "to": "./courses/grammar-advanced",
           "titleKey": "course.cards.ielts_basics.footer.link",
-          "titleStyle": "page-title"
+          "titleStyle": "main-title"
         },
         "button": {
           "className": "ternary-btn",
@@ -77,7 +77,7 @@
           "className": "light-link-btn",
           "to": "./courses/ielts-advanced",
           "titleKey": "course.cards.ielts_advanced.footer.link",
-          "titleStyle": "page-title"
+          "titleStyle": "main-title"
         },
         "button": {
           "className": "ternary-btn",
@@ -98,7 +98,7 @@
           "className": "light-link-btn",
           "to": "./courses/ielts-scored-speaking",
           "titleKey": "course.cards.ielts_scored_speaking.footer.link",
-          "titleStyle": "page-title"
+          "titleStyle": "main-title"
         },
         "button": {
           "className": "ternary-btn",
@@ -119,7 +119,7 @@
           "className": "light-link-btn",
           "to": "./courses/ielts-scored-essay",
           "titleKey": "course.cards.ielts_scored_essay.footer.link",
-          "titleStyle": "page-title"
+          "titleStyle": "main-title"
         },
         "button": {
           "className": "ternary-btn",

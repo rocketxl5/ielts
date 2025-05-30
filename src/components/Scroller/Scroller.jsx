@@ -17,7 +17,7 @@ export const Scroller = ({ title, type, cards }) => {
 
   return (
     <section className="relative w-full max-w-[1024px] h-auto mx-auto">
-      <Title className="section-title">{title}</Title>
+      <Title className="section-title__center--dark">{title}</Title>
       {/* Desktop Navigation Arrows */}
       {isXLargeViewport && !isTouch && (
         <Arrows
@@ -28,7 +28,7 @@ export const Scroller = ({ title, type, cards }) => {
           slideHandler={slideHandler}
         />
       )}
-      <div className="relative max-w-full lg:max-w-[960px] mx-auto pt-4 pb-14 snap-x snap-mandatory overscroll-contain [scrollbar-width:none] overflow-x-hidden">
+      <div className="relative max-w-full lg:max-w-[960px] mx-auto pb-14 snap-x snap-mandatory overscroll-contain [scrollbar-width:none] overflow-x-hidden">
         {/* Indicators */}
         {cards && (
           <Indicators

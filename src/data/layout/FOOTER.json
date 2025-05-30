@@ -3,68 +3,77 @@
     "section": [
       {
         "type": "nav",
-        "titleStyle": "page-title",
-
+        "titleStyle": "main-title",
         "links": [
           {
             "type": "contact",
             "url": "../contact",
-            "titleKey": "footer.section.nav.links.contact"
+            "titleKey": "footer.section.nav.links.contact",
+            "titleStyle": "main-title"
           },
           {
             "type": "about",
             "url": "../about",
-            "titleKey": "footer.section.nav.links.about"
+            "titleKey": "footer.section.nav.links.about",
+            "titleStyle": "main-title"
           },
           {
             "type": "faq",
             "url": "../faq",
-            "titleKey": "footer.section.nav.links.faq"
+            "titleKey": "footer.section.nav.links.faq",
+            "titleStyle": "main-title"
           },
           {
             "type": "terms",
             "url": "../terms",
-            "titleKey": "footer.section.nav.links.terms"
+            "titleKey": "footer.section.nav.links.terms",
+            "titleStyle": "main-title"
           },
           {
             "type": "privacy",
             "url": "../privacy",
-            "titleKey": "footer.section.nav.links.privacy"
+            "titleKey": "footer.section.nav.links.privacy",
+            "titleStyle": "main-title"
           },
           {
             "type": "careers",
             "url": "../careers",
-            "titleKey": "footer.section.nav.links.careers"
+            "titleKey": "footer.section.nav.links.careers",
+            "titleStyle": "main-title"
           },
           {
             "type": "sitemap",
             "url": "../sitemap",
-            "titleKey": "footer.section.nav.links.sitemap"
+            "titleKey": "footer.section.nav.links.sitemap",
+            "titleStyle": "main-title"
           }
         ]
       },
       {
         "type": "contact",
-        "titleStyle": "page-title",
+        "titleStyle": "main-title",
         "anchor": {
           "href": "info@ielts7.online"
         }
       },
       {
         "type": "social",
-        "titleStyle": "page-title",
+        "titleStyle": "main-title",
         "icons": [
           {
             "type": "facebook",
-            "titleKey": "social.icon.facebook"
+            "titleKey": "social.icon.facebook",
+            "titleStyle": "main-title"
           },
           {
             "type": "instagram",
-            "titleKey": "social.icon.instagram"
+            "titleKey": "social.icon.instagram",
+            "titleStyle": "main-title"
           },
           {
             "type": "youtube",
-            "titleKey": "social.icon.youtube"
+            "titleKey": "social.icon.youtube",
+            "titleStyle": "main-title"
           }
         ]
       }
