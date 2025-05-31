@@ -25,16 +25,16 @@ const Course = ({ card, cardWidth, isScrollable = false }) => {
       style={isScrollable && { maxWidth: cardWidth }}
     >
       <div className="flex flex-col h-full">
-        <header className="w-full rounded-t-2xl border-slate-100">
+        <header className="w-full rounded-t-2xl">
           <Image
             className="inline-block w-full h-auto rounded-t-2xl"
             {...header.image}
           />
         </header>
-        <div className="flex flex-col gap-4 h-full">
+        <div className="flex flex-col gap-1 h-full">
           <Title className="card-title">{body.title}</Title>
           <section className="flex-1 bg-slate-50 tracking-tight leading-snug">
-            <p className="px-4 mx-2 text-stone-700 leading-5 text-responsive-sm">
+            <p className="px-4 mx-2 text-stone-700 leading-5 text-responsive-xsm">
               {body.text}
             </p>
           </section>

@@ -103,20 +103,20 @@
     @apply p-4 mb-8 text-center text-responsive-xl font-semibold;
   }
 
-  .section-title {
-    @apply text-responsive-lg py-4 mx-2 mb-4 font-bold leading-none;
+  .base-title {
+    @apply py-4 mx-2 mb-4 font-bold leading-none;
+  }
+
+  .subsection-title__left--light {
+    @apply base-title text-responsive-md  text-left text-slate-100 border-b border-slate-100;
   }
 
   .section-title__center--dark {
-    @apply section-title text-center text-stone-800;
-  }
-
-  .section-title__left--light {
-    @apply section-title text-left text-slate-100 border-b border-slate-100;
+    @apply base-title text-responsive-lg text-center text-stone-800;
   }
 
   .card-title {
-    @apply text-responsive-md mt-4 text-center font-semibold;
+    @apply text-responsive-sm mt-4 text-center font-semibold;
   }
 }
 
