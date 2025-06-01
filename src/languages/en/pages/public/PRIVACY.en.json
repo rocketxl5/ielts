@@ -1,0 +1,77 @@
+{
+  "page": {
+    "title": "Privacy Policy",
+    "clauses": {
+      "privacy_policy": {
+        "title": "Privacy Policy",
+        "paragraph": "<p class=\"mb-2\">Thank you for choosing IELTS7 Online (\"we\" or \"our\"). Protecting your privacy is crucial to us. This policy outlines how we collect, process, and manage your information and how you can control it.</p>"
+      },
+      "policy_agreement": {
+        "title": "Agreement to Privacy Policy",
+        "paragraph": "<p class=\"mb-2\">By continuing to use this website, you indicate that you have accepted the practices described in this privacy statement and agree to the collection, processing, and use of your personal information by us as outlined herein.</p>"
+      },
+      "personal_data_collection": {
+        "title": "Personal Data We Collect",
+        "paragraph": "<p class=\"mb-2\">We collect the following types of personal data:</p>",
+        "enumeration": {
+          "item_1": {
+            "list": {
+              "personal_identification": {
+                "text": "<p><span class=\"font-semibold\">&bull; Personal identification :</span> name, address, email, phone, social accounts.</p>"
+              },
+              "personal_details": {
+                "text": "<p><span class=\"font-semibold\">&bull; Personal details :</span> birthdate, gender, birthplace.</p>"
+              },
+              "financial_data": {
+                "text": "<p><span class=\"font-semibold\">&bull; Financial data :</span> credit/debit card details, bank account information.</p>"
+              },
+              "financial_transactions": {
+                "text": "<p><span class=\"font-semibold\">&bull; Financial transactions :</span> payment records, methods.</p>"
+              },
+              "security_details": {
+                "text": "<p><span class=\"font-semibold\">&bull; Security details :</span> passwords.</p>"
+              },
+              "computer_data": {
+                "text": "<p><span class=\"font-semibold\">&bull; Computer/mobile data :</span> hardware/software specs, IP addresses, cookies, device location.</p>"
+              },
+              "unclassified_data": {
+                "text": "<p><span class=\"font-semibold\">&bull; Unclassified data :</span> course inquiries, notes, reports, etc., as per requested information.</p>"
+              },
+              "puchase_courses": {
+                "text": "<p><span class=\"font-semibold\">&bull; When you purchase courses :</span> financial data is collected via our payment partner.</p>"
+              }
+            }
+          }
+        }
+      },
+      "use_and_processing": {
+        "title": "Use and Processing",
+        "paragraph": "<p class=\"mb-2\">We use collected data for services, site maintenance, product enhancement, tech support, and cybersecurity. Your data aids in course management (e.g., watching videos, submitting assignments).</p>"
+      },
+      "data_sharing": {
+        "title": "Personal Data Sharing",
+        "paragraph": "<p class=\"mb-2\">We won't share your data without consent, except as legally required or to protect users. Third-party cooperation follows their privacy terms.</p><p class=\"mb-2\">During mergers or acquisitions, your data might be transferred, with notice and adherence to the new entity's privacy terms.</p>"
+      },
+      "information_sharing": {
+        "title": "Information Sharing",
+        "paragraph": "<p class=\"mb-2\">Data is processed where the site operates. Publicly shared content is accessible to all. When using course features, you agree that related content may be viewed by unspecified third parties.</p>"
+      },
+      "statement_updates": {
+        "title": "Privacy Statement Updates",
+        "paragraph": "<p class=\"mb-2\">The statement may change, effective upon posting. Regularly check for updates. By continuing to use the website, you indicate acceptance of the revised terms.</p>"
+      },
+      "rights_personal_data": {
+        "title": "Rights Regarding Personal Data",
+        "paragraph": "<p class=\"mb-2\">As per Personal Data Protection Act Article 3, you have rights to access, copy, correct, delete, or cease data collection / processing / use.</p><p class=\"mb-2\">Email us at <a class=\"font-semibold text-slate-800\" href=\"mailto:contactus@ielts7.online\">contactus@ielts7.online</a> to exercise these rights.You can update your information and password anytime for improved services.Your data remains during service or until requested deletion.</p>"
+      },
+      "third_party_links": {
+        "title": "Third-Party Links",
+        "paragraph": "<p class=\"mb-2\">External links subject you to their privacy terms. Read before use. We're not liable for third-party data practices.</p>"
+      },
+      "contact_us": {
+        "title": "Contact Us",
+        "paragraph": "<p class=\"mb-2\">Email us at <a class=\"font-semibold text-slate-800\" href=\"mailto:contactus@ielts7.online\">contactus@ielts7.online</a> for any queries about this policy.</p>"
+      }
+    }
+  }
+}
