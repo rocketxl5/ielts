@@ -1,89 +1,109 @@
-import { Page } from '@components';
+import { Page, Title } from '@components';
 import { useTranslationContext } from '@contexts';
 
 export const Terms = () => {
   const { translate } = useTranslationContext();
   const terms = translate('terms.page');
-  console.log(terms);
-
-  // const { title, clauses } = terms;
+  const { clauses } = terms;
 
   return (
     <Page>
-      {/* <div className="text-sm">
-
+      <div className="text-sm">
         <div className="flex flex-col gap-8 lg:px-4">
-          {clauses.map((clause, i) => (
-            <div key={i} className="flex flex-col gap-4">
-              <Title variant="clause">{clause.title}</Title>
-              <div>
-                {clause.text ? (
+          {clauses.map((clause, i) => {
+            const { articles = null, paragraph, title } = clause;
+            // console.log(paragraph);
+            return (
+              <div key={i} className="flex flex-col gap-4">
+                <Title as="h2" className="section-title__center--dark">
+                  {title}
+                </Title>
+                <div>
                   <p
-                    dangerouslySetInnerHTML={{ __html: clause.text }}
+                    dangerouslySetInnerHTML={{ __html: paragraph }}
                     className="pl-2"
                   />
-                ) : (
-                  clause.articles.map((article, j) => (
-                    <div key={j} className="flex flex-col gap-4 px-4 mb-4">
-                      <Title variant="article">{article.title}</Title>
-                      {article.text ? (
-                        <div
-                          dangerouslySetInnerHTML={{
-                            __html: article.text,
-                          }}
-                          className="px-2"
-                        />
-                      ) : (
-                        article.sections.map((section, k) => (
-                          <div key={k} className="flex flex-col gap-4 mb-4">
-                            <Title variant="section">{section.title}</Title>
-                            <div
-                              dangerouslySetInnerHTML={{
-                                __html: section.text,
-                              }}
-                              className="px-2"
+                  {articles &&
+                    articles.map((article, j) => {
+                      const { paragraph, sections, title } = article;
+                      // console.log(article);
+                      return (
+                        <article key={j}>
+                          <Title as="h3" className="article-title__left--dark">
+                            {title}
+                          </Title>
+                          <div>
+                            <p
+                              dangerouslySetInnerHTML={{ __html: paragraph }}
+                              className="pl-2"
                             />
-
-                            {section.subsection &&
-                              section.subsection.map((item, l) => (
-                                <div key={l} className="flex flex-col gap-2">
-                                  <div
-                                    dangerouslySetInnerHTML={{
-                                      __html: item.title,
-                                    }}
-                                  />
-                                  <ul>
-                                    {item.list.map((item, m) => (
-                                      <li
-                                        key={m}
-                                        dangerouslySetInnerHTML={{
-                                          __html: item,
-                                        }}
-                                        className="pl-4"
-                                      />
-                                    ))}
-                                  </ul>
-                                  {item.text && (
-                                    <div
-                                      dangerouslySetInnerHTML={{
-                                        __html: item.text,
-                                      }}
-                                      className="px-2 mt-4"
-                                    />
-                                  )}
-                                </div>
-                              ))}
                           </div>
-                        ))
-                      )}
-                    </div>
-                  ))
-                )}
+                          {sections &&
+                            sections.map((section, k) => {
+                              // console.log(section);
+                              const { paragraph, enumeration, title } = section;
+                              return (
+                                <section key={k}>
+                                  <Title
+                                    as="h4"
+                                    className="detail-title__left--dark"
+                                  >
+                                    {title}
+                                  </Title>
+                                  <div>
+                                    <p
+                                      dangerouslySetInnerHTML={{
+                                        __html: paragraph,
+                                      }}
+                                      className="pl-2"
+                                    />
+                                  </div>
+                                  {enumeration &&
+                                    enumeration.map((item, l) => {
+                                      const { list, paragraph, title } = item;
+                                      // console.log(paragraph);
+                                      return (
+                                        <div key={l}>
+                                          {title && (
+                                            <Title
+                                              as="h5"
+                                              className="detail-title__left--dark"
+                                            >
+                                              {title}
+                                            </Title>
+                                          )}
+                                          <div className="pl-4 pb-4">
+                                            {list.map((item, m) => {
+                                              return (
+                                                <p
+                                                  key={m}
+                                                  dangerouslySetInnerHTML={{
+                                                    __html: item.text,
+                                                  }}
+                                                />
+                                              );
+                                            })}
+                                          </div>
+                                          <p
+                                            dangerouslySetInnerHTML={{
+                                              __html: paragraph,
+                                            }}
+                                          />
+                                        </div>
+                                      );
+                                    })}
+                                </section>
+                              );
+                            })}
+                        </article>
+                      );
+                    })}
+                </div>
               </div>
-            </div>
-          ))}
+            );
+          })}
         </div>
-      </div> */}
+      </div>
     </Page>
   );
 };

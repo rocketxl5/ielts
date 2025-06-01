@@ -73,34 +73,52 @@
               "section_1": {
                 "title": "Section 1:",
                 "paragraph": "<p class=\"mb-2\">To create a good experience for using this service, your computer or mobile phone should meet the basic specifications and requirements of hardware and software listed on the course page and in the table below. If your device temporarily does not meet the aforementioned basic specifications and requirements, you understand that it may result in the inability to use this service or affect the quality of this service:</p>",
-                "subsection": {
+                "enumeration": {
                   "computer_os": {
                     "title": "(a) Computer Operating System:",
                     "list": {
-                      "windows": "<span class=\"font-semibold\">&bull; Windows 10",
-                      "mac": "<span class=\"font-semibold\">&bull; Mac OS 10.13"
+                      "windows": {
+                        "text": "<p>&bull; Windows 10</span>"
+                      },
+                      "mac": {
+                        "text": "<p>&bull; Mac OS 10.13</span>"
+                      }
                     }
                   },
                   "mobile_os": {
                     "title": "(b) Mobile Phone Operating System:",
                     "list": {
-                      "ios": "<span class=\"font-semibold\">&bull; iOS 12",
-                      "android": "<span class=\"font-semibold\">&bull; Android 7"
+                      "ios": {
+                        "text": "<p>&bull; iOS 12</p>"
+                      },
+                      "android": {
+                        "text": "<p>&bull; Android 7</p>"
+                      }
                     }
                   },
                   "browser": {
                     "title": "(c) Web Browser:",
                     "list": {
-                      "chrome": "<span class=\"font-semibold\">&bull; Chrome 75",
-                      "firefox": "<span class=\"font-semibold\">&bull; Firefox 68",
-                      "edge": "<span class=\"font-semibold\">&bull; Edge 100"
+                      "chrome": {
+                        "text": "<p>&bull; Chrome 75</p>"
+                      },
+                      "firefox": {
+                        "text": "<p>&bull; Firefox 68</p>"
+                      },
+                      "edge": {
+                        "text": "<p>&bull; Edge 100</p>"
+                      }
                     }
                   },
                   "netword_speed": {
                     "title": "(d) Network Speed:",
                     "list": {
-                      "fiber": "<span class=\"font-semibold\">&bull; Fiber Network 2M",
-                      "4g": "<span class=\"font-semibold\">&bull; Mobile Network 4G"
+                      "fiber": {
+                        "text": "<p>&bull; Fiber Network 2M</p>"
+                      },
+                      "4g": {
+                        "text": "<p>&bull; Mobile Network 4G</p>"
+                      }
                     }
                   }
                 }
@@ -132,21 +150,43 @@
               },
               "section_4": {
                 "title": "Section 4",
-                "paragraph": "<p class=\"mb-2\">If a member, who has entered into a service contract with the Company, violates the above situations, the Company may terminate the service contract if the violation is serious or if, after being notified by the Company, the member fails to improve the situation despite the severity. The Company may also request the member to pay a penalty of twenty percent of the total service fee corresponding to the unused service proportion. The service fee, in the case of paid course purchases, is based on the amount stated in the service contract. If the member has paid the service fee and there is a remaining amount after deducting the used service fee and penalty, the Company will refund the remaining service fee. In the case of free course and service usage, the original selling price of the free course and service will be used.</p>",
+                "paragraph": "<p class=\"mb-2\">The following actions are prohibited on the Company's website and online services. If a member engages in any of the situations listed below, the Company may suspend services, close account usage permissions, and, if the Company incurs damages, request the member to bear the responsibility for compensation:</p>",
                 "enumeration": {
-                  "list": {
-                    "_a": "(a) Intrusion or damage to the internal systems or equipment and facilities of the Company's website, planting viruses, trojans, or other malicious programs with infective and destructive properties, paralyzing systems, or engaging in other behaviors that affect the operation of the Company's systems or the provision of services.",
-                    "_b": "(b) Transmitting illegal software, unauthorized works, or other software with destructive or adverse effects on the rights of others through file transfer software.",
-                    "_c": "(c) Engaging in behaviors using the online video system that involves exposure, obscenity, sexual innuendo, or other indecent acts or acts that may affect the services provided by the Company.",
-                    "_d": "(d) Harassing, verbally abusing, attacking, disrupting service order, or engaging in other unwelcome behaviors towards language consultants, lecturers, responsible persons, employees, or other members through the online system.",
-                    "_e": "(e) Engaging in actions that damage the reputation of the Company or its affiliated partners or harm the reputation of the Company's executives, directors, employees, or other members.",
-                    "_f": "(f) Engaging in sales, profit-making activities, political lobbying, religious promotion, or other activities unrelated to course content during classes or service system usage.",
-                    "_g": "(g) Collecting, querying, or requesting personal information, contact information (such as email addresses, Skype accounts, Facebook accounts, Line accounts, WeChat accounts, etc.), making friends, and financial status of employees, teaching consultants, or other members through the Company's website and system platform.",
-                    "_h": "(h) Interacting privately with employees, teaching consultants, and other members for purposes other than learning services.",
-                    "_i": "(i) Renting, lending, or reselling the Company's membership or service items, usage sessions, etc., through public bidding, auctions, or other means.",
-                    "_j": "(j) Engaging in other inappropriate or unlawful behaviors that violate public order and morals."
-                  },
-                  "paragraph": "<p class=\"mb-2\">If a member, who has entered into a service contract with the Company, violates the above situations, the Company may terminate the service contract if the violation is serious or if, after being notified by the Company, the member fails to improve the situation despite the severity. The Company may also request the member to pay a penalty of twenty percent of the total service fee corresponding to the unused service proportion. The service fee, in the case of paid course purchases, is based on the amount stated in the service contract. If the member has paid the service fee and there is a remaining amount after deducting the used service fee and penalty, the Company will refund the remaining service fee. In the case of free course and service usage, the original selling price of the free course and service will be used.</p>"
+                  "item_1": {
+                    "list": {
+                      "_a": {
+                        "text": "<p><span class=\"font-semibold\">(a)</span> Intrusion or damage to the internal systems or equipment and facilities of the Company's website, planting viruses, trojans, or other malicious programs with infective and destructive properties, paralyzing systems, or engaging in other behaviors that affect the operation of the Company's systems or the provision of services.</p>"
+                      },
+                      "_b": {
+                        "text": "<p><span class=\"font-semibold\">(b)</span> Transmitting illegal software, unauthorized works, or other software with destructive or adverse effects on the rights of others through file transfer software.</p>"
+                      },
+                      "_c": {
+                        "text": "<p><span class=\"font-semibold\">(c)</span> Engaging in behaviors using the online video system that involves exposure, obscenity, sexual innuendo, or other indecent acts or acts that may affect the services provided by the Company.</p>"
+                      },
+                      "_d": {
+                        "text": "<p><span class=\"font-semibold\">(d)</span> Harassing, verbally abusing, attacking, disrupting service order, or engaging in other unwelcome behaviors towards language consultants, lecturers, responsible persons, employees, or other members through the online system.</p>"
+                      },
+                      "_e": {
+                        "text": "<p><span class=\"font-semibold\">(e)</span> Engaging in actions that damage the reputation of the Company or its affiliated partners or harm the reputation of the Company's executives, directors, employees, or other members.</p>"
+                      },
+                      "_f": {
+                        "text": "<p><span class=\"font-semibold\">(f)</span> Engaging in sales, profit-making activities, political lobbying, religious promotion, or other activities unrelated to course content during classes or service system usage.</p>"
+                      },
+                      "_g": {
+                        "text": "<p><span class=\"font-semibold\">(g)</span> Collecting, querying, or requesting personal information, contact information (such as email addresses, Skype accounts, Facebook accounts, Line accounts, WeChat accounts, etc.), making friends, and financial status of employees, teaching consultants, or other members through the Company's website and system platform.</p>"
+                      },
+                      "_h": {
+                        "text": "<p><span class=\"font-semibold\">(h)</span> Interacting privately with employees, teaching consultants, and other members for purposes other than learning services.</p>"
+                      },
+                      "_i": {
+                        "text": "<p><span class=\"font-semibold\">(i)</span> Renting, lending, or reselling the Company's membership or service items, usage sessions, etc., through public bidding, auctions, or other means.</p>"
+                      },
+                      "_j": {
+                        "text": "<p><span class=\"font-semibold\">(j)</span> Engaging in other inappropriate or unlawful behaviors that violate public order and morals.</p>"
+                      }
+                    },
+                    "paragraph": "<p class=\"mb-2\">If a member, who has entered into a service contract with the Company, violates the above situations, the Company may terminate the service contract if the violation is serious or if, after being notified by the Company, the member fails to improve the situation despite the severity. The Company may also request the member to pay a penalty of twenty percent of the total service fee corresponding to the unused service proportion. The service fee, in the case of paid course purchases, is based on the amount stated in the service contract. If the member has paid the service fee and there is a remaining amount after deducting the used service fee and penalty, the Company will refund the remaining service fee. In the case of free course and service usage, the original selling price of the free course and service will be used.</p>"
+                  }
                 }
               },
               "section_5": {

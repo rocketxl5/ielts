@@ -17,7 +17,9 @@ export const Scroller = ({ title, type, cards }) => {
 
   return (
     <section className="relative w-full max-w-[1024px] h-auto mx-auto">
-      <Title className="section-title__center--dark">{title}</Title>
+      <Title as="h2" className="section-title__center--dark">
+        {title}
+      </Title>
       {/* Desktop Navigation Arrows */}
       {isXLargeViewport && !isTouch && (
         <Arrows

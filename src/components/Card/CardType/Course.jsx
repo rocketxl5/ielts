@@ -31,8 +31,10 @@ const Course = ({ card, cardWidth, isScrollable = false }) => {
             {...header.image}
           />
         </header>
-        <div className="flex flex-col gap-1 h-full">
-          <Title className="card-title">{body.title}</Title>
+        <div className="flex flex-col gap-2 h-full">
+          <Title as="h3" className="card-title">
+            {body.title}
+          </Title>
           <section className="flex-1 bg-slate-50 tracking-tight leading-snug">
             <p className="px-4 mx-2 text-stone-700 leading-5 text-responsive-xsm">
               {body.text}

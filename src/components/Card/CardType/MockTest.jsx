@@ -27,7 +27,9 @@ export const MockTest = ({ card, cardWidth, isScrollable = false }) => {
           />
         </header>
         <section className="flex-1 flex flex-col justify-start bg-slate-50 tracking-tight leading-snug">
-          <Title className="card">{body.title}</Title>
+          <Title as="h3" className="card">
+            {body.title}
+          </Title>
           <p className="px-4 py-2 sm:text-sm text-stone-700 leading-snug">
             {body.text}
           </p>

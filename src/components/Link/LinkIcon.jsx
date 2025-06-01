@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { Icon, Title } from '@components';
+import { Icon } from '@components';
 
 export const LinkIcon = (props) => {
   const { className, titleKey, titleStyle, type, url } = props;

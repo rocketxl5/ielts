@@ -4,7 +4,9 @@ import { Title } from '@components';
 const Nav = ({ links, title }) => {
   return (
     <section>
-      <Title className="subsection-title__left--light">{title}</Title>
+      <Title as="h2" className="article-title__left--light">
+        {title}
+      </Title>
       <ul className="pl-2">
         {links.map((link, i) => {
           const { label, titleKey, titleStyle, url } = link;
