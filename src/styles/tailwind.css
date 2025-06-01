@@ -12,9 +12,18 @@
 /* Custom components layer */
 @layer components {
   /* Buttons */
-  .base-btn {
-    @apply flex justify-center items-center w-32 min-h-9 text-sm leading-5 font-semibold rounded transition-opacity;
+  .base-btn__style {
+    @apply flex justify-center items-center text-sm leading-5 font-semibold rounded transition-opacity;
   }
+
+  .base-btn {
+    @apply base-btn__style min-w-32 min-h-9;
+  }
+
+  .large-btn {
+    @apply base-btn__style w-full min-h-9;
+  }
+
   .side-btn {
     @apply absolute top-1/2 transform -translate-y-1/2 z-20 p-2;
   }

@@ -58,5 +58,17 @@ export default {
       }
     },
   },
-  plugins: [],
+  plugins: [
+    function ({ addUtilities }) {
+      addUtilities({
+        '.scrollbar-hidden': {
+          'scrollbar-width': 'none',         // Firefox
+          '-ms-overflow-style': 'none',      // Internet Explorer 10+
+        },
+        '.scrollbar-hidden::-webkit-scrollbar': {
+          display: 'none',                   // WebKit (Chrome, Safari)
+        },
+      })
+    },
+  ],
 }

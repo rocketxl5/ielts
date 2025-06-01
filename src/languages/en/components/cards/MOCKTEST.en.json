@@ -1,0 +1,83 @@
+{
+  "title": "ITELTS Mocktests",
+  "cards": {
+    "free_trial": {
+      "header": {
+        "image": {
+          "alt": "Man watching laptop with headphones"
+        }
+      },
+      "body": {
+        "title": "MockTest Free Trial",
+        "text": ""
+      },
+      "footer": {
+        "link": {
+          "label": "Try Now 🚀",
+          "title": "Mocktest Free Trial"
+        },
+        "button": {}
+      }
+    },
+    "budget_plan": {
+      "header": {
+        "image": {
+          "alt": "Man watching laptop with headphones"
+        }
+      },
+      "body": {
+        "title": "Mocktest Buget Plan",
+        "text": ""
+      },
+      "footer": {
+        "link": {
+          "label": "Learn More 🚀",
+          "title": "Mocktest Buget Plan"
+        },
+        "button": {
+          "label": "Add to Cart"
+        }
+      }
+    },
+    "professional_plan": {
+      "header": {
+        "image": {
+          "alt": "Two young women watching computer screen"
+        }
+      },
+      "body": {
+        "title": "Mocktest Professional Plan",
+        "text": ""
+      },
+      "footer": {
+        "link": {
+          "label": "Learn More 🚀",
+          "title": "Mocktest Professional Plan"
+        },
+        "button": {
+          "label": "Add to Cart"
+        }
+      }
+    },
+    "executive_plan": {
+      "header": {
+        "image": {
+          "alt": "Man sitting at a table wathicng his phone"
+        }
+      },
+      "body": {
+        "title": "Mocktest Executive Plan",
+        "text": ""
+      },
+      "footer": {
+        "link": {
+          "label": "Learn More 🚀",
+          "title": "Mocktest Executive Plan"
+        },
+        "button": {
+          "label": "Add to Cart"
+        }
+      }
+    }
+  }
+}

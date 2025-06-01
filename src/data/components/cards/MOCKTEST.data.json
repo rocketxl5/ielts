@@ -1,0 +1,86 @@
+{
+  "type": "mocktest",
+  "cards": [
+    {
+      "type": "free_trial",
+      "header": {
+        "image": {
+          "src": "https://images.unsplash.com/photo-1513258496099-48168024aec0?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+        }
+      },
+      "body": {},
+      "footer": {
+          "link": {
+          "className": "primary-btn",
+          "to": "/mocktests/free-trial",
+          "titleKey": "mocktest.cards.free_trial.footer.link",
+          "titleStyle": "main-title"
+        },
+        "button": {}
+      }
+    },
+    {
+      "type": "budget_plan",
+      "header": {
+        "image": {
+          "src": "https://images.unsplash.com/photo-1513258496099-48168024aec0?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+        }
+      },
+      "body": {},
+      "footer": {
+        "link": {
+          "className": "light-link-btn",
+          "to": "/mocktests/budget-plan",
+          "titleKey": "mocktest.cards.budget_plan.footer.link",
+          "titleStyle": "main-title"
+        },
+        "button": {
+          "className": "ternary-btn",
+          "product": "budget_plan_id"
+        }
+      }
+    },
+    {
+      "type": "professional_plan",
+      "header": {
+        "image": {
+        "src": "https://images.unsplash.com/photo-1565598621680-94ac0c22b148?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+        }
+      },
+      "body": {},
+      "footer": {
+        "link": {
+          "className": "light-link-btn",
+          "to": "/mocktests/professional-plan",
+          "titleKey": "mocktest.cards.professional_plan.footer.link",
+          "titleStyle": "main-title"
+        },
+        "button": {
+          "className": "ternary-btn",
+          "product": "professional_plan_id"
+        }
+      }
+    },
+    {
+      "type": "executive_plan",
+      "header": {
+        "image": {
+          "src": "https://images.unsplash.com/photo-1579389082289-3d6922d506c4?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+        }
+      },
+      "body": {},
+      "footer": {
+        "link": {
+          "className": "light-link-btn",
+          "to": "/mocktests/executive-plan",
+          "titleKey": "mocktest.cards.executive_plan.footer.link",
+          "titleStyle": "main-title"
+        },
+         "button": {
+          "className": "ternary-btn",
+          "product": "executive_plan_id"
+        }
+      }
+    }
+  ]
+}

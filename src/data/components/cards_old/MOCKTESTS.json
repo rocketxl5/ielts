@@ -1,56 +1,59 @@
-[
-  {
-    "type": "mocktest",
-    "header": {
-      "image": {
-        "src": "https://images.unsplash.com/photo-1513258496099-48168024aec0?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
-        "alt": "Man watching laptop with headphones"
-      }
-    },
-    "body": {},
-    "footer": {
-      "link": {
-        "url": "/mocktests/basic-plan"
+{
+  "type": "course",
+  "cards": [
+    {
+      "type": "mocktest",
+      "header": {
+        "image": {
+          "src": "https://images.unsplash.com/photo-1513258496099-48168024aec0?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+          "alt": "Man watching laptop with headphones"
+        }
       },
-      "cta": {
-        "type": "add_to_cart",
-        "variant": "ternary-btn",
-        "product": "basic_plan_id"
+      "body": {},
+      "footer": {
+        "link": {
+          "url": "/mocktests/basic-plan"
+        },
+        "cta": {
+          "type": "add_to_cart",
+          "variant": "ternary-btn",
+          "product": "basic_plan_id"
+        }
+      }
+    },
+    {
+      "type": "mocktest",
+      "header": {
+        "image": {
+          "src": "https://images.unsplash.com/photo-1565598621680-94ac0c22b148?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+          "alt": "Two young women watching computer screen"
+        }
+      },
+      "body": {
+        "icons": ["registered", "many", "results", "comprehension"]
+      },
+      "footer": {
+        "signup": {
+          "url": "/signup"
+        }
+      }
+    },
+    {
+      "type": "mocktest",
+      "header": {
+        "image": {
+          "src": "https://images.unsplash.com/photo-1579389082289-3d6922d506c4?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
+          "alt": "Man sitting at a table wathicng his phone"
+        }
+      },
+      "body": {
+        "icons": ["premium", "many", "score", "score"]
+      },
+      "footer": {
+        "signup": {
+          "url": "/signup"
+        }
       }
     }
-  },
-  {
-    "type": "mocktest",
-    "header": {
-      "image": {
-        "src": "https://images.unsplash.com/photo-1565598621680-94ac0c22b148?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
-        "alt": "Two young women watching computer screen"
-      }
-    },
-    "body": {
-      "icons": ["registered", "many", "results", "comprehension"]
-    },
-    "footer": {
-      "signup": {
-        "url": "/signup"
-      }
-    }
-  },
-  {
-    "type": "mocktest",
-    "header": {
-      "image": {
-        "src": "https://images.unsplash.com/photo-1579389082289-3d6922d506c4?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D",
-        "alt": "Man sitting at a table wathicng his phone"
-      }
-    },
-    "body": {
-      "icons": ["premium", "many", "score", "score"]
-    },
-    "footer": {
-      "signup": {
-        "url": "/signup"
-      }
-    }
-  }
-]
+  ]
+}
