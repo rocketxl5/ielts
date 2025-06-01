@@ -49,9 +49,10 @@ export default {
         '3xl': '1281px',
       },
       fontSize: {
-        'responsive-sm': 'clamp(0.8rem, 1vw, 1rem)', // e.g. small body
-        'responsive-md': 'clamp(0.975rem, 1.5vw, 1rem)', // e.g. small body
+        'responsive-xsm': 'clamp(0.8rem, 1vw, 1rem)', // e.g. small body
+        'responsive-sm': 'clamp(0.975rem, 1.5vw, 1rem)', // e.g. small body
         'responsive-base': 'clamp(1rem, 2vw, 1.25rem)',
+        'responsive-md': 'clamp(1.5rem, 3vw, 1.5rem)', // e.g. small body
         'responsive-lg': 'clamp(1.5rem, 3vw, 2rem)', // e.g. section headings
         'responsive-xl': 'clamp(1.5rem, 4vw, 3rem)', // e.g. page title
       }

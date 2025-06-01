@@ -1,35 +1,23 @@
-import about from './ABOUT.json'
-import careers from './CAREERS.json'
-import cart from './CART.json'
-import contact from './CONTACT.json'
-import courses from './COURSES.json'
-import faq from './FAQ.json'
-import home from './HOME.json'
-import mocktests from './MOCKTESTS.json'
-import notfound from './NOTFOUND.json'
-import privacy from './PRIVACY.json'
-import signin from './SIGNIN.json'
-import signup from './SIGNUP.json'
-import sitemap from './SITEMAP.json'
-import teachers from './TEACHERS.json'
-import terms from './TERMS.json'
+// import about from './public/ABOUT.en.json'
+// import careers from './public/CAREERS.en.json'
+// import cart from './public/CART.en.json'
+// import contact from './public/CONTACT.en.json'
+// import courses from './public/COURSES.en.json'
+// import faq from './public/FAQ.en.json'
+// import home from './public/HOME.en.json'
+// import mocktests from './public/MOCKTESTS.en.json'
+// import notfound from './public/NOTFOUND.en.json'
+// import privacy from './public/PRIVACY.en.json'
+// import signin from './public/SIGNIN.en.json'
+// import signup from './public/SIGNUP.en.json'
+// import sitemap from './public/SITEMAP.en.json'
+// import teachers from './public/TEACHERS.en.json'
+import terms from './public/TERMS.en.json'
 
 const PAGES = {
-    about,
-    careers,
-    cart,
-    contact,
-    courses,
-    faq,
-    home,
-    mocktests,
-    notfound,
-    privacy,
-    signin,
-    signup,
-    sitemap,
-    teachers,
-    terms
+    terms: {
+        page: terms.page
+    }
 }
 
 export default PAGES

@@ -25,7 +25,11 @@ export const Indicators = ({
           key={i}
           variant="headerIconBtn"
           disabled={disabled}
-          handleClick={() => slideHandler(parseInt(i))}
+          handleClick={() => {
+            if (!disabled && !indicators.includes(i)) {
+              slideHandler(i);
+            }
+          }}
         >
           <Icon.React
             type="dot"

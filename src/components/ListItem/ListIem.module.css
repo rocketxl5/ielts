@@ -2,6 +2,7 @@ li.mobileSubmenu {
     display: flex;
     align-items: center;
     border-bottom: 1px solid #F1F5F9; /* Equivalent to border-slate-100 */
+        color: #1E293B; /* Text color */
     background-color: #F8FAFC; /* Equivalent to bg-slate-50 */
 }
 
@@ -16,7 +17,7 @@ li.desktopSubmenu {
     max-height: 3rem;
     background-color: #F8FAFC; /* Tailwind's slate-50 */
     border-bottom: 1px solid rgba(49, 65, 88, 0.4); /* semi-transparent slate */
-    color: #314158; /* Text color */
+    color: #1E293B; /* Text color */
     font-weight: 500; /* font-medium */
 }
 

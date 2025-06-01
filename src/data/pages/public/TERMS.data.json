@@ -1,0 +1,187 @@
+{
+  "page": {
+    "clauses": [
+      {
+        "type": "terms_and_conditions"
+      },
+      {
+        "type": "ownership_of_content"
+      },
+      {
+        "type": "disclaimer"
+      },
+      {
+        "type": "limitation_liability"
+      },
+      {
+        "type": "contact_us"
+      },
+      {
+        "type": "changes_of_terms"
+      },
+      {
+        "type": "membership",
+        "articles": [
+          {
+            "type": "article_1"
+          },
+          {
+            "type": "article_2",
+            "sections": [
+              {
+                "type": "section_1"
+              },
+              {
+                "type": "section_2"
+              }
+            ]
+          },
+          {
+            "type": "article_3"
+          },
+          {
+            "type": "article_4",
+            "sections": [
+              {
+                "type": "section_1"
+              },
+              {
+                "type": "section_2"
+              },
+              {
+                "type": "section_3"
+              }
+            ]
+          },
+          {
+            "type": "article_5",
+            "sections": [
+              {
+                "type": "section_1",
+                "enumeration": [
+                  {
+                    "type": "computer_os",
+                    "list": [{ "type": "windows" }, { "type": "mac" }]
+                  },
+                  {
+                    "type": "mobile_os",
+                    "list": [{ "type": "ios" }, { "type": "android" }]
+                  },
+                  {
+                    "type": "browser",
+                    "list": [
+                      { "type": "chrome" },
+                      { "type": "firefox" },
+                      { "type": "edge" }
+                    ]
+                  },
+                  {
+                    "type": "netword_speed",
+                    "list": [{ "type": "fiber" }, { "type": "4g" }]
+                  }
+                ]
+              },
+              {
+                "type": "Ssection_2"
+              },
+              {
+                "type": "section_3"
+              }
+            ]
+          },
+          {
+            "type": "aritcle_6",
+            "sections": [
+              {
+                "type": "section_1"
+              },
+              {
+                "type": "section_2"
+              },
+              {
+                "type": "section_3"
+              },
+              {
+                "type": "section_4",
+                "enumeration": [
+                  {
+                    "type": "item_1",
+                    "list": [
+                      { "type": "_a" },
+                      { "type": "_b" },
+                      { "type": "_c" },
+                      { "type": "_d" },
+                      { "type": "_e" },
+                      { "type": "_f" },
+                      { "type": "_g" },
+                      { "type": "_h" },
+                      { "type": "_i" },
+                      { "type": "_j" }
+                    ]
+                  }
+                ]
+              },
+              {
+                "type": "section_5"
+              }
+            ]
+          },
+          {
+            "type": "article_7",
+            "sections": [
+              {
+                "type": "section_1"
+              },
+              {
+                "type": "section_2"
+              },
+              {
+                "type": "section_3"
+              },
+              {
+                "type": "section_4"
+              }
+            ]
+          },
+          {
+            "type": "article_8",
+            "sections": [
+              {
+                "type": "section_1"
+              },
+              {
+                "type": "section_2"
+              }
+            ]
+          },
+          {
+            "type": "article_9"
+          },
+          {
+            "type": "article_10",
+            "sections": [
+              {
+                "type": "section_1"
+              },
+              {
+                "type": "section_2"
+              },
+              {
+                "type": "section_3"
+              },
+              {
+                "type": "section_4"
+              }
+            ]
+          },
+          {
+            "type": "article_11"
+          },
+          {
+            "type": "article_12"
+          }
+        ]
+      }
+    ]
+  }
+}

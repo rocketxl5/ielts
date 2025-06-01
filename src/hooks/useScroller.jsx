@@ -41,18 +41,24 @@ export const useScroller = (cardList, cardType) => {
   const { isTouch, size } = useViewportContext();
 
   // Infinite looping logic and slide handling
-  const slideHandler = (slide) => {
-    if (isTransitioning) return;
-    setIsTransitioning(true);
+const slideHandler = (slide) => {
+  if (isTransitioning) return;
 
-    if (slide === 'previous') {
-      setCurrentIndex((prev) => prev - 1);
-    } else if (slide === 'next') {
-      setCurrentIndex((prev) => prev + 1);
-    } else {
-      setCurrentIndex(slide + 1);
-    }
-  };
+  if (slide === 'previous') {
+    setIsTransitioning(true);
+    setCurrentIndex((prev) => prev - 1);
+  } else if (slide === 'next') {
+    setIsTransitioning(true);
+    setCurrentIndex((prev) => prev + 1);
+  } else {
+    const newIndex = slide + 1;
+    if (newIndex === currentIndex) return; // Skip: already active
+
+    setIsTransitioning(true);
+    setCurrentIndex(newIndex);
+  }
+};
+
 
   // Extended slides for infinite scroll effect
   const extendedCards = useMemo(() => {

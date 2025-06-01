@@ -4,12 +4,13 @@ import { useTranslationContext } from '@contexts';
 export const Home = () => {
   const { translate } = useTranslationContext();
   const slides = translate('hero.slide');
-  const course = translate('course');
+  const courses = translate('course');
   return (
     <div className="w-full">
       {/* Load Carousel */}
       {<Carousel slideList={slides} />}
-      <Page>{<Scroller {...course} />}</Page>
+      {<Scroller {...courses} />}
+      <Page></Page>
     </div>
   );
 };
