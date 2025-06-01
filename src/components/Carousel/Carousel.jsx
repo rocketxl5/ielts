@@ -9,7 +9,7 @@ export const Carousel = ({ slideList }) => {
     useSlider(slideList);
 
   return (
-    <section className="relative grid [grid-auto-columns:100%] [grid-auto-flow:column] min-h-[350px] mb-8 [scroll-snap-type:x_mandatory] [overscroll-behavior-inline:contain] overflow-x-scroll [scrollbar-width:none] scrollbar-hidden">
+    <section className="relative grid [grid-auto-columns:100%] [grid-auto-flow:column] min-h-[350px] mb-8 [scroll-snap-type:x_mandatory] [overscroll-behavior-inline:contain] overflow-x-hidden [scrollbar-width:none] scrollbar-hidden">
       <div
         ref={containerRef}
         className="flex w-full h-full transition-transform duration-300 ease-in-out"

@@ -36,7 +36,7 @@ const Course = ({ card, cardWidth, isScrollable = false }) => {
             {body.title}
           </Title>
           <section className="flex-1 bg-slate-50 tracking-tight leading-snug">
-            <p className="px-4 mx-2 text-stone-700 leading-5 text-responsive-xsm">
+            <p className="px-4 mx-2 leading-5 text-responsive-xsm text-stone-900">
               {body.text}
             </p>
           </section>
