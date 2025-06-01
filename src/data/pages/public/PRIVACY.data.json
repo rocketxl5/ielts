@@ -1,0 +1,51 @@
+{
+  "page": {
+    "clauses": [
+      {
+        "type": "privacy_policy"
+      },
+      {
+        "type": "policy_agreement"
+      },
+      {
+        "type": "personal_data_collection",
+        "enumeration": [
+          {
+            "type": "item_1",
+            "list": [
+              { "type": "personal_identification" },
+              { "type": "personal_details" },
+              { "type": "financial_data" },
+              { "type": "financial_transactions" },
+              { "type": "security_details" },
+              { "type": "computer_data" },
+              { "type": "unclassified_data" },
+              { "type": "puchase_courses" }
+            ]
+          }
+        ]
+      },
+      {
+        "type": "use_and_processing"
+      },
+      {
+        "type": "data_sharing"
+      },
+      {
+        "type": "information_sharing"
+      },
+      {
+        "type": "statement_updates"
+      },
+      {
+        "type": "rights_personal_data"
+      },
+      {
+        "type": "third_party_links"
+      },
+      {
+        "type": "contact_us"
+      }
+    ]
+  }
+}

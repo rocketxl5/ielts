@@ -7,16 +7,19 @@
 // import home from './public/HOME.en.json'
 // import mocktests from './public/MOCKTESTS.en.json'
 // import notfound from './public/NOTFOUND.en.json'
-// import privacy from './public/PRIVACY.en.json'
 // import signin from './public/SIGNIN.en.json'
 // import signup from './public/SIGNUP.en.json'
 // import sitemap from './public/SITEMAP.en.json'
 // import teachers from './public/TEACHERS.en.json'
+import privacy from './public/PRIVACY.en.json'
 import terms from './public/TERMS.en.json'
 
 const PAGES = {
     terms: {
         page: terms.page
+    },
+    privacy: {
+        page: privacy.page
     }
 }
 
