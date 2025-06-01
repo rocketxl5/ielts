@@ -7,7 +7,7 @@ export const Terms = () => {
   const { clauses } = terms;
 
   return (
-    <Page>
+    <Page hasTitle={false}>
       <div className="text-sm">
         <div className="flex flex-col gap-8 lg:px-4">
           {clauses.map((clause, i) => {
@@ -15,7 +15,7 @@ export const Terms = () => {
             // console.log(paragraph);
             return (
               <div key={i} className="flex flex-col gap-4">
-                <Title as="h2" className="section-title__center--dark">
+                <Title as="h1" className="section-title__center--dark">
                   {title}
                 </Title>
                 <div>
@@ -29,7 +29,7 @@ export const Terms = () => {
                       // console.log(article);
                       return (
                         <article key={j}>
-                          <Title as="h3" className="article-title__left--dark">
+                          <Title as="h2" className="article-title__left--dark">
                             {title}
                           </Title>
                           <div>
@@ -45,7 +45,7 @@ export const Terms = () => {
                               return (
                                 <section key={k}>
                                   <Title
-                                    as="h4"
+                                    as="h3"
                                     className="detail-title__left--dark"
                                   >
                                     {title}
@@ -66,7 +66,7 @@ export const Terms = () => {
                                         <div key={l}>
                                           {title && (
                                             <Title
-                                              as="h5"
+                                              as="h4"
                                               className="detail-title__left--dark"
                                             >
                                               {title}
