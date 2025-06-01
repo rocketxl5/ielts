@@ -1,5 +1,6 @@
 import { Button, Image, LinkBtn, Title } from '@components';
-export const MockTest = ({ card, cardWidth, isScrollable = false }) => {
+
+const Mocktest = ({ card, cardWidth, isScrollable = false }) => {
   const wrapperClasses = [
     'w-full',
     'shadow-md',
@@ -12,7 +13,7 @@ export const MockTest = ({ card, cardWidth, isScrollable = false }) => {
     .join(' ');
 
   const { header, body, footer } = card;
-  const { button, link } = footer;
+  const { button = null, link } = footer;
   const { label, ...rest } = button;
   return (
     <div
@@ -26,19 +27,21 @@ export const MockTest = ({ card, cardWidth, isScrollable = false }) => {
             {...header.image}
           />
         </header>
-        <section className="flex-1 flex flex-col justify-start bg-slate-50 tracking-tight leading-snug">
-          <Title as="h3" className="card">
+        <div className="flex-1 flex flex-col justify-start bg-slate-50 tracking-tight leading-snug">
+           <Title as="h3" className="card-title">
             {body.title}
           </Title>
           <p className="px-4 py-2 sm:text-sm text-stone-700 leading-snug">
             {body.text}
           </p>
-        </section>
-        <footer className="flex justify-evenly gap-2 px-4">
+        </div>
+        <footer className={`px-4 ${label && "flex justify-evenly gap-2 px-4"}`}>
           <LinkBtn {...link} />
-          <Button.Base {...rest}>{label}</Button.Base>
+          {label && <Button.Base {...rest}>{label}</Button.Base>}
         </footer>
       </div>
     </div>
   );
 };
+
+export default Mocktest;

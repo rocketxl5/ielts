@@ -3,8 +3,8 @@ import { withSuspense } from '@hoc';
 
 export const Card = {
   Course: withSuspense(lazy(() => import('./CardType/Course'))),
-  MocTest: withSuspense(lazy(() => import('./CardType/MockTest'))),
+  Mocktest: withSuspense(lazy(() => import('./CardType/Mocktest'))),
   Teacher: withSuspense(lazy(() => import('./CardType/Teacher'))),
   Testimonial: withSuspense(lazy(() => import('./CardType/Testimonial'))),
   // ...
-}
+};

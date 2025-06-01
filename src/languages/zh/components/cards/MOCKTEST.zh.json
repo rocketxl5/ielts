@@ -1,0 +1,83 @@
+{
+  "title": "IELTS 模擬測驗",
+  "cards": {
+    "free_trial": {
+      "header": {
+        "image": {
+          "alt": "一名男子戴著耳機看筆電s"
+        }
+      },
+      "body": {
+        "title": "模擬測驗免費試用",
+        "text": ""
+      },
+      "footer": {
+        "link": {
+          "label": "立即試用 🚀",
+          "title": "模擬測驗免費試用"
+        },
+        "button": {}
+      }
+    },
+    "budget_plan": {
+      "header": {
+        "image": {
+          "alt": "一名男子戴著耳機看筆電"
+        }
+      },
+      "body": {
+        "title": "模擬測驗精省方案",
+        "text": ""
+      },
+      "footer": {
+        "link": {
+            "label": "了解更多 🚀",
+          "title": "模擬測驗精省方案"
+        },
+        "button": {
+          "label": "加入購物車"
+        }
+      }
+    },
+    "professional_plan": {
+      "header": {
+        "image": {
+          "alt": "兩位年輕女子正在看電腦螢幕"
+        }
+      },
+      "body": {
+        "title": "模擬測驗專業方案",
+        "text": ""
+      },
+      "footer": {
+        "link": {
+            "label": "了解更多 🚀",
+          "title": "模擬測驗專業方案"
+        },
+        "button": {
+          "label": "加入購物車"
+        }
+      }
+    },
+    "executive_plan": {
+      "header": {
+        "image": {
+          "alt": "一名男子坐在桌前看手機"
+        }
+      },
+      "body": {
+        "title": "模擬測驗高階方案",
+        "text": ""
+      },
+      "footer": {
+        "link": {
+            "label": "了解更多 🚀",
+          "title": "模擬測驗高階方案"
+        },
+        "button": {
+          "label": "加入購物車"
+        }
+      }
+    }
+  }
+}
