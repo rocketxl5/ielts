@@ -8,12 +8,13 @@ import {
 } from 'react-router-dom';
 
 // Providers
-import { AuthProvider } from './contexts/auth/AuthProvider';
-import { IconProvider } from './contexts/icon/IconProvider';
-import { MenuProvider } from './contexts/menu/MenuProvider';
-import { ViewportProvider } from './contexts/viewport/ViewportProvider';
-import { TranslationProvider } from './contexts/translation/TranslationProvider';
-
+import {
+  AuthProvider,
+  IconProvider,
+  MenuProvider,
+  ViewportProvider,
+  TranslationProvider,
+} from '@contexts';
 // App component
 import { App } from './App';
 
