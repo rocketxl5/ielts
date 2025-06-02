@@ -4,7 +4,7 @@
     "free_trial": {
       "header": {
         "image": {
-          "alt": "一名男子戴著耳機看筆電s"
+          "alt": "兩位年輕女子正在看電腦螢幕"
         }
       },
       "body": {
@@ -22,7 +22,7 @@
     "budget_plan": {
       "header": {
         "image": {
-          "alt": "一名男子戴著耳機看筆電"
+          "alt": "在咖啡廳裡使用筆電的年輕男子"
         }
       },
       "body": {
@@ -31,7 +31,7 @@
       },
       "footer": {
         "link": {
-            "label": "了解更多 🚀",
+          "label": "了解更多 🚀",
           "title": "模擬測驗精省方案"
         },
         "button": {
@@ -42,7 +42,7 @@
     "professional_plan": {
       "header": {
         "image": {
-          "alt": "兩位年輕女子正在看電腦螢幕"
+          "alt": "一名男子戴著耳機看筆電"
         }
       },
       "body": {
@@ -51,7 +51,7 @@
       },
       "footer": {
         "link": {
-            "label": "了解更多 🚀",
+          "label": "了解更多 🚀",
           "title": "模擬測驗專業方案"
         },
         "button": {
@@ -71,7 +71,7 @@
       },
       "footer": {
         "link": {
-            "label": "了解更多 🚀",
+          "label": "了解更多 🚀",
           "title": "模擬測驗高階方案"
         },
         "button": {

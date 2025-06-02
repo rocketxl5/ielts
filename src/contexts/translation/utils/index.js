@@ -1,2 +1,2 @@
-export { mergeTranslations } from './mergeTranslations';
-export { getValueByPath } from './getValueByPath';
+export { getValueByPath } from './getValueByPath'
+export { mergeTranslations } from './mergeTranslations'

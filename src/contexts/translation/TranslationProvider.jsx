@@ -2,10 +2,7 @@ import { useState } from 'react';
 import { TranslationContext } from './TranslationContext';
 import en from '../../languages/en/index';
 import zh from '../../languages/zh/index';
-import {
-  getValueByPath,
-  mergeTranslations,
-} from '@/contexts/translation/utils';
+import { getValueByPath, mergeTranslations } from './utils';
 // import { isObject, mergeObjects } from '@/assets/utils';
 // import { mergeObjects } from '../../assets/utils/mergeObjects';
 
