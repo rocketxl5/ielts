@@ -1,5 +1,5 @@
 import { PageWrapper } from '@components';
 
-export const Dashboard = () => {
+export const DashBoard = () => {
   return <PageWrapper></PageWrapper>;
 };
