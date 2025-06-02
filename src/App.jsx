@@ -36,7 +36,7 @@ export function App() {
       <Route element={<AuthRoutes />}>
         <Route element={<AuthLayout />}>
           <Route path="/" element={<Navigate to="/me" replace />} />
-          <Route path="me" element={<Page.Dashboard />}>
+          <Route path="me" element={<Page.DashBoard />}>
             {/* Auth Pages */}
           </Route>
         </Route>
