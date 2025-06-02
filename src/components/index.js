@@ -6,7 +6,8 @@ import { CardGrid } from './CardGrid';
 import { CardWrapper } from './Card/CardWrapper';
 import { Carousel } from './Carousel/Carousel';
 import { Icon } from './Icon/Icon';
-import { Image } from './Image'
+import { BlurImage } from './Image/BlurImage';
+import { PreloadImage } from './Image/PreloadImage';
 import { Indicators } from './Indicators';
 import { LinkBtn } from './Link/LinkBtn';
 import { LinkIcon } from './Link/LinkIcon';
@@ -22,6 +23,8 @@ import { Title } from './Title/Title';
 
 export {
     Arrows,
+    BlurImage,
+    PreloadImage,
     Bullet,
     Button,
     Card,
@@ -29,7 +32,6 @@ export {
     CardWrapper,
     Carousel,
     Icon,
-    Image,
     Indicators,
     LinkBtn,
     LinkIcon,

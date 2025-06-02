@@ -1,4 +1,4 @@
-import { Button, Image, LinkBtn, Title } from '@components';
+import { Button, BlurImage, LinkBtn, Title } from '@components';
 
 const Mocktest = ({ card, cardWidth, isScrollable = false }) => {
   const wrapperClasses = [
@@ -22,7 +22,7 @@ const Mocktest = ({ card, cardWidth, isScrollable = false }) => {
     >
       <div className="flex flex-col h-full gap-2">
         <header className="w-full rounded-t-2xl border-slate-100">
-          <Image
+          <BlurImage
             className="inline-block w-full h-auto rounded-t-2xl"
             {...header.image}
           />

@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { Button, Image, LinkBtn, Title } from '@components';
+import { Button, PreloadImage, LinkBtn, Title } from '@components';
 
 const Course = ({ card, cardWidth, isScrollable = false }) => {
   const wrapperClasses = [
@@ -26,12 +26,12 @@ const Course = ({ card, cardWidth, isScrollable = false }) => {
     >
       <div className="flex flex-col h-full">
         <header className="w-full rounded-t-2xl">
-          <Image
+          <PreloadImage
             className="inline-block w-full h-auto rounded-t-2xl"
             {...header.image}
           />
         </header>
-        <div className="flex flex-col gap-2 h-full">
+        <div className="flex flex-col gap-4 h-full">
           <Title as="h3" className="card-title">
             {body.title}
           </Title>
@@ -40,7 +40,7 @@ const Course = ({ card, cardWidth, isScrollable = false }) => {
               {body.text}
             </p>
           </section>
-          <footer className="flex justify-evenly gap-2 px-4">
+          <footer className="flex justify-between gap-2 px-4">
             <LinkBtn {...link} />
             <Button.Base {...rest}>{label}</Button.Base>
           </footer>
