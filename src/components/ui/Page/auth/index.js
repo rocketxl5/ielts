@@ -1,1 +1,1 @@
-export { Dashboard } from './Dashboard'
+export { DashBoard } from './DashBoard'

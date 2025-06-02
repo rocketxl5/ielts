@@ -1,7 +1,5 @@
-import { PageWrapper, Title } from '@components';
-// import { useTranslationContext } from '@contexts';
+import { PageWrapper } from '@components';
 
 export const Dashboard = () => {
-  // const { translate } = useTranslationContext();
-  return <PageWrapper>{/* <Title>{translate('dashboard.title')}</Title> */}</PageWrapper>;
+  return <PageWrapper></PageWrapper>;
 };
