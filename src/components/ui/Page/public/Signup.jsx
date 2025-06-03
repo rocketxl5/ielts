@@ -1,4 +1,5 @@
-import { PageWrapper } from '../..';
+import { PageWrapper } from '@components';
+
 export const Signup = () => {
-  return <div>Signup</div>;
+  return <PageWrapper hasTitle={false}>Signup</PageWrapper>;
 };

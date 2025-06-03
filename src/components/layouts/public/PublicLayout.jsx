@@ -1,6 +1,7 @@
 import { Outlet } from 'react-router-dom';
 import { Header, Footer } from '@components';
-import { useTranslationContext, useRouteVisibility } from '@contexts';
+import { useTranslationContext } from '@contexts';
+import { useRouteVisibility } from '@hooks';
 
 export const PublicLayout = () => {
   const { translate } = useTranslationContext();
