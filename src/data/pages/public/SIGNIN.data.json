@@ -1,0 +1,14 @@
+{
+  "page": {
+    "inputs": [
+      { "type": "email", "name": "email" },
+      { "type": "password", "name": "password" }
+    ],
+    "button": {
+      "className": "primary-btn__large"
+    },
+    "link": {
+      "to": "/signup"
+    }
+  }
+}

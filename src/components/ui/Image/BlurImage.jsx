@@ -16,6 +16,7 @@ export const BlurImage = ({ src, alt = '', width, height, className = '', style 
       className={`transition-opacity duration-300 ${hasLoaded ? 'opacity-100' : 'opacity-30 blur-sm'} ${className}`}
       style={style}
       loading="lazy"
+      referrerPolicy="no-referrer"
       decoding="async"
       {...rest}
     />

@@ -16,13 +16,13 @@ export function App() {
             <Route path="home" element={<Navigate to="/" replace />} />
             <Route path="about" element={<Page.About />} />
             <Route path="contact" element={<Page.Contact />} />
-            <Route path="signin" element={<Page.Signin />} />
-            <Route path="signup" element={<Page.Signup />} />
             <Route path="cart" element={<Page.Cart />} />
             <Route path="courses" element={<Page.Courses />} />
             <Route path="courses/:name" element={<Page.Course />} />
             <Route path="mocktests" element={<Page.MockTests />} />
             <Route path="mocktests/:name" element={<Page.MockTest />} />
+            <Route path="signin" element={<Page.Signin />} />
+            <Route path="signup" element={<Page.Signup />} />
             <Route path="teachers" element={<Page.Teachers />} />
             <Route path="teachers/:name" element={<Page.Teacher />} />
             <Route path="careers" element={<Page.Careers />} />
@@ -41,7 +41,7 @@ export function App() {
           </Route>
         </Route>
       </Route>
-      <Route path="*" element={<Navigate to="/" />} />
+      <Route path="*" element={<Page.NotFound />} />
     </Routes>
   );
 }

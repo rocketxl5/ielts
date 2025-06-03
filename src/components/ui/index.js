@@ -6,6 +6,7 @@ export { CardGrid } from './CardGrid';
 export { CardWrapper } from './Card/CardWrapper';
 export { Carousel } from './Carousel/Carousel';
 export { Icon } from './Icon/Icon';
+export { Input } from './Input/Input';
 export { BlurImage } from './Image/BlurImage';
 export { Indicators } from './Indicators';
 export { LinkBtn } from './Link/LinkBtn';

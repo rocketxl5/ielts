@@ -3,8 +3,10 @@
     "icon": {
       "public": {
         "signin": {
-          "label": "Sign In",
-          "title": "Sign In"
+          "label": "Sign In"
+        },
+        "signup": {
+          "label": "Sign Up"
         },
         "cart": {
           "label": "Cart",
