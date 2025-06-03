@@ -6,6 +6,10 @@
           "label": "Sign In",
           "title": "Sign In"
         },
+        "signup": {
+          "label": "Sign Up",
+          "title": "Sign Up"
+        },
         "cart": {
           "label": "Cart",
           "title": "Cart"

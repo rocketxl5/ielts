@@ -9,6 +9,13 @@
           "titleKey": "app.icon.public.signin",
           "titleStyle": "main-title"
         },
+        "signup": {
+          "type": "signup",
+          "className": "light-icon",
+          "url": "../signup",
+          "titleKey": "app.icon.public.signup",
+          "titleStyle": "main-title"
+        },
         "cart": {
           "type": "cart",
           "className": "light-icon",
