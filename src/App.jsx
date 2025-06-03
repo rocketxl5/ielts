@@ -16,8 +16,6 @@ export function App() {
             <Route path="home" element={<Navigate to="/" replace />} />
             <Route path="about" element={<Page.About />} />
             <Route path="contact" element={<Page.Contact />} />
-            <Route path="signin" element={<Page.Signin />} />
-            <Route path="signup" element={<Page.Signup />} />
             <Route path="cart" element={<Page.Cart />} />
             <Route path="courses" element={<Page.Courses />} />
             <Route path="courses/:name" element={<Page.Course />} />
@@ -37,11 +35,13 @@ export function App() {
         <Route element={<AuthLayout />}>
           <Route path="/" element={<Navigate to="/me" replace />} />
           <Route path="me" element={<Page.DashBoard />}>
+            <Route path="signin" element={<Page.Signin />} />
+            <Route path="signup" element={<Page.Signup />} />
             {/* Auth Pages */}
           </Route>
         </Route>
       </Route>
-      <Route path="*" element={<Navigate to="/" />} />
+      <Route path="*" element={<Page.NotFound />} />
     </Routes>
   );
 }
