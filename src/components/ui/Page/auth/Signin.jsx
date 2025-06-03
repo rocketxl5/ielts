@@ -1,9 +1,10 @@
 import { useState } from 'react';
-import { Input } from '@components';
+import { Input, PageWrapper } from '@components';
 
 export const Signin = () => {
   const [form, setForm] = useState({ email: '', password: '' });
-
+  console.log('sigin');
+  
   const handleChange = (e) => {
     const { name, value } = e.target;
     setForm(prev => ({ ...prev, [name]: value }));
@@ -16,6 +17,7 @@ export const Signin = () => {
   };
 
   return (
+    <PageWrapper>
     <form onSubmit={handleSubmit} className="max-w-sm mx-auto mt-10 p-6 bg-white rounded-xl shadow space-y-4">
       <h2 className="text-xl font-semibold text-center">Login</h2>
       <Input
@@ -41,5 +43,6 @@ export const Signin = () => {
         Sign In
       </button>
     </form>
+    </PageWrapper>
   );
 };
