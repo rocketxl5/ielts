@@ -5,16 +5,12 @@
         "signin": {
           "type": "signin",
           "className": "light-icon",
-          "url": "../signin",
-          "titleKey": "app.icon.public.signin",
-          "titleStyle": "main-title"
+          "url": "../signin"
         },
         "signup": {
           "type": "signup",
           "className": "light-icon",
-          "url": "../signup",
-          "titleKey": "app.icon.public.signup",
-          "titleStyle": "main-title"
+          "url": "../signup"
         },
         "cart": {
           "type": "cart",

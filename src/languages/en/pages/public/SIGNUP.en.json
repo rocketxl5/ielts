@@ -1,3 +1,16 @@
 {
-    "page": {}
+  "page": {
+    "title": "Create your IELTS7 online account",
+    "inputs": {
+      "email": {
+        "label": "Email",
+        "placeholder": "Email"
+      },
+      "password": {
+        "label": "Password",
+        "placeholder": "Password"
+      }
+    }
+  }
 }
+

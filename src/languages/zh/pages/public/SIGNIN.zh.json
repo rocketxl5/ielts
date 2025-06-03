@@ -1,3 +1,16 @@
 {
-    "page": {}
+  "page": {
+    "title": "登入 IELTS7 線上平台",
+    "inputs": {
+      "email": {
+        "label": "信箱"
+      },
+      "password": {
+        "label": "密碼"
+      }
+    },
+    "button": {
+      "label": "登入"
+    }
+  }
 }

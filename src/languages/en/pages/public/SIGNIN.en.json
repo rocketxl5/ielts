@@ -1,3 +1,22 @@
 {
-    "page": {}
+  "page": {
+    "title": "Sign in to IELTS7 online",
+    "text": "Already have an account?",
+    "inputs": {
+      "email": {
+        "label": "Email",
+        "placeholder": "Email"
+      },
+      "password": {
+        "label": "Password",
+        "placeholder": "Password"
+      }
+    },
+    "button": {
+      "label": "Sign In"
+    },
+    "link": {
+      "label": "Sign Up"
+    }
+  }
 }
