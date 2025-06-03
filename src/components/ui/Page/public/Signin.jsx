@@ -7,7 +7,6 @@ import image from '../../../../assets/images/logo_dark.png';
 export const Signin = () => {
   const { translate } = useTranslationContext();
   const signin = translate('signin.page');
-  console.log(signin);
 
   const { button, inputs, link, text, title } = signin;
 
@@ -36,9 +35,8 @@ export const Signin = () => {
         onSubmit={handleSubmit}
         className="max-w-sm mx-auto mt-10 p-6 bg-white rounded-xl shadow space-y-4"
       >
-        <div className="w-2/3 mx-auto mb-10">
+        <div className="w-3/5 mx-auto mb-10">
           <Logo logo={image} isNav={false} />
-          <h2 className="mt-8 text-xl font-semibold text-center">{title}</h2>
         </div>
         {inputs.map(({ name, ...rest }) => (
           <Input
