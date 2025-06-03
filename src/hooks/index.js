@@ -1,4 +1,5 @@
 export { useLazyLoader } from './useLazyLoader';
 export { useLoadImage } from './useLoadImage';
+export { useRouteVisibility } from './useRouteVisibility'
 export { useScroller } from './useScroller';
 export { useSlider } from './useSlider';
