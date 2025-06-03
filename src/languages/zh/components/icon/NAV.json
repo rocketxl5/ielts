@@ -6,6 +6,10 @@
           "label": "登入",
           "title": "登入"
         },
+        "signup": {
+          "label": "註冊",
+          "title": "註冊"
+        },
         "cart": {
           "label": "購物車",
           "title": "購物車"

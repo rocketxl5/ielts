@@ -86,9 +86,7 @@
           "position": "left",
           "link": {
             "className": "secondary-btn",
-            "to": "./signup",
-            "titleKey": "hero.slide.signup.card.link",
-            "titleStyle": "main-title"
+            "to": "./signup"
           }
         },
         "image": {

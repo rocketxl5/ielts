@@ -12,7 +12,10 @@ export const Header = () => {
   return (
     <header className="flex items-stretch w-full min-h-14 bg-slate-800">
       <div className="flex items-center w-full lg:mx-1">
-        <Logo logo={image} />
+        <Logo
+          logo={image}
+          className={'flex items-center min-w-12 max-w-32 mr-auto ml-2.5'}
+        />
         <Navbar auth={auth} isLargeViewport={isLargeViewport} />
       </div>
     </header>
