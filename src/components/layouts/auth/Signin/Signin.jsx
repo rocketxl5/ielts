@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import { Input } from '@components';
 
-export const Login = () => {
+export const Signin = () => {
   const [form, setForm] = useState({ email: '', password: '' });
 
   const handleChange = (e) => {
