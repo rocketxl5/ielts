@@ -48,6 +48,10 @@
     @apply flex items-center justify-center w-14 h-12 bg-slate-100 border-b border-slate-200 transition-all duration-[175ms] ease-in-out delay-[25ms];
   }
 
+  .back-btn {
+    @apply mb-6 text-sm text-gray-600 hover:underline;
+  }
+
   /* Links */
   .icon-link {
     @apply flex items-center justify-center text-slate-100 bg-transparent border-none;

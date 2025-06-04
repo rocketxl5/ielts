@@ -8,7 +8,7 @@ import image from '../../../../assets/images/logo_dark.png';
 export const Signin = () => {
   const { translate } = useTranslationContext();
   const signin = translate('signin.page');
-  const { button, inputs, link, text, title } = signin;
+  const { button, back, inputs, link, text, title } = signin;
   const goBack = useGoBack();
 
   const [form, setForm] = useState({
@@ -37,12 +37,8 @@ export const Signin = () => {
         className="max-w-sm mx-auto p-6 bg-white rounded-xl shadow space-y-4"
       >
         {/* 👇 Back link */}
-        <button
-          type="button"
-          onClick={goBack}
-          className="mb-6 text-sm text-gray-600 hover:underline"
-        >
-          ← Back to previous page
+        <button type="button" onClick={goBack} className={back.className}>
+          {back.label}
         </button>
         <div className="pb-4 w-3/5 mx-auto">
           <Logo logo={image} isNav={false} />
