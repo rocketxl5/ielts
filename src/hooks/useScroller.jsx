@@ -5,11 +5,11 @@ import { CardWrapper } from '@components';
 const settings = {
   small: {
     visible: 1,
-    space: 0.25, // 5% of container width
+    space: 0.25,
   },
   compact: {
     visible: 1,
-    space: 0.4, // 8%
+    space: 0.4,
   },
   medium: {
     visible: 2,
