@@ -13,7 +13,7 @@ export const Scroller = ({ title, type, cards }) => {
     marginFix,
     gapOffset,
   } = useScroller(cards, type);
-  const { isXLargeViewport, isTouch } = useViewportContext();
+  const { isXLargeViewport } = useViewportContext();
 
   return (
     <section className="relative w-full max-w-[1024px] h-auto mx-auto mb-8 lg:mb-12">
@@ -21,7 +21,7 @@ export const Scroller = ({ title, type, cards }) => {
         {title}
       </Title>
       {/* Desktop Navigation Arrows */}
-      {isXLargeViewport && !isTouch && (
+      {isXLargeViewport && (
         <Arrows
           options={[
             { type: 'next', className: 'right-0' },
