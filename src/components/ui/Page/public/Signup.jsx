@@ -38,7 +38,7 @@ export const Signup = () => {
     <PageWrapper hasTitle={false}>
       <form
         onSubmit={handleSubmit}
-        className="max-w-sm mx-auto mt-10 p-6 bg-white rounded-xl shadow space-y-4"
+        className="max-w-sm mx-auto p-6 bg-white rounded-xl shadow space-y-4"
       >
         {/* 👇 Back link */}
         <button
