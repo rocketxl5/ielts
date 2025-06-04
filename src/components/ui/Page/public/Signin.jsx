@@ -1,14 +1,15 @@
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
 import { Input, Logo, PageWrapper } from '@components';
+import { useGoBack } from '@/hooks';
 import { useTranslationContext } from '@contexts';
 import image from '../../../../assets/images/logo_dark.png';
 
 export const Signin = () => {
   const { translate } = useTranslationContext();
   const signin = translate('signin.page');
-
   const { button, inputs, link, text, title } = signin;
+  const goBack = useGoBack();
 
   const [form, setForm] = useState({
     email: '',
@@ -35,7 +36,15 @@ export const Signin = () => {
         onSubmit={handleSubmit}
         className="max-w-sm mx-auto mt-10 p-6 bg-white rounded-xl shadow space-y-4"
       >
-        <div className="w-3/5 mx-auto mb-10">
+        {/* 👇 Back link */}
+        <button
+          type="button"
+          onClick={goBack}
+          className="mb-6 text-sm text-gray-600 hover:underline"
+        >
+          ← Back to previous page
+        </button>
+        <div className="pb-4 w-3/5 mx-auto">
           <Logo logo={image} isNav={false} />
         </div>
         {inputs.map(({ name, ...rest }) => (
@@ -57,7 +66,7 @@ export const Signin = () => {
         </button>
         <p className="text-sm text-center text-gray-600">
           {text}
-          <Link to="/signup" className="ml-2 text-sky-700 hover:underline">
+          <Link to={link.to} className="ml-2 text-sky-700 hover:underline">
             {link.label}
           </Link>
         </p>

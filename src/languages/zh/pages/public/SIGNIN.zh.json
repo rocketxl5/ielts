@@ -1,7 +1,7 @@
 {
   "page": {
     "title": "登入 IELTS7 線上平台",
-    "text": "已經有帳號了嗎？",
+    "text": "還沒有帳號嗎？",
     "inputs": {
       "email": {
         "label": "信箱",
