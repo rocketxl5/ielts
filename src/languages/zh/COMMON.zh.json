@@ -1,7 +1,19 @@
 {
-  "appTitle": "IELTS7 online",
-  "appDescription": "IELTS7 online",
-  "appKeywords": "IELTS7 online",
-  "appAuthor": "IELTS7 online",
- "appCopyRight": "版權所有 ©{{year}} IELTS7 Taipei 保留所有權利"
+  "common": {
+    "appTitle": {
+      "text": "IELTS7 online"
+    },
+    "appDescription": {
+      "text": "IELTS7 online"
+    },
+    "appKeywords": {
+      "text": "IELTS7 online"
+    },
+    "appAuthor": {
+      "text": "IELTS7 online"
+    },
+    "appCopyright": {
+      "text": "版權所有 ©{{year}} IELTS7 Taipei 保留所有權利"
+    }
+  }
 }

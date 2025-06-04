@@ -1,0 +1,20 @@
+{
+  "common": {
+    "type": "common",
+    "appTitle": {
+      "type": "appTitle"
+    },
+    "appDescription": {
+      "type": "appDescription"
+    },
+    "appKeywords": {
+      "type": "appKeywords"
+    },
+    "appAuthor": {
+      "type": "appAuthor"
+    },
+    "appCopyright": {
+      "type": "appCopyright"
+    }
+  }
+}

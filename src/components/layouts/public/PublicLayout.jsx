@@ -5,17 +5,19 @@ import { useRouteVisibility } from '@hooks';
 
 export const PublicLayout = () => {
   const { translate } = useTranslationContext();
+  const common = translate('common');
   const { showHeader } = useRouteVisibility({
     hideHeaderOn: ['/signin', '/signup'],
     hideFooterOn: ['/signin', '/signup'],
   });
+
   return (
     <div className="flex flex-col h-full min-h-screen">
       {showHeader && <Header />}
       <Outlet />
       <Footer
         sections={translate('footer.section')}
-        copyright={translate('common.appCopyRight')}
+        copyright={common.appCopyright.text}
       />
     </div>
   );
