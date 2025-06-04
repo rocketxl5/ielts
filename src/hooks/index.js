@@ -1,3 +1,4 @@
+export { useGoBack } from './useGoBack';
 export { useLazyLoader } from './useLazyLoader';
 export { useLoadImage } from './useLoadImage';
 export { useRouteVisibility } from './useRouteVisibility'
