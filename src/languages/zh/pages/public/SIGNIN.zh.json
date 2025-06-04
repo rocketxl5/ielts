@@ -12,6 +12,9 @@
         "placeholder": "密碼"
       }
     },
+    "back": {
+      "label": "← 返回上一頁"
+    },
     "button": {
       "label": "登入"
     },
