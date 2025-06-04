@@ -14,7 +14,7 @@ export const Footer = ({ sections, copyright }) => {
         ))}
       </div>
       <div className="text-center w-full text-xs font-semibold p-4">
-        <p>{copyright}</p>
+        <p>{copyright.replace('{{year}}', new Date().getFullYear())}</p>
       </div>
     </footer>
   );
