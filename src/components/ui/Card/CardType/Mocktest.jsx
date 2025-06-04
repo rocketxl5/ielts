@@ -35,7 +35,7 @@ const Mocktest = ({ card, cardWidth, isScrollable = false }) => {
             {body.text}
           </p>
         </div>
-        <footer className={`px-4 ${label && "flex justify-evenly gap-2 px-4"}`}>
+        <footer className={label ? "flex items-center justify-evenly" : "px-4 "}>
           <LinkBtn {...link} />
           {label && <Button.Base {...rest}>{label}</Button.Base>}
         </footer>
