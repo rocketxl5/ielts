@@ -3,13 +3,14 @@ import { Link } from 'react-router-dom';
 import { Input, Logo, PageWrapper } from '@components';
 import { useGoBack } from '@/hooks';
 import { useTranslationContext } from '@contexts';
-import image from '../../../../assets/images/logo_dark.png';
+import { logoDark } from '@images';
 
 export const Signin = () => {
   const { translate } = useTranslationContext();
   const signin = translate('signin.page');
   const { button, back, inputs, link, text, title } = signin;
   const goBack = useGoBack();
+  console.log(translate('authform.page'));
 
   const [form, setForm] = useState({
     email: '',
@@ -41,7 +42,7 @@ export const Signin = () => {
           {back.label}
         </button>
         <div className="pb-4 w-3/5 mx-auto">
-          <Logo logo={image} isNav={false} />
+          <Logo logo={logoDark} isNav={false} />
         </div>
         {inputs.map(({ name, ...rest }) => (
           <Input

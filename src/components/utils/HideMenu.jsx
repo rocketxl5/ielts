@@ -1,8 +1,15 @@
 import { useEffect } from 'react';
+import { useLocation } from 'react-router-dom';
 import { useMenuContext } from '@contexts';
 
 export const HideMenu = () => {
+  const pathname = useLocation()
   const { isOpenMenu, toggleMenu } = useMenuContext();
+
+  // close menu of page change
+  useEffect(() => {
+    pathname && toggleMenu();
+  }, [pathname])
 
   useEffect(() => {
     const handleClick = (e) => {

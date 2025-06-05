@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import { useLazyLoader } from '@hooks';
-import { getBlurPlaceholder } from '../../assets/utils';
+import { getBlurPlaceholder } from '@utils';
 
 export const Picture = ({ sources = [], image, isLazy = false }) => {
   const { position = 'center', src, alt = '' } = image || {};

@@ -13,8 +13,12 @@ import privacy from './public/PRIVACY.en.json'
 import signin from './public/SIGNIN.en.json'
 import signup from './public/SIGNUP.en.json'
 import terms from './public/TERMS.en.json'
+import authform from './public/AUTHFORM.en.json'
 
 const PAGES = {
+    authform: {
+        page: authform
+    }, 
     signin: {
         page: signin.page
     },
