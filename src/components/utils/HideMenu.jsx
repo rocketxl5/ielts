@@ -8,7 +8,7 @@ export const HideMenu = () => {
 
   // close menu of page change
   useEffect(() => {
-    pathname && toggleMenu();
+    pathname && isOpenMenu && toggleMenu();
   }, [pathname])
 
   useEffect(() => {
