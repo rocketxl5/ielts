@@ -1,9 +1,15 @@
-// BlurImage.jsx
 import { useLazyLoader } from '@hooks';
-// import { getLowResUrl } from '@/assets/utils';
-import { getBlurPlaceholder } from '@/assets/utils';
+import { getBlurPlaceholder } from '@utils';
 
-export const BlurImage = ({ src, alt = '', width, height, className = '', style = {}, ...rest }) => {
+export const BlurImage = ({
+  src,
+  alt = '',
+  width,
+  height,
+  className = '',
+  style = {},
+  ...rest
+}) => {
   const lowResUrl = getBlurPlaceholder(src);
   const { loadedSrc, hasLoaded } = useLazyLoader(src, lowResUrl);
 

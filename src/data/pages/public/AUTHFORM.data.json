@@ -1,0 +1,37 @@
+{
+  "signin": {
+    "type": "signin",
+    "inputs": [
+        { "type": "email", "name": "email" },
+        { "type": "password", "name": "password" }
+    ],
+      "button": {
+          "className": "primary-btn__large"
+    },
+    "link": {
+      "to": "/signup"
+    },
+    "back": {
+      "className": "back-btn"
+    }
+  },
+  "signup": {
+    "type": "signup",
+    "inputs": [
+      { "type": "email", "name": "email" },
+      { "type": "text", "name": "first_name" },
+      { "type": "text", "name": "last_name" },
+      { "type": "password", "name": "password" },
+      { "type": "password", "name": "confirm_password" }
+    ],
+    "button": {
+      "className": "primary-btn__large"
+    },
+    "link": {
+      "to": "/signin"
+    },
+    "back": {
+      "className": "back-btn"
+    }
+  }
+}

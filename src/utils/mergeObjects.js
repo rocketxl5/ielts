@@ -1,4 +1,4 @@
-import { deepMergeObjects } from './deepMergeObjects';
+import { deepMergeObjects } from '@utils';
 
 /**
  * Merges two objects, with optional deep merge behavior.

@@ -1,6 +1,6 @@
 // components/Card/CardWrapper.jsx
 import { Card } from './Card';
-import { capitalize } from '@/assets/utils';
+import { capitalize } from '@utils';
 
 export const CardWrapper = ({type, ...rest}) => {
   // console.log(rest);

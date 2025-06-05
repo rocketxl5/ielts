@@ -1,2 +1,6 @@
 export { getValueByPath } from './getValueByPath'
+export { joinPath } from './joinPath'
+export { mergeItems } from './mergeItems'
 export { mergeTranslations } from './mergeTranslations'
+export { recursiveMerge } from './recursiveMerge'
+export { smartMergeSection } from './smartMergeSection'

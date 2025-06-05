@@ -1,5 +1,6 @@
 {
   "page": {
+    "type": "signin",
     "inputs": [
       { "type": "email", "name": "email" },
       { "type": "password", "name": "password" }
