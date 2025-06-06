@@ -1,0 +1,25 @@
+{
+  "signin": {
+    "title": "Sign in to IELTS7 online",
+    "text": "Don't have an account?",
+    "inputs": {
+      "email": {
+        "label": "Email",
+        "placeholder": "Email"
+      },
+      "password": {
+        "label": "Password",
+        "placeholder": "Password"
+      }
+    },
+    "back": {
+      "label": "← Back to previous page"
+    },
+    "button": {
+      "label": "Sign In"
+    },
+    "link": {
+      "label": "Sign Up"
+    }
+  }
+}

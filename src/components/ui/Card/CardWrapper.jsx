@@ -1,11 +1,9 @@
 // components/Card/CardWrapper.jsx
-import { Card } from './Card';
+import { Cards } from './Cards.jsx';
 import { capitalize } from '@utils';
 
-export const CardWrapper = ({type, ...rest}) => {
-  // console.log(rest);
-  
-  const Component = Card[capitalize(type)];
+export const CardWrapper = ({ type, ...rest }) => {
+  const Component = Cards[capitalize(type)];
 
   if (!Component) {
     // console.warn(`Unknown card type: ${type}`);

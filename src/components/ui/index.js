@@ -1,10 +1,10 @@
 export { Arrows } from './Arrows';
 export { Bullet } from './Bullet';
 export { Button } from './Button';
-export { Card } from './Card/Card';
 export { CardGrid } from './CardGrid';
-export { CardWrapper } from './Card/CardWrapper';
+export { CardWrapper as Card } from './Card/CardWrapper';
 export { Carousel } from './Carousel/Carousel';
+export { FormWrapper as Form } from './Form/FormWrapper';
 export { Icon } from './Icon/Icon';
 export { Input } from './Input/Input';
 export { BlurImage } from './Image/BlurImage';

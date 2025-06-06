@@ -4,7 +4,7 @@ import mocktest from './cards/MOCKTEST.zh.json'
 import socialIcons from './icon/SOCIAL.json'
 import appIcons from './icon/NAV.json'
 
-const components = {
+const COMPONENTS = {
     app: {
         icon: appIcons.app.icon
     },
@@ -18,4 +18,4 @@ const components = {
     },
 }
 
-export default components
+export default COMPONENTS

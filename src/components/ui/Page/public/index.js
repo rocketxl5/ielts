@@ -1,4 +1,5 @@
 export { About } from './About'
+export { AuthForm } from './AuthForm'
 export { Careers } from './Careers'
 export { Cart } from './Cart'
 export { Contact } from './Contact'

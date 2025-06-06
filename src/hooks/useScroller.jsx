@@ -1,7 +1,6 @@
 import { useState, useRef, useEffect, useMemo } from 'react';
-import { Card } from '@components';
 import { useViewportContext } from '@contexts';
-import { CardWrapper } from '@components';
+import { Card } from '@components';
 const settings = {
   small: {
     visible: 1,
@@ -41,24 +40,23 @@ export const useScroller = (cardList, cardType) => {
   const { isTouch, size } = useViewportContext();
 
   // Infinite looping logic and slide handling
-const slideHandler = (slide) => {
-  if (isTransitioning) return;
+  const slideHandler = (slide) => {
+    if (isTransitioning) return;
 
-  if (slide === 'previous') {
-    setIsTransitioning(true);
-    setCurrentIndex((prev) => prev - 1);
-  } else if (slide === 'next') {
-    setIsTransitioning(true);
-    setCurrentIndex((prev) => prev + 1);
-  } else {
-    const newIndex = slide + 1;
-    if (newIndex === currentIndex) return; // Skip: already active
+    if (slide === 'previous') {
+      setIsTransitioning(true);
+      setCurrentIndex((prev) => prev - 1);
+    } else if (slide === 'next') {
+      setIsTransitioning(true);
+      setCurrentIndex((prev) => prev + 1);
+    } else {
+      const newIndex = slide + 1;
+      if (newIndex === currentIndex) return; // Skip: already active
 
-    setIsTransitioning(true);
-    setCurrentIndex(newIndex);
-  }
-};
-
+      setIsTransitioning(true);
+      setCurrentIndex(newIndex);
+    }
+  };
 
   // Extended slides for infinite scroll effect
   const extendedCards = useMemo(() => {
@@ -222,7 +220,7 @@ const slideHandler = (slide) => {
   // Memoized rendering of cards to optimize re-renders
   const currentCards = useMemo(() => {
     return extendedCards.map((card, i) => (
-      <CardWrapper
+      <Card
         key={i}
         card={card}
         cardWidth={cardWidth}
