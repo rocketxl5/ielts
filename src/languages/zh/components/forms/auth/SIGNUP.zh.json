@@ -1,41 +1,39 @@
 {
-  "signup": {
-    "title": "建立您的 IELTS7 線上帳號",
-    "text": "已經有帳號了嗎？",
-    "inputs": {
-      "email": {
-        "label": "電子郵件",
-        "placeholder": "電子郵件"
-      },
-      "code": {
-        "label": "驗證碼",
-        "placeholder": "驗證碼"
-      },
-      "first_name": {
-        "label": "名字",
-        "placeholder": "名字"
-      },
-      "last_name": {
-        "label": "姓氏",
-        "placeholder": "姓氏"
-      },
-      "password": {
-        "label": "密碼",
-        "placeholder": "密碼"
-      },
-      "confirm_passaword": {
-        "label": "確認密碼",
-        "placeholder": "確認密碼"
-      }
+  "title": "建立您的 IELTS7 線上帳號",
+  "text": "已經有帳號了嗎？",
+  "fields": {
+    "email": {
+      "label": "電子郵件",
+      "placeholder": "電子郵件"
     },
-     "back": {
-      "label": "← 返回上一頁"
+    "code": {
+      "label": "驗證碼",
+      "placeholder": "驗證碼"
     },
-    "button": {
-      "label": "送出"
+    "first_name": {
+      "label": "名字",
+      "placeholder": "名字"
     },
-    "link": {
-      "label": "登入"
+    "last_name": {
+      "label": "姓氏",
+      "placeholder": "姓氏"
+    },
+    "password": {
+      "label": "密碼",
+      "placeholder": "密碼"
+    },
+    "confirm_passaword": {
+      "label": "確認密碼",
+      "placeholder": "確認密碼"
     }
+  },
+  "back": {
+    "label": "← 返回上一頁"
+  },
+  "button": {
+    "label": "送出"
+  },
+  "link": {
+    "label": "登入"
   }
 }

@@ -1,25 +1,23 @@
 {
-  "signin": {
-    "title": "登入 IELTS7 線上平台",
-    "text": "還沒有帳號嗎？",
-    "inputs": {
-      "email": {
-        "label": "信箱",
-        "placeholder": "信箱"
-      },
-      "password": {
-        "label": "密碼",
-        "placeholder": "密碼"
-      }
+  "title": "登入 IELTS7 線上平台",
+  "text": "還沒有帳號嗎？",
+  "fields": {
+    "email": {
+      "label": "信箱",
+      "placeholder": "信箱"
     },
-    "back": {
-      "label": "← 返回上一頁"
-    },
-    "button": {
-      "label": "登入"
-    },
-    "link": {
-      "label": "註冊"
+    "password": {
+      "label": "密碼",
+      "placeholder": "密碼"
     }
+  },
+  "back": {
+    "label": "← 返回上一頁"
+  },
+  "button": {
+    "label": "登入"
+  },
+  "link": {
+    "label": "註冊"
   }
 }

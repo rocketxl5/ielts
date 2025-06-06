@@ -1,41 +1,39 @@
 {
-  "signup": {
-    "title": "Create your IELTS7 online account",
-    "text": "Already have an account?",
-    "inputs": {
-      "email": {
-        "label": "Email",
-        "placeholder": "Email"
-      },
-      "code": {
-        "label": "Verification Code",
-        "placeholder": "Code"
-      },
-      "first_name": {
-        "label": "First Name",
-        "placeholder": "First Name"
-      },
-      "last_name": {
-        "label": "Last Name",
-        "placeholder": "Last Name"
-      },
-      "password": {
-        "label": "Password",
-        "placeholder": "Password"
-      },
-      "confirm_passaword": {
-        "label": "Confirm Password",
-        "placeholder": "Confirm Password"
-      }
+  "title": "Create your IELTS7 online account",
+  "text": "Already have an account?",
+  "fields": {
+    "email": {
+      "label": "Email",
+      "placeholder": "Email"
     },
-    "back": {
-      "label": "← Back to previous page"
+    "code": {
+      "label": "Verification Code",
+      "placeholder": "Code"
     },
-    "button": {
-      "label": "Submit"
+    "first_name": {
+      "label": "First Name",
+      "placeholder": "First Name"
     },
-    "link": {
-      "label": "Sign In"
+    "last_name": {
+      "label": "Last Name",
+      "placeholder": "Last Name"
+    },
+    "password": {
+      "label": "Password",
+      "placeholder": "Password"
+    },
+    "confirm_passaword": {
+      "label": "Confirm Password",
+      "placeholder": "Confirm Password"
     }
+  },
+  "back": {
+    "label": "← Back to previous page"
+  },
+  "button": {
+    "label": "Submit"
+  },
+  "link": {
+    "label": "Sign In"
   }
 }

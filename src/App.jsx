@@ -21,8 +21,7 @@ export function App() {
             <Route path="courses/:name" element={<Page.Course />} />
             <Route path="mocktests" element={<Page.MockTests />} />
             <Route path="mocktests/:name" element={<Page.MockTest />} />
-            <Route path="signin" element={<Page.Signin />} />
-            <Route path="signup" element={<Page.Signup />} />
+            <Route path=":type" element={<Page.AuthForm />} />
             <Route path="teachers" element={<Page.Teachers />} />
             <Route path="teachers/:name" element={<Page.Teacher />} />
             <Route path="careers" element={<Page.Careers />} />

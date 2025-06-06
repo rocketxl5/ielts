@@ -10,17 +10,9 @@
 // import sitemap from './public/SITEMAP.zh.json'
 // import teachers from './public/TEACHERS.zh.json'
 import privacy from './public/PRIVACY.zh.json'
-import signin from './public/SIGNIN.zh.json'
-import signup from './public/SIGNUP.zh.json'
 import terms from './public/TERMS.zh.json'
 
 const PAGES = {
-    signin: {
-        page: signin.page
-    },
-    signup: {
-        page: signup.page
-    },
     terms: {
         page: terms.page
     },

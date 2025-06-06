@@ -1,16 +1,11 @@
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
-import { Input, Logo, PageWrapper } from '@components';
+import { Input, Logo } from '@components';
 import { useGoBack } from '@/hooks';
-import { useTranslationContext } from '@contexts';
-import { logo } from '@images';
+import { logoDark } from '@images';
 
-const Signup = () => {
-  const { translate } = useTranslationContext();
-  const signup = translate('signup.page');
-  const { button, inputs, link, text, title } = signup;
+const Signup = ({ back, button, fields, link, text, title }) => {
   const goBack = useGoBack();
-
   const [form, setForm] = useState({
     email: '',
     code: '',
@@ -35,23 +30,19 @@ const Signup = () => {
   };
 
   return (
-    <PageWrapper hasTitle={false}>
-      <form
-        onSubmit={handleSubmit}
-        className="max-w-sm mx-auto p-6 bg-white rounded-xl shadow space-y-4"
-      >
-        {/* 👇 Back link */}
-        <button
-          type="button"
-          onClick={goBack}
-          className="mb-6 text-sm text-gray-600 hover:underline"
-        >
-          ← Back to previous page
-        </button>
-        <div className="pb-4 w-3/5 mx-auto">
-          <Logo logo={logo} isNav={false} />
-        </div>
-        {inputs.map(({ name, ...rest }) => (
+    <form
+      onSubmit={handleSubmit}
+      className="max-w-sm mx-auto p-6 bg-white rounded-xl shadow space-y-4"
+    >
+      {/* 👇 Back link */}
+      <button type="button" onClick={goBack} className={back.className}>
+        {back.label}
+      </button>
+      <div className="pb-4 w-3/5 mx-auto">
+        <Logo logo={logoDark} isNav={false} />
+      </div>
+      <div className="space-y-4 pb-4">
+        {fields.map(({ name, ...rest }) => (
           <Input
             key={name}
             name={name}
@@ -60,22 +51,17 @@ const Signup = () => {
             onChange={handleChange}
           />
         ))}
-
-        <button
-          type="submit"
-          // className="w-full py-2 px-4 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition"
-          className={button.className}
-        >
-          {button.label}
-        </button>
-        <p className="text-sm text-center text-gray-600">
-          {text}
-          <Link to={link.to} className="ml-2 text-sky-700 hover:underline">
-            {link.label}
-          </Link>
-        </p>
-      </form>
-    </PageWrapper>
+      </div>
+      <button type="submit" className={`mb-4 ${button.className}`}>
+        {button.label}
+      </button>
+      <p className="text-sm text-center text-gray-600">
+        {text}
+        <Link to={link.to} className="ml-2 text-sky-700 hover:underline">
+          {link.label}
+        </Link>
+      </p>
+    </form>
   );
 };
 

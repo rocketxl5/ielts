@@ -1,13 +1,11 @@
 import signin from './auth/SIGNIN.data.json'
 import signup from './auth/SIGNUP.data.json'
 
-const FORM = {
-    signin: {
-        form: signin
-    },
-    signup: {
-        form: signup
-    } 
+const FORMS = {
+    auth: {
+        signin,
+        signup
+    }
 }
 
-export default FORM;
+export default FORMS

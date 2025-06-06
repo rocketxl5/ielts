@@ -1,18 +1,16 @@
 {
-  "signin": {
-    "type": "signin",
-    "inputs": [
-      { "type": "email", "name": "email" },
-      { "type": "password", "name": "password" }
-    ],
-    "back": {
-      "className": "back-btn"
-    },
-    "button": {
-      "className": "primary-btn__large"
-    },
-    "link": {
-      "to": "/signup"
-    }
+  "type": "signin",
+  "fields": [
+    { "type": "email", "name": "email" },
+    { "type": "password", "name": "password" }
+  ],
+  "back": {
+    "className": "back-btn"
+  },
+  "button": {
+    "className": "primary-btn__large"
+  },
+  "link": {
+    "to": "/signup"
   }
 }

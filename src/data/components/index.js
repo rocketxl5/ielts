@@ -1,6 +1,8 @@
 import heroSlides from './hero/SLIDES.json'
 import course from './cards/COURSE.data.json'
 import mocktest from './cards/MOCKTEST.data.json'
+import singinform from './forms/auth/SIGNIN.data.json'
+import signup from './forms/auth/SIGNUP.data.json'
 import socialIcons from './icon/SOCIAL.json'
 import appIcons from './icon/NAV.json'
 import forms from './forms/index.js'
@@ -17,7 +19,12 @@ const COMPONENTS = {
     social: {
         icon: socialIcons.social.icon
     },
-    ...forms
+    signin: {
+        form: forms.auth.signin
+    },
+    signup: {
+        form: forms.auth.signup
+    }
 }
 
 export default COMPONENTS
