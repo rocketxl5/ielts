@@ -1,8 +1,18 @@
 {
   "type": "signin",
   "fields": [
-    { "type": "email", "name": "email" },
-    { "type": "password", "name": "password" }
+    {
+      "type": "email",
+      "name": "email",
+      "autoComplete": "email",
+      "isRequired": true
+    },
+    {
+      "type": "password",
+      "name": "password",
+      "autoComplete": "password",
+      "isRequired": true
+    }
   ],
   "back": {
     "className": "back-btn"

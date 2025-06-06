@@ -1,4 +1,5 @@
 export { Arrows } from './Arrows';
+export { BlurImage } from './Image/BlurImage';
 export { Bullet } from './Bullet';
 export { Button } from './Button';
 export { CardGrid } from './CardGrid';
@@ -6,9 +7,9 @@ export { CardWrapper as Card } from './Card/CardWrapper';
 export { Carousel } from './Carousel/Carousel';
 export { FormWrapper as Form } from './Form/FormWrapper';
 export { Icon } from './Icon/Icon';
-export { Input } from './Input/Input';
-export { BlurImage } from './Image/BlurImage';
+export { Input } from './Input';
 export { Indicators } from './Indicators';
+export { Label } from './Label';
 export { LinkBtn } from './Link/LinkBtn';
 export { LinkIcon } from './Link/LinkIcon';
 export { ListItem } from './ListItem/ListItem';

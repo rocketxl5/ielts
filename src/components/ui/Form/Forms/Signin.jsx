@@ -1,6 +1,6 @@
 import { useState } from 'react';
 import { Link } from 'react-router-dom';
-import { Input, Logo } from '@components';
+import { Input, Label, Logo } from '@components';
 import { useGoBack } from '@/hooks';
 import { logoDark } from '@images';
 
@@ -38,14 +38,18 @@ const Signin = ({ button, back, fields, link, text, title }) => {
         <Logo logo={logoDark} isNav={false} />
       </div>
       <div className="space-y-4 pb-4">
-        {fields.map(({ name, ...rest }) => (
-          <Input
-            key={name}
-            name={name}
-            {...rest}
-            value={form[name]}
-            onChange={handleChange}
-          />
+        {fields.map(({ name, label, isRequired, ...rest }) => (
+          <div key={name}>
+            <Label htmlFor={name} required={isRequired}>
+              {label}
+            </Label>
+            <Input
+              name={name}
+              {...rest}
+              value={form[name]}
+              onChange={handleChange}
+            />
+          </div>
         ))}
       </div>
 
