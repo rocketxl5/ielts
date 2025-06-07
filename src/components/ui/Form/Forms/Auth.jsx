@@ -2,27 +2,24 @@ import { Link } from 'react-router-dom';
 import { Input, Label, Logo } from '@components';
 import { useAuthForm, useGoBack } from '@/hooks';
 import { logoDark } from '@images';
-
-const FIELD_SETS = {
-  signin: [],
-  signup: []
-};
-
-  const handleAuthSubmit = async (formData) => {
-    // Submit to backend or validate
-    console.log('Form submitted:', formData);
-    // throw { fieldErrors: { email: 'Email already in use' } }; // example error
-  }
+import { setSchema, submitAuthForm, validateAuthForm } from './utils';
 
 const Auth = ({ back, button, fields, link, text, title, type }) => {
   const goBack = useGoBack();
-  const {
-    form,
-    errors,
-    handleChange,
-    handleSubmit,
-    isSubmitting,
-  } = useAuthForm(fields, handleAuthSubmit);
+
+  const handleAuthSubmit = async (formData) => {
+    const schema = setSchema(fields);
+    const validationErrors = validateAuthForm(formData, schema);
+    if (Object.keys(validationErrors).length > 0) {
+      throw { fieldErrors: validationErrors };
+    }
+    await submitAuthForm(formData, type); // passing type in case submit depends on it
+  };
+
+  const { form, errors, handleChange, handleSubmit, isSubmitting } =
+    useAuthForm(fields, handleAuthSubmit);
+
+  const schema = setSchema(fields);
 
   return (
     <form
@@ -52,7 +49,11 @@ const Auth = ({ back, button, fields, link, text, title, type }) => {
         ))}
       </div>
 
-      <button type="submit" className={`mb-4 ${button.className}`}  disabled={isSubmitting}>
+      <button
+        type="submit"
+        className={`mb-4 ${button.className}`}
+        disabled={isSubmitting}
+      >
         {!isSubmitting ? button.label : 'Submitting...'}
       </button>
       <p className="text-sm text-center text-gray-600">
@@ -65,4 +66,4 @@ const Auth = ({ back, button, fields, link, text, title, type }) => {
   );
 };
 
-export default Auth
+export default Auth;

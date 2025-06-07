@@ -1,5 +1,5 @@
 import { useCallback, useState } from 'react';
-
+// onSubmit generic placeholder for any function passed to useAuthForm as 2nd argument
 export const useAuthForm = (fields, onSubmit) => {
   const getInitialState = useCallback(() => {
     return fields.reduce((acc, { name }) => {
@@ -48,8 +48,8 @@ export const useAuthForm = (fields, onSubmit) => {
     isSubmitting,
     handleChange,
     handleSubmit,
-    resetForm,
-    setForm,
-    setErrors,
+    // resetForm,
+    // setForm,
+    // setErrors,
   };
 };
