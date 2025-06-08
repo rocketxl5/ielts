@@ -1,3 +1,4 @@
+import { useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import { Input, Label, Logo } from '@components';
 import { useAuthForm, useGoBack } from '@/hooks';
@@ -10,21 +11,32 @@ const Auth = ({ back, button, fields, link, text, title, type }) => {
   const handleAuthSubmit = async (formData) => {
     const schema = setSchema(fields);
     const validationErrors = validateAuthForm(formData, schema);
+
     if (Object.keys(validationErrors).length > 0) {
       throw { fieldErrors: validationErrors };
     }
     await submitAuthForm(formData, type); // passing type in case submit depends on it
   };
 
-  const { form, errors, handleChange, handleSubmit, isSubmitting } =
-    useAuthForm(fields, handleAuthSubmit);
+  const {
+    form,
+    errors,
+    handleChange,
+    handleSubmit,
+    isSubmitting,
+    resetForm,
+    setErrors,
+  } = useAuthForm(fields, handleAuthSubmit);
 
-  const schema = setSchema(fields);
+  useEffect(() => {
+    resetForm(); // Clears form when switching between 'signin' and 'signup'
+  }, [type]);
 
   return (
     <form
       onSubmit={handleSubmit}
       className="max-w-sm mx-auto p-6 bg-white rounded-xl shadow space-y-4"
+      noValidate
     >
       {/* 👇 Back link */}
       <button type="button" onClick={goBack} className={back.className}>
@@ -34,19 +46,25 @@ const Auth = ({ back, button, fields, link, text, title, type }) => {
         <Logo logo={logoDark} isNav={false} />
       </div>
       <div className="space-y-4 pb-4">
-        {fields.map(({ name, label, isRequired, ...rest }) => (
-          <div key={name} className="w-full">
-            <Label htmlFor={name} required={isRequired}>
-              {label}
-            </Label>
-            <Input
-              name={name}
-              value={form[name]}
-              onChange={handleChange}
-              {...rest}
-            />
-          </div>
-        ))}
+        {fields.map(({ name, label, isRequired, ...rest }) => {
+          const errorMessage = errors[name];
+          return (
+            <div key={name} className="w-full">
+              <Label
+                htmlFor={name}
+                required={isRequired}
+                label={!errorMessage ? label : errorMessage}
+                hasError={!!errorMessage}
+              ></Label>
+              <Input
+                name={name}
+                value={form[name] ?? ''}
+                onChange={handleChange}
+                {...rest}
+              />
+            </div>
+          );
+        })}
       </div>
 
       <button

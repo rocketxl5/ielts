@@ -16,9 +16,9 @@ export const authValidationSchema = {
   },
   password: {
     required: true,
-    pattern: /^(?=.*[A-Z])(?=.*[!@#$%^&*])(?=.{8,})/,
+    pattern: /^(?=.*[A-Z])(?=.*[!@#$%&*_?])(?=.{8,})/,
     patternMessage:
-      'Password must be at least 8 characters with 1 uppercase and 1 special character',
+      'Password must be at least 8 characters with 1 uppercase and 1 special character: !?_@#$%&*',
   },
   confirm_password: {
     required: true,

@@ -48,8 +48,8 @@ export const useAuthForm = (fields, onSubmit) => {
     isSubmitting,
     handleChange,
     handleSubmit,
-    // resetForm,
-    // setForm,
-    // setErrors,
+    resetForm,
+    setForm,
+    setErrors,
   };
 };

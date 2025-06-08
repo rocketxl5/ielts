@@ -9,7 +9,7 @@ export function validateAuthForm(values, schema) {
 
     // Required check
     if (rules.required && !value) {
-      errors[field] = `${capitalize(field.replace('_', ' '))} is required.`;
+      errors[field] = `${capitalize(field.replace('_', ' '))} is required`;
       continue; // skip other checks if required fails
     }
 
@@ -23,7 +23,7 @@ export function validateAuthForm(values, schema) {
     if (rules.matchesField) {
       const matchValue = values[rules.matchesField] || '';
       if (value !== matchValue) {
-        errors[field] = rules.matchMessage || `${capitalize(field)} does not match.`;
+        errors[field] = rules.matchMessage || `${capitalize(field)} does not match`;
       }
     }
   }

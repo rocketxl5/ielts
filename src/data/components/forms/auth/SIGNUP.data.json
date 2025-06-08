@@ -6,7 +6,7 @@
     { "type": "first_name", "name": "first_name" },
     { "type": "last_name", "name": "last_name" },
     { "type": "password", "name": "password" },
-    { "type": "confirm_passaword", "name": "confirm_passaword" }
+    { "type": "password", "name": "confirm_passaword" }
   ],
   "back": {
     "className": "back-btn"
