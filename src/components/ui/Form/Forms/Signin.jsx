@@ -39,7 +39,7 @@ const Signin = ({ button, back, fields, link, text, title }) => {
       </div>
       <div className="space-y-4 pb-4">
         {fields.map(({ name, label, isRequired, ...rest }) => (
-          <div key={name}>
+          <div key={name} className="w-full">
             <Label htmlFor={name} required={isRequired}>
               {label}
             </Label>

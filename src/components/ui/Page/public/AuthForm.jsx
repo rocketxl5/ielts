@@ -6,5 +6,5 @@ export const AuthForm = () => {
   const { translate } = useTranslationContext();
   const form = translate(`${type}.form`);
 
-  return <PageWrapper asTitle={false}>{<Form form={form} />}</PageWrapper>;
+  return <PageWrapper asTitle={false}>{<Form.Auth {...form} />}</PageWrapper>;
 };

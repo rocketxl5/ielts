@@ -1,9 +1,8 @@
-import { Forms } from './Forms.jsx';
+import { Forms } from './Forms.lazy.jsx';
 import { withSuspense } from '@hoc';
 import { capitalize } from '@utils';
 
-export const FormWrapper = ({ form }) => {
-  const { type, ...rest } = form;
+export const Form = ({ type, form }) => {
   const Component = Forms[capitalize(type)];
 
   if (!Component) {
@@ -11,5 +10,6 @@ export const FormWrapper = ({ form }) => {
     return null;
   }
 
-  return <Component {...rest} />;
+  // return <Component {...form} />;
+  return <></>;
 };

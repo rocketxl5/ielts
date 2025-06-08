@@ -1,0 +1,87 @@
+import { useEffect } from 'react';
+import { Link } from 'react-router-dom';
+import { Input, Label, Logo } from '@components';
+import { useAuthForm, useGoBack } from '@/hooks';
+import { logoDark } from '@images';
+import { setSchema, submitAuthForm, validateAuthForm } from './utils';
+
+const Auth = ({ back, button, fields, link, text, title, type }) => {
+  const goBack = useGoBack();
+
+  const handleAuthSubmit = async (formData) => {
+    const schema = setSchema(fields);
+    const validationErrors = validateAuthForm(formData, schema);
+
+    if (Object.keys(validationErrors).length > 0) {
+      throw { fieldErrors: validationErrors };
+    }
+    await submitAuthForm(formData, type); // passing type in case submit depends on it
+  };
+
+  const {
+    form,
+    errors,
+    handleChange,
+    handleSubmit,
+    isSubmitting,
+    resetForm,
+    setErrors,
+  } = useAuthForm(fields, handleAuthSubmit);
+
+  useEffect(() => {
+    resetForm(); // Clears form when switching between 'signin' and 'signup'
+  }, [type]);
+
+  return (
+    <form
+      onSubmit={handleSubmit}
+      className="max-w-sm mx-auto p-6 bg-white rounded-xl shadow space-y-4"
+      noValidate
+    >
+      {/* 👇 Back link */}
+      <button type="button" onClick={goBack} className={back.className}>
+        {back.label}
+      </button>
+      <div className="pb-4 w-3/5 mx-auto">
+        <Logo logo={logoDark} isNav={false} />
+      </div>
+      <div className="space-y-4 pb-4">
+        {fields.map(({ name, label, isRequired, ...rest }) => {
+          const errorMessage = errors[name];
+          return (
+            <div key={name} className="w-full">
+              <Label
+                htmlFor={name}
+                required={isRequired}
+                label={!errorMessage ? label : errorMessage}
+                hasError={!!errorMessage}
+              ></Label>
+              <Input
+                name={name}
+                value={form[name] ?? ''}
+                onChange={handleChange}
+                {...rest}
+              />
+            </div>
+          );
+        })}
+      </div>
+
+      <button
+        type="submit"
+        className={`mb-4 ${button.className}`}
+        disabled={isSubmitting}
+      >
+        {!isSubmitting ? button.label : 'Submitting...'}
+      </button>
+      <p className="text-sm text-center text-gray-600">
+        {text}
+        <Link to={link.to} className="ml-2 text-sky-700 hover:underline">
+          {link.label}
+        </Link>
+      </p>
+    </form>
+  );
+};
+
+export default Auth;

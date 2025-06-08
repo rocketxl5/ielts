@@ -5,7 +5,7 @@ export { Button } from './Button';
 export { CardGrid } from './CardGrid';
 export { CardWrapper as Card } from './Card/CardWrapper';
 export { Carousel } from './Carousel/Carousel';
-export { FormWrapper as Form } from './Form/FormWrapper';
+export { Form } from './Form';
 export { Icon } from './Icon/Icon';
 export { Input } from './Input';
 export { Indicators } from './Indicators';
