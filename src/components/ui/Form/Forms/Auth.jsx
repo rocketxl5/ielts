@@ -6,13 +6,10 @@ import { logoDark } from '@images';
 import { submitAuthForm, validateAuthForm } from './utils';
 
 const Auth = ({ back, button, fields, link, text, title, type }) => {
-  console.log(fields);
-
   const goBack = useGoBack();
 
   const handleAuthSubmit = async (formData) => {
     const validationErrors = validateAuthForm(formData, fields);
-
     if (Object.keys(validationErrors).length > 0) {
       throw { fieldErrors: validationErrors };
     }
@@ -47,27 +44,38 @@ const Auth = ({ back, button, fields, link, text, title, type }) => {
         <Logo logo={logoDark} isNav={false} />
       </div>
       <div className="space-y-4 pb-4">
-        {fields.map(({ name, label, isRequired, type, ...rest }) => {
-          const errorMessage = errors[name];
-          return (
-            <div key={name} className="w-full">
-              <Label
-                htmlFor={name}
-                required={isRequired}
-                label={!errorMessage ? label : errorMessage}
-                hasError={!!errorMessage}
-              ></Label>
-              <Input
-                name={name}
-                value={form[name] ?? ''}
-                onChange={handleChange}
-                {...rest}
-              />
-            </div>
-          );
-        })}
+        {fields.map(
+          ({
+            name,
+            label,
+            isRequired,
+            invalidMsg,
+            matchesField,
+            matchMsg,
+            requiredMsg,
+            type,
+            ...rest
+          }) => {
+            const errorMessage = errors[name];
+            return (
+              <div key={name} className="w-full">
+                <Label
+                  htmlFor={name}
+                  required={isRequired}
+                  label={!errorMessage ? label : errorMessage}
+                  hasError={!!errorMessage}
+                ></Label>
+                <Input
+                  name={name}
+                  value={form[name] ?? ''}
+                  onChange={handleChange}
+                  {...rest}
+                />
+              </div>
+            );
+          }
+        )}
       </div>
-
       <button
         type="submit"
         className={`mb-4 ${button.className}`}
