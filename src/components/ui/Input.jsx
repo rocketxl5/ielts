@@ -1,5 +1,5 @@
 export const Input = ({
-  type = 'text',
+  inputType = 'text',
   value,
   onChange,
   placeholder = '',
@@ -17,7 +17,7 @@ export const Input = ({
     <input
       id={inputId}
       name={name}
-      type={type}
+      type={inputType}
       value={value}
       onChange={onChange}
       placeholder={placeholder}

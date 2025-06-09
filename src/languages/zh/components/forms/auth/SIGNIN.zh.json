@@ -1,23 +1,26 @@
 {
-  "title": "登入 IELTS7 線上平台",
-  "text": "還沒有帳號嗎？",
+  "title": "登录 IELTS7 在线",
+  "text": "还没有账号？",
   "fields": {
     "email": {
-      "label": "信箱",
-      "placeholder": "信箱"
+      "label": "电子邮箱",
+      "placeholder": "电子邮箱",
+      "requiredMsg": "电子邮箱为必填项。",
+      "invalidMsg": "请输入有效的电子邮箱地址。"
     },
     "password": {
-      "label": "密碼",
-      "placeholder": "密碼"
+      "label": "密码",
+      "placeholder": "密码",
+      "requiredMsg": "密码为必填项。"
     }
   },
   "back": {
-    "label": "← 返回上一頁"
+    "label": "← 返回上一页"
   },
   "button": {
-    "label": "登入"
+    "label": "登录"
   },
   "link": {
-    "label": "註冊"
+    "label": "注册"
   }
 }

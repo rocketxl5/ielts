@@ -1,32 +1,48 @@
 import { capitalize } from '@utils';
 
-export function validateAuthForm(values, schema) {
+export function validateAuthForm(values, fields) {
   const errors = {};
 
-  for (const field in schema) {
-    const rules = schema[field];
-    const value = values[field]?.trim() || '';
+  for (const field of fields) {
+    console.log(field);
 
-    // Required check
-    if (rules.required && !value) {
-      errors[field] = `${capitalize(field.replace('_', ' '))} is required`;
-      continue; // skip other checks if required fails
-    }
+    const {
+      name,
+      isRequired = false,
+      pattern,
+      matchesField,
+      requiredMsg,
+      invalidMsg,
+      matchMsg
+    } = field;
+    // console.log(requiredMsg);
 
-    // Pattern check
-    if (rules.pattern && value && !rules.pattern.test(value)) {
-      errors[field] = rules.patternMessage || `Invalid ${capitalize(field)}`;
+    const value = (values[name] || '').trim();
+
+    // Required validation
+    if (isRequired && !value) {
+      errors[name] = requiredMsg || `${capitalize(name)} is required.`;
       continue;
     }
 
-    // Match another field check (like confirm_password)
-    if (rules.matchesField) {
-      const matchValue = values[rules.matchesField] || '';
+    // Pattern validation
+    if (pattern && value) {
+      const regex = new RegExp(pattern);
+      if (!regex.test(value)) {
+        errors[name] = invalidMsg || `Invalid ${capitalize(name)}.`;
+        continue;
+      }
+    }
+
+    // Match another field (e.g., confirm password)
+    if (matchesField) {
+      const matchValue = values[matchesField] || '';
       if (value !== matchValue) {
-        errors[field] = rules.matchMessage || `${capitalize(field)} does not match`;
+        errors[name] = matchMsg || `${capitalize(name)} does not match.`;
       }
     }
   }
 
   return errors;
 }
+

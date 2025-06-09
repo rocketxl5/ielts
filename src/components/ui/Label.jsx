@@ -1,4 +1,4 @@
-export const Label = ({ htmlFor, required, label, hasError }) => {
+export const Label = ({ htmlFor, label, hasError }) => {
   return (
     <label
       htmlFor={htmlFor}
@@ -7,7 +7,6 @@ export const Label = ({ htmlFor, required, label, hasError }) => {
       }`}
     >
       {label}
-      {required && <span className="text-red-500 ml-1">*</span>}
     </label>
   );
 };
