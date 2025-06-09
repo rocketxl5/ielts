@@ -4,27 +4,38 @@
   "fields": {
     "email": {
       "label": "Email",
-      "placeholder": "Email"
+      "placeholder": "Email",
+      "requiredMsg": "Email is required.",
+      "invalidMsg": "Please enter a valid email address."
     },
     "code": {
       "label": "Verification Code",
-      "placeholder": "Code"
+      "placeholder": "Code",
+      "requiredMsg": "Verification code is required."
     },
     "first_name": {
       "label": "First Name",
-      "placeholder": "First Name"
+      "placeholder": "First Name",
+      "requiredMsg": "First name is required.",
+      "invalidMsg": "First name must be at least 2 letters."
     },
     "last_name": {
       "label": "Last Name",
-      "placeholder": "Last Name"
+      "placeholder": "Last Name",
+      "requiredMsg": "Last name is required.",
+      "invalidMsg": "Last name must be at least 2 letters."
     },
     "password": {
       "label": "Password",
-      "placeholder": "Password"
+      "placeholder": "Password",
+      "requiredMsg": "Password is required.",
+      "invalidMsg": "Password must be at least 8 characters with 1 uppercase letter and 1 special character."
     },
-    "confirm_passaword": {
+    "confirm_password": {
       "label": "Confirm Password",
-      "placeholder": "Confirm Password"
+      "placeholder": "Password",
+      "requiredMsg": "Please confirm your password.",
+      "matchMsg": "Passwords do not match."
     }
   },
   "back": {

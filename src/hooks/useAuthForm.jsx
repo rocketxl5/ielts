@@ -26,6 +26,8 @@ export const useAuthForm = (fields, onSubmit) => {
       // Optional: insert client-side validation here
       await onSubmit(form); // Call the user-defined submit handler
     } catch (err) {
+      console.log(err);
+      
       // Optional: handle submission errors
       if (err?.fieldErrors) {
         setErrors(err.fieldErrors);

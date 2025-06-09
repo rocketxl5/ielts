@@ -1,12 +1,46 @@
 {
   "type": "signup",
   "fields": [
-    { "type": "email", "name": "email" },
-    { "type": "code", "name": "code" },
-    { "type": "first_name", "name": "first_name" },
-    { "type": "last_name", "name": "last_name" },
-    { "type": "password", "name": "password" },
-    { "type": "password", "name": "confirm_passaword" }
+    {
+      "type": "email",
+      "inputType": "email",
+      "name": "email",
+      "autoComplete": "email",
+      "isRequired": true,
+      "pattern": "^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$"
+    },
+    {
+      "type": "first_name",
+      "inputType": "text",
+      "name": "first_name",
+      "autoComplete": "given-name",
+      "isRequired": true,
+      "pattern": "^[a-zA-Z]{2,}$"
+    },
+    {
+      "type": "last_name",
+      "inputType": "text",
+      "name": "last_name",
+      "autoComplete": "family-name",
+      "isRequired": true,
+      "pattern": "^[a-zA-Z]{2,}$"
+    },
+    {
+      "type": "password",
+      "inputType": "password",
+      "name": "password",
+      "autoComplete": "new-password",
+      "isRequired": true,
+      "pattern": "^(?=.*[A-Z])(?=.*[!@#$%^&*])(?=.{8,})"
+    },
+    {
+      "type": "confirm_password",
+      "inputType": "password",
+      "name": "confirm_password",
+      "autoComplete": "confirm-password",
+      "isRequired": true,
+      "matchesField": "password"
+    }
   ],
   "back": {
     "className": "back-btn"

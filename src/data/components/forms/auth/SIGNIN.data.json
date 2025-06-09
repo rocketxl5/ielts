@@ -3,12 +3,15 @@
   "fields": [
     {
       "type": "email",
+      "inputType": "email",
       "name": "email",
       "autoComplete": "email",
-      "isRequired": true
+      "isRequired": true,
+      "pattern": "^[^\\s@]+@[^\\s@]+\\.[^\\s@]+$"
     },
     {
       "type": "password",
+      "inputType": "password",
       "name": "password",
       "autoComplete": "password",
       "isRequired": true

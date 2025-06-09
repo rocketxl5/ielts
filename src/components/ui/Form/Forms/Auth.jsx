@@ -3,14 +3,15 @@ import { Link } from 'react-router-dom';
 import { Input, Label, Logo } from '@components';
 import { useAuthForm, useGoBack } from '@/hooks';
 import { logoDark } from '@images';
-import { setSchema, submitAuthForm, validateAuthForm } from './utils';
+import { submitAuthForm, validateAuthForm } from './utils';
 
 const Auth = ({ back, button, fields, link, text, title, type }) => {
+  console.log(fields);
+
   const goBack = useGoBack();
 
   const handleAuthSubmit = async (formData) => {
-    const schema = setSchema(fields);
-    const validationErrors = validateAuthForm(formData, schema);
+    const validationErrors = validateAuthForm(formData, fields);
 
     if (Object.keys(validationErrors).length > 0) {
       throw { fieldErrors: validationErrors };
@@ -46,7 +47,7 @@ const Auth = ({ back, button, fields, link, text, title, type }) => {
         <Logo logo={logoDark} isNav={false} />
       </div>
       <div className="space-y-4 pb-4">
-        {fields.map(({ name, label, isRequired, ...rest }) => {
+        {fields.map(({ name, label, isRequired, type, ...rest }) => {
           const errorMessage = errors[name];
           return (
             <div key={name} className="w-full">

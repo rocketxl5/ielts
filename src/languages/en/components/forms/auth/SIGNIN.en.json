@@ -4,11 +4,14 @@
   "fields": {
     "email": {
       "label": "Email",
-      "placeholder": "Email"
+      "placeholder": "Email",
+      "required": "Email is required.",
+      "pattern": "Please enter a valid email address."
     },
     "password": {
       "label": "Password",
-      "placeholder": "Password"
+      "placeholder": "Password",
+      "required": "Password is required."
     }
   },
   "back": {
