@@ -4,8 +4,6 @@ export function validateAuthForm(values, fields) {
   const errors = {};
 
   for (const field of fields) {
-    console.log(field);
-
     const {
       name,
       isRequired = false,
@@ -15,7 +13,6 @@ export function validateAuthForm(values, fields) {
       invalidMsg,
       matchMsg
     } = field;
-    // console.log(requiredMsg);
 
     const value = (values[name] || '').trim();
 
