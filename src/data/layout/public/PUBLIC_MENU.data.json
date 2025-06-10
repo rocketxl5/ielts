@@ -84,21 +84,21 @@
         "titleStyle": "main-title",
         "submenu": [
           {
-            "type": "steven",
-            "url": "/teachers/steven-tessier",
-            "titleKey": "public.menu.teachers.submenu.steven",
+            "type": "booking",
+            "url": "/teachers/booking",
+            "titleKey": "public.menu.teachers.submenu.booking",
             "titleStyle": "main-title"
           },
           {
-            "type": "shad",
-            "url": "/teachers/shad-gilbert",
-            "titleKey": "public.menu.teachers.submenu.shad",
+            "type": "learning",
+            "url": "/teachers/learning",
+            "titleKey": "public.menu.teachers.submenu.learning",
             "titleStyle": "main-title"
           },
           {
-            "type": "kate",
-            "url": "/teachers/kate-licup",
-            "titleKey": "public.menu.teachers.submenu.kate",
+            "type": "pricing",
+            "url": "/teachers/pricing",
+            "titleKey": "public.menu.teachers.submenu.pricing",
             "titleStyle": "main-title"
           }
         ]

@@ -4,7 +4,7 @@ import { Card } from '@components';
 const settings = {
   small: {
     visible: 1,
-    space: 0.25,
+    space: 0.175,
   },
   compact: {
     visible: 1,

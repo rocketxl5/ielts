@@ -57,17 +57,17 @@
         "label": "教师",
         "title": "教师",
         "submenu": {
-          "steven": {
-            "label": "Steven Tessier",
-            "title": "Steven Tessier"
+          "booking": {
+            "label": "預約",
+            "title": "預約教師"
           },
-          "shad": {
-            "label": "Shad Gilbert",
-            "title": "Shad Gilbert"
+          "learning": {
+            "label": "學習",
+            "title": "學習最重要的事"
           },
-          "kate": {
-            "label": "Kate Licup",
-            "title": "Kate Licup"
+          "pricing": {
+            "label": "價格",
+            "title": "彈性的收費方案"
           }
         }
       },

@@ -1,4 +1,4 @@
-import { CardGrid, Carousel, PageWrapper, Scroller } from '@components';
+import { CardGrid, Carousel, PageWrapper, Scroller, Card } from '@components';
 import { useTranslationContext } from '@contexts';
 
 export const Home = () => {
@@ -6,6 +6,8 @@ export const Home = () => {
   const slides = translate('hero.slide');
   const courses = translate('course');
   const mocktests = translate('mocktest');
+  const teachers = translate('teachers');
+  console.log(teachers);
 
   return (
     <div className="w-full">
@@ -14,7 +16,7 @@ export const Home = () => {
       {<Scroller {...courses} />}
       {<Scroller {...mocktests} />}
       <PageWrapper hasTitle={false}>
-
+        <Card type={'teacher'} />
       </PageWrapper>
     </div>
   );
