@@ -1,0 +1,86 @@
+{
+  "type": "",
+  "cards": [
+    {
+      "type": "",
+      "header": {
+        "image": {
+          "src": ""
+        }
+      },
+      "body": {},
+      "footer": {
+        "link": {
+          "className": "",
+          "to": "",
+          "titleKey": "",
+          "titleStyle": ""
+        },
+        "button": {}
+      }
+    },
+    {
+      "type": "",
+      "header": {
+        "image": {
+          "src": ""
+        }
+      },
+      "body": {},
+      "footer": {
+        "link": {
+          "className": "",
+          "to": "",
+          "titleKey": "",
+          "titleStyle": ""
+        },
+        "button": {
+          "className": "",
+          "product": ""
+        }
+      }
+    },
+    {
+      "type": "",
+      "header": {
+        "image": {
+          "src": ""
+        }
+      },
+      "body": {},
+      "footer": {
+        "link": {
+          "className": "",
+          "to": "",
+          "titleKey": "",
+          "titleStyle": ""
+        },
+        "button": {
+          "className": "",
+          "product": ""
+        }
+      }
+    },
+    {
+      "type": "",
+      "header": {
+        "image": {
+          "src": ""
+        }
+      },
+      "body": {},
+      "footer": {
+        "link": {
+          "className": "",
+          "to": "",
+          "titleKey": "",
+          "titleStyle": ""
+        },
+        "button": {
+          "className": "",
+          "product": ""
+        }
+      }
+    }
+  ]
+}

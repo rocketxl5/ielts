@@ -50,9 +50,10 @@ const Auth = ({ back, button, fields, link, text, title, type }) => {
             label,
             isRequired,
             invalidMsg,
-            matchesField,
             matchMsg,
             requiredMsg,
+            // spreading these props to prevent error in Input
+            matchesField,
             type,
             ...rest
           }) => {

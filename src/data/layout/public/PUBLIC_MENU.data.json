@@ -87,28 +87,19 @@
             "type": "steven",
             "url": "/teachers/steven-tessier",
             "titleKey": "public.menu.teachers.submenu.steven",
-            "titleStyle": "main-title",
-            "image": {
-              "src": "https://storage-school.ieltstaipei.com/ielts-dojo/production/user/ZDaTNQdqBQWPQVUS.png?t=0f58c8a"
-            }
+            "titleStyle": "main-title"
           },
           {
             "type": "shad",
             "url": "/teachers/shad-gilbert",
             "titleKey": "public.menu.teachers.submenu.shad",
-            "titleStyle": "main-title",
-            "image": {
-              "src": "https://storage-school.ieltstaipei.com/ielts-dojo/production/user/5QXZ7HiiF7ER3rLM.png?t=0f58c8a"
-            }
+            "titleStyle": "main-title"
           },
           {
             "type": "kate",
             "url": "/teachers/kate-licup",
             "titleKey": "public.menu.teachers.submenu.kate",
-            "titleStyle": "main-title",
-            "image": {
-              "src": "https://storage-school.ieltstaipei.com/ielts-dojo/production/user/D4nrCI0kapCx2FOk.jpg?t=0f58c8a"
-            }
+            "titleStyle": "main-title"
           }
         ]
       },

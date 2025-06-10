@@ -1,0 +1,131 @@
+{
+  "title": "",
+  "cards": {
+    "type_name_1": {
+      "header": {
+        "title": "",
+        "image": {
+          "alt": ""
+        }
+      },
+      "body": {
+        "title": "",
+        "text": ""
+      },
+      "footer": {
+        "link": {
+          "label": "",
+          "title": ""
+        },
+        "button": {
+          "label": ""
+        }
+      }
+    },
+    "type_name_2": {
+      "header": {
+        "title": "",
+        "image": {
+          "alt": ""
+        }
+      },
+      "body": {
+        "title": "",
+        "text": ""
+      },
+      "footer": {
+        "link": {
+          "label": "",
+          "title": ""
+        },
+        "button": {
+          "label": ""
+        }
+      }
+    },
+    "type_name_3": {
+      "header": {
+        "title": "",
+        "image": {
+          "alt": ""
+        }
+      },
+      "body": {
+        "title": "",
+        "text": ""
+      },
+      "footer": {
+        "link": {
+          "label": "",
+          "title": ""
+        },
+        "button": {
+          "label": ""
+        }
+      }
+    },
+    "type_name_4": {
+      "header": {
+        "title": "",
+        "image": {
+          "alt": ""
+        }
+      },
+      "body": {
+        "title": "",
+        "text": ""
+      },
+      "footer": {
+        "link": {
+          "label": "",
+          "title": ""
+        },
+        "button": {
+          "label": ""
+        }
+      }
+    },
+    "type_name_5": {
+      "header": {
+        "title": "",
+        "image": {
+          "alt": ""
+        }
+      },
+      "body": {
+        "title": "",
+        "text": ""
+      },
+      "footer": {
+        "link": {
+          "label": "",
+          "title": ""
+        },
+        "button": {
+          "label": ""
+        }
+      }
+    },
+    "type_name_6": {
+      "header": {
+        "title": "",
+        "image": {
+          "alt": ""
+        }
+      },
+      "body": {
+        "title": "",
+        "text": ""
+      },
+      "footer": {
+        "link": {
+          "label": "",
+          "title": ""
+        },
+        "button": {
+          "label": ""
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "title": "",
+  "cards": {
+    "teacher_01": {
+      "header": {
+        "title": "",
+        "image": {
+          "alt": "IELTS7 teacher"
+        }
+      },
+      "body": {
+        "title": "",
+        "text": ""
+      },
+      "footer": {
+        "link": {
+          "label": "",
+          "title": ""
+        },
+        "button": {
+          "label": ""
+        }
+      }
+    },
+    "teacher_02": {
+      "header": {
+        "title": "",
+        "image": {
+         "alt": "IELTS7 teacher"
+        }
+      },
+      "body": {
+        "title": "",
+        "text": ""
+      },
+      "footer": {
+        "link": {
+          "label": "",
+          "title": ""
+        },
+        "button": {
+          "label": ""
+        }
+      }
+    },
+    "teacher_03": {
+      "header": {
+        "title": "",
+        "image": {
+         "alt": "IELTS7 teacher"
+        }
+      },
+      "body": {
+        "title": "",
+        "text": ""
+      },
+      "footer": {
+        "link": {
+          "label": "",
+          "title": ""
+        },
+        "button": {
+          "label": ""
+        }
+      }
+    },
+    "teacher_04": {
+      "header": {
+        "title": "",
+        "image": {
+         "alt": "IELTS7 teacher"
+        }
+      },
+      "body": {
+        "title": "",
+        "text": ""
+      },
+      "footer": {
+        "link": {
+          "label": "",
+          "title": ""
+        },
+        "button": {
+          "label": ""
+        }
+      }
+    }
+  }
+}
