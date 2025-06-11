@@ -1,7 +1,7 @@
 import { Link } from 'react-router-dom';
 import { Title } from '@components';
 
-const Nav = ({ links, title }) => {
+const Legal = ({ links, title }) => {
   return (
     <section>
       <Title as="h2" className="article-title__left--light">
@@ -27,4 +27,4 @@ const Nav = ({ links, title }) => {
   );
 };
 
-export default Nav;
+export default Legal;

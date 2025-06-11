@@ -16,7 +16,11 @@ export const Home = () => {
       {<Carousel slideList={slides} />}
       {<Scroller {...courses} />}
       {<Scroller {...mocktests} />}
-      <PageWrapper hasTitle={false}></PageWrapper>
+      <PageWrapper hasTitle={false}>
+        {/* <Grid.Column>
+
+        </Grid.Column> */}
+      </PageWrapper>
     </div>
   );
 };
