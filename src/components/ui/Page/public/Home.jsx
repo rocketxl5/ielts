@@ -1,4 +1,4 @@
-import { Card, CardGrid, Carousel, PageWrapper, Scroller } from '@components';
+import { Card, Grid, Carousel, PageWrapper, Scroller } from '@components';
 import { useTranslationContext } from '@contexts';
 
 export const Home = () => {

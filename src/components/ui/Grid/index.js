@@ -1,7 +1,7 @@
 import { lazy } from 'react';
 import {withSuspense} from '@hoc';
 
-export const Grids = {
+export const Grid = {
   Default: withSuspense(lazy(() => import('./Layouts/Default'))),
   Split: withSuspense(lazy(() => import('./Layouts/Split'))),
   Masonry: withSuspense(lazy(() => import('./Layouts/Masonry'))),

@@ -1,6 +1,8 @@
 import { useState, useRef, useEffect, useMemo } from 'react';
 import { useViewportContext } from '@contexts';
 import { Card } from '@components';
+import { capitalize } from '@utils';
+
 const settings = {
   small: {
     visible: 1,
@@ -219,13 +221,14 @@ export const useScroller = (cardList, cardType) => {
 
   // Memoized rendering of cards to optimize re-renders
   const currentCards = useMemo(() => {
+    const CardComponent = Card[capitalize(cardType)];
+
     return extendedCards.map((card, i) => (
-      <Card
+      <CardComponent
         key={i}
         card={card}
         cardWidth={cardWidth}
         isScrollable={true}
-        type={cardType}
       />
     ));
   }, [extendedCards]);

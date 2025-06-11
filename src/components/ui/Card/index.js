@@ -1,10 +1,10 @@
-import { lazy } from 'react';
 import { withSuspense } from '@hoc';
+import { lazy } from 'react';
 
-export const Cards = {
+export const Card = {
   Course: withSuspense(lazy(() => import('./CardType/Course'))),
-  Mocktest: withSuspense(lazy(() => import('./CardType/Mocktest'))),
   Teacher: withSuspense(lazy(() => import('./CardType/Teacher'))),
+  Mocktest: withSuspense(lazy(() => import('./CardType/Mocktest'))),
   Testimonial: withSuspense(lazy(() => import('./CardType/Testimonial'))),
-  // ...
+  // Add more card types as needed
 };

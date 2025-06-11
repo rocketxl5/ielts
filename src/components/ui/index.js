@@ -2,9 +2,8 @@ export { Arrows } from './Arrows';
 export { BlurImage } from './Image/BlurImage';
 export { Bullet } from './Bullet';
 export { Button } from './Button';
-export { CardGrid } from './CardGrid/CardGrid';
-export { GridBase as Grid } from './CardGrid/GridBase'
-export { CardWrapper as Card } from './Card/CardWrapper';
+export { Grid } from './Grid';
+export { Card } from './Card';
 export { Carousel } from './Carousel/Carousel';
 export { Form } from './Form';
 export { Icon } from './Icon/Icon';
