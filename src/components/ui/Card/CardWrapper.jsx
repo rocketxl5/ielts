@@ -6,7 +6,7 @@ export const CardWrapper = ({ type, ...rest }) => {
   const Component = Cards[capitalize(type)];
 
   if (!Component) {
-    // console.warn(`Unknown card type: ${type}`);
+    console.warn(`Unknown card type: ${type}`);
     return null;
   }
 

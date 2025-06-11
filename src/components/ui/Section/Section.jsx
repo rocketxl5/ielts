@@ -1,24 +1,13 @@
-import { Suspense, lazy } from 'react';
-
-const registry = {
-  Nav: lazy(() => import('./Footer/Nav.jsx')),
-  Contact: lazy(() => import('./Footer/Contact.jsx')),
-  Social: lazy(() => import('./Footer/Social.jsx')),
-};
+import { Sections } from './Sections';
+import { capitalize } from '@utils';
 
 export const Section = {
-  Footer: ({ type, section }) => {
-    const Component = registry[type];
-
+  Footer: ({ type, ...rest }) => {
+    const Component = Sections[capitalize(type)];
     if (!Component) {
       console.warn(`Section component "${type}" not found.`);
       return null;
     }
-    const { key, ...rest } = section;
-    return (
-      <Suspense fallback={null}>
-        <Component {...rest} />
-      </Suspense>
-    );
+    return <Component {...rest} />;
   },
 };

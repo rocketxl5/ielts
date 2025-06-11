@@ -1,4 +1,4 @@
-import { CardGrid, Carousel, PageWrapper, Scroller, Card } from '@components';
+import { Card, CardGrid, Carousel, PageWrapper, Scroller } from '@components';
 import { useTranslationContext } from '@contexts';
 
 export const Home = () => {
@@ -7,6 +7,7 @@ export const Home = () => {
   const courses = translate('course');
   const mocktests = translate('mocktest');
   const teachers = translate('teachers');
+
   console.log(teachers);
 
   return (
@@ -15,9 +16,7 @@ export const Home = () => {
       {<Carousel slideList={slides} />}
       {<Scroller {...courses} />}
       {<Scroller {...mocktests} />}
-      <PageWrapper hasTitle={false}>
-        <Card type={'teacher'} />
-      </PageWrapper>
+      <PageWrapper hasTitle={false}></PageWrapper>
     </div>
   );
 };

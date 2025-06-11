@@ -1,11 +1,11 @@
 {
-  "title": "",
+  "title": "ITELTS7 Professional Teachers",
   "cards": {
     "teacher_01": {
       "header": {
         "title": "",
         "image": {
-          "alt": "IELTS7 teacher"
+          "alt": "IELTS7 teacher {{name}} image"
         }
       },
       "body": {
@@ -26,7 +26,7 @@
       "header": {
         "title": "",
         "image": {
-         "alt": "IELTS7 teacher"
+          "alt": "IELTS7 teacher {{name}} image"
         }
       },
       "body": {
@@ -47,7 +47,7 @@
       "header": {
         "title": "",
         "image": {
-         "alt": "IELTS7 teacher"
+          "alt": "IELTS7 teacher {{name}} image"
         }
       },
       "body": {
@@ -68,7 +68,7 @@
       "header": {
         "title": "",
         "image": {
-         "alt": "IELTS7 teacher"
+          "alt": "IELTS7 teacher {{name}} image"
         }
       },
       "body": {

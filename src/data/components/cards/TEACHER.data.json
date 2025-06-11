@@ -11,10 +11,10 @@
       "body": {},
       "footer": {
         "link": {
-          "className": "",
-          "to": "",
-          "titleKey": "",
-          "titleStyle": ""
+          "className": "primary-btn",
+          "to": "teachers/{{name}}",
+          "titleKey": "teacher.cards.teacher_01.footer.link",
+          "titleStyle": "main-title"
         },
         "button": {}
       }
@@ -29,40 +29,16 @@
       "body": {},
       "footer": {
         "link": {
-          "className": "",
-          "to": "",
-          "titleKey": "",
-          "titleStyle": ""
+          "className": "primary-btn",
+          "to": "teachers/{{name}}",
+          "titleKey": "teacher.cards.teacher_02.footer.link",
+          "titleStyle": "main-title"
         },
-        "button": {
-          "className": "",
-          "product": ""
-        }
+        "button": {}
       }
     },
     {
       "type": "teacher_03",
-      "header": {
-        "image": {
-          "src": ""
-        }
-      },
-      "body": {},
-      "footer": {
-        "link": {
-          "className": "",
-          "to": "",
-          "titleKey": "",
-          "titleStyle": ""
-        },
-        "button": {
-          "className": "",
-          "product": ""
-        }
-      }
-    },
-    {
-      "type": "teacher_04",
       "header": {
         "image": {
           "src": "https://storage-school.ieltstaipei.com/ielts-dojo/production/user/D4nrCI0kapCx2FOk.jpg?t=0f58c8a"
@@ -71,15 +47,12 @@
       "body": {},
       "footer": {
         "link": {
-          "className": "",
-          "to": "",
-          "titleKey": "",
-          "titleStyle": ""
+          "className": "primary-btn",
+          "to": "teachers/{{name}}",
+          "titleKey": "teacher.cards.teacher_03.footer.link",
+          "titleStyle": "main-title"
         },
-        "button": {
-          "className": "",
-          "product": ""
-        }
+        "button": {}
       }
     }
   ]

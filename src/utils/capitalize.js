@@ -1,4 +1,7 @@
 export const capitalize = (str) =>
-  typeof str === 'string' && str.length
-    ? str.charAt(0).toUpperCase() + str.slice(1).toLowerCase()
-    : ''
+  // Check if the input is a non-empty string after trimming
+  typeof str === 'string' && str.trim().length
+    // Trim whitespace, convert to lowercase, then capitalize the first letter
+    ? str.trim().toLowerCase().replace(/^\w/, (c) => c.toUpperCase())
+    // Return empty string if input is invalid
+    : '';
