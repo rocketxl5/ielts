@@ -64,7 +64,7 @@ export const Terms = () => {
                                       const { list, paragraph, title } = item;
                                       // console.log(paragraph);
                                       return (
-                                        <div key={l}>
+                                        <div key={l} className="2xsm:pl-1 pl-6">
                                           {title && (
                                             <Title
                                               as="h5"
@@ -73,7 +73,7 @@ export const Terms = () => {
                                               {title}
                                             </Title>
                                           )}
-                                          <div className="pl-4 pb-4">
+                                          <div className="flex flex-col gap-2 pl-4 pb-4 text-responsive-xsm">
                                             {list.map((item, m) => {
                                               return (
                                                 <p
