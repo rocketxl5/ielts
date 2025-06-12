@@ -123,20 +123,24 @@
     @apply py-4 mx-2 mb-4 font-bold leading-none;
   }
 
-  .article-title__left--light {
-    @apply base-title text-responsive-md text-left text-slate-100 border-b border-slate-100;
-  }
-
-  .article-title__left--dark {
-    @apply base-title text-responsive-md text-left text-stone-800 border-b border-stone-800;
-  }
-
-  .section-title__center--dark {
+  .title-lg__center--dark {
     @apply base-title text-responsive-lg text-center text-stone-800;
   }
 
-  .detail-title__left--dark {
-    @apply base-title text-responsive-sm text-left text-stone-800;
+  .title-md__left--light {
+    @apply base-title text-responsive-md text-left text-slate-100 border-b border-slate-100;
+  }
+
+  .title-md__left--dark {
+    @apply base-title text-responsive-md text-left text-stone-800 border-b border-stone-800;
+  }
+
+  .title-sm__bold--dark {
+    @apply base-title text-responsive-sm text-left text-stone-800 border-b border-stone-800;
+  }
+
+  .title-sm__semi--dark {
+    @apply base-title text-responsive-sm text-left text-stone-800 border-b border-stone-200 font-semibold;
   }
 
   .card-title {

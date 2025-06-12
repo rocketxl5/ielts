@@ -52,7 +52,7 @@ export default {
         'responsive-xsm': 'clamp(0.8rem, 1vw, 0.9rem)', // e.g. small body
         'responsive-sm': 'clamp(0.975rem, 1.5vw, 1rem)', // e.g. small body
         'responsive-base': 'clamp(1rem, 2vw, 1.25rem)',
-        'responsive-md': 'clamp(1.15rem, 3vw, 1.5rem)', // e.g. small body
+        'responsive-md': 'clamp(1.3rem, 3vw, 1.5rem)', // e.g. small body
         'responsive-lg': 'clamp(1.5rem, 3vw, 2rem)', // e.g. section headings
         'responsive-xl': 'clamp(1.5rem, 4vw, 3rem)', // e.g. page title
       }

@@ -57,17 +57,17 @@
         "label": "Teachers",
         "title": "Teachers",
         "submenu": {
-          "steven": {
-            "label": "Steven Tessier",
-            "title": "Steven Tessier"
+          "booking": {
+            "label": "Booking",
+            "title": "Book A Teacher"
           },
-          "shad": {
-            "label": "Shad Gilbert",
-            "title": "Shad Gilbert"
+          "learning": {
+            "label": "Learning",
+            "title": "Leaning What Matters"
           },
-          "kate": {
-            "label": "Kate Licup",
-            "title": "Kate Licup"
+          "pricing": {
+            "label": "Pricing",
+            "title": "Flexible Pricing Plan"
           }
         }
       },

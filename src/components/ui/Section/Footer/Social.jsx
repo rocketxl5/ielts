@@ -1,13 +1,13 @@
 import { Icon, Title } from '@components';
 import { useTranslationContext } from '@contexts';
 
-const Social = ({ title }) => {
+const Social = ({ children, title }) => {
   const { translate } = useTranslationContext();
   const icons = translate('social.icon');
 
   return (
     <section>
-      <Title as="h2" className="article-title__left--light">
+      <Title as="h3" className="title-md__left--light">
         {title}
       </Title>
       <ul className="flex gap-8 pl-2 mb-4">

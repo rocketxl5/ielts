@@ -15,7 +15,7 @@ export const Terms = () => {
             // console.log(paragraph);
             return (
               <div key={i} className="flex flex-col gap-4">
-                <Title as="h1" className="section-title__center--dark">
+                <Title as="h2" className="title-lg__center--dark">
                   {title}
                 </Title>
                 <div>
@@ -28,14 +28,16 @@ export const Terms = () => {
                       const { paragraph, sections, title } = article;
                       // console.log(article);
                       return (
-                        <article key={j}>
-                          <Title as="h2" className="article-title__left--dark">
+                        <article key={j} className="mb-8">
+                          <Title
+                            as="h3"
+                            className="2xsm:title-sm__bold--dark title-md__left--dark"
+                          >
                             {title}
                           </Title>
                           <div>
                             <p
                               dangerouslySetInnerHTML={{ __html: paragraph }}
-                              className="pl-2"
                             />
                           </div>
                           {sections &&
@@ -43,10 +45,10 @@ export const Terms = () => {
                               // console.log(section);
                               const { paragraph, enumeration, title } = section;
                               return (
-                                <section key={k}>
+                                <section key={k} className="pl-2">
                                   <Title
-                                    as="h3"
-                                    className="detail-title__left--dark"
+                                    as="h4"
+                                    className="title-sm__semi--dark"
                                   >
                                     {title}
                                   </Title>
@@ -55,7 +57,6 @@ export const Terms = () => {
                                       dangerouslySetInnerHTML={{
                                         __html: paragraph,
                                       }}
-                                      className="pl-2"
                                     />
                                   </div>
                                   {enumeration &&
@@ -63,16 +64,16 @@ export const Terms = () => {
                                       const { list, paragraph, title } = item;
                                       // console.log(paragraph);
                                       return (
-                                        <div key={l}>
+                                        <div key={l} className="2xsm:pl-1 pl-6">
                                           {title && (
                                             <Title
-                                              as="h4"
-                                              className="detail-title__left--dark"
+                                              as="h5"
+                                              className="title-sm__bold--dark"
                                             >
                                               {title}
                                             </Title>
                                           )}
-                                          <div className="pl-4 pb-4">
+                                          <div className="flex flex-col gap-2 pl-4 pb-4 text-responsive-xsm">
                                             {list.map((item, m) => {
                                               return (
                                                 <p

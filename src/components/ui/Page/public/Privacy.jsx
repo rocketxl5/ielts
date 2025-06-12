@@ -13,7 +13,7 @@ export const Privacy = () => {
             const { enumeration = null, paragraph, title } = clause;
             return (
               <div key={i} className="flex flex-col gap-4">
-                <Title as="h1" className="section-title__center--dark">
+                <Title as="h1" className="title-lg__center--dark">
                   {title}
                 </Title>
                 <div>
