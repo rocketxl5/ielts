@@ -1,4 +1,11 @@
-import { Card, Grid, Carousel, PageWrapper, Scroller } from '@components';
+import {
+  Card,
+  Grid,
+  Carousel,
+  PageWrapper,
+  Section,
+  Scroller,
+} from '@components';
 import { useTranslationContext } from '@contexts';
 
 export const Home = () => {
@@ -7,8 +14,7 @@ export const Home = () => {
   const courses = translate('course');
   const mocktests = translate('mocktest');
   const teachers = translate('teachers');
-
-  console.log(teachers);
+  const { title, cards } = teachers;
 
   return (
     <div className="w-full">
@@ -17,7 +23,13 @@ export const Home = () => {
       {<Scroller {...courses} />}
       {<Scroller {...mocktests} />}
       <PageWrapper hasTitle={false}>
-        <Grid.Column></Grid.Column>
+        <Section.Page title={title}>
+          <Grid.Column>
+            {cards.map((card, i) => (
+              <Card.Teacher key={i} card={card} />
+            ))}
+          </Grid.Column>
+        </Section.Page>
       </PageWrapper>
     </div>
   );

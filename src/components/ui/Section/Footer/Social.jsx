@@ -1,7 +1,7 @@
 import { Icon, Title } from '@components';
 import { useTranslationContext } from '@contexts';
 
-const Social = ({ title }) => {
+const Social = ({ children, title }) => {
   const { translate } = useTranslationContext();
   const icons = translate('social.icon');
 

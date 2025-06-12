@@ -1,7 +1,7 @@
 import { Link } from 'react-router-dom';
 import { Title } from '@components';
 
-const Legal = ({ links, title }) => {
+const Legal = ({ children, links, title }) => {
   return (
     <section>
       <Title as="h3" className="title-md__left--light">

@@ -1,8 +1,8 @@
 import { Title } from '@components';
 
-const Contact = ({ title, anchor }) => {
-    const {href, label} = anchor
-    
+const Contact = ({ children, title, anchor }) => {
+  const { href, label } = anchor;
+
   return (
     <section>
       <Title as="h3" className="title-md__left--light">
@@ -18,6 +18,6 @@ const Contact = ({ title, anchor }) => {
       </div>
     </section>
   );
-}
+};
 
 export default Contact;

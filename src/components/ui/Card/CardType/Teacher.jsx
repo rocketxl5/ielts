@@ -1,7 +1,7 @@
 import { Link } from 'react-router-dom';
 import { Button, PreloadImage, LinkBtn, Title } from '@components';
 
-const Teacher = ({ header, body, footer, isScrollable = false }) => {
+const Teacher = ({ card, isScrollable = false }) => {
   const wrapperClasses = [
     'w-full',
     'shadow-md',
