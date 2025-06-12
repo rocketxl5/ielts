@@ -5,7 +5,7 @@ const Contact = ({ title, anchor }) => {
     
   return (
     <section>
-      <Title as="h3" className="title-lg__left--light">
+      <Title as="h3" className="title-md__left--light">
         {title}
       </Title>
       <div className="px-2">

@@ -29,7 +29,7 @@ export const Terms = () => {
                       // console.log(article);
                       return (
                         <article key={j}>
-                          <Title as="h3" className="title-lg__left--dark">
+                          <Title as="h3" className="2xsm:title-sm__bold--dark">
                             {title}
                           </Title>
                           <div>
@@ -43,10 +43,10 @@ export const Terms = () => {
                               // console.log(section);
                               const { paragraph, enumeration, title } = section;
                               return (
-                                <section key={k}>
+                                <section key={k} className="pl-2">
                                   <Title
                                     as="h4"
-                                    className="title-sm__left--dark"
+                                    className="title-sm__semi--dark"
                                   >
                                     {title}
                                   </Title>
@@ -66,8 +66,8 @@ export const Terms = () => {
                                         <div key={l}>
                                           {title && (
                                             <Title
-                                              as="h4"
-                                              className="title-sm__left--dark"
+                                              as="h5"
+                                              className="title-sm__bold--dark"
                                             >
                                               {title}
                                             </Title>
