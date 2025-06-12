@@ -28,14 +28,16 @@ export const Terms = () => {
                       const { paragraph, sections, title } = article;
                       // console.log(article);
                       return (
-                        <article key={j}>
-                          <Title as="h3" className="2xsm:title-sm__bold--dark">
+                        <article key={j} className="mb-8">
+                          <Title
+                            as="h3"
+                            className="2xsm:title-sm__bold--dark title-md__left--dark"
+                          >
                             {title}
                           </Title>
                           <div>
                             <p
                               dangerouslySetInnerHTML={{ __html: paragraph }}
-                              className="pl-2"
                             />
                           </div>
                           {sections &&
@@ -55,7 +57,6 @@ export const Terms = () => {
                                       dangerouslySetInnerHTML={{
                                         __html: paragraph,
                                       }}
-                                      className="pl-2"
                                     />
                                   </div>
                                   {enumeration &&
