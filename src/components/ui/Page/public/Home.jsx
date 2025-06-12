@@ -17,9 +17,7 @@ export const Home = () => {
       {<Scroller {...courses} />}
       {<Scroller {...mocktests} />}
       <PageWrapper hasTitle={false}>
-        {/* <Grid.Column>
-
-        </Grid.Column> */}
+        <Grid.Column></Grid.Column>
       </PageWrapper>
     </div>
   );

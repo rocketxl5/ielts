@@ -4,7 +4,7 @@ import { Title } from '@components';
 const Legal = ({ links, title }) => {
   return (
     <section>
-      <Title as="h2" className="article-title__left--light">
+      <Title as="h3" className="title-lg__left--light">
         {title}
       </Title>
       <ul className="pl-2">

@@ -7,7 +7,7 @@ const Social = ({ title }) => {
 
   return (
     <section>
-      <Title as="h2" className="article-title__left--light">
+      <Title as="h3" className="title-lg__left--light">
         {title}
       </Title>
       <ul className="flex gap-8 pl-2 mb-4">

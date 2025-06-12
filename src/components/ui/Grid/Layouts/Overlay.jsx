@@ -1,4 +1,5 @@
-// components/Card/layouts/Overlay.jsx
+import React from 'react';
+
 const Overlay = ({ children }) => (
   <div className="relative w-full h-full">
     {React.Children.map(children, (child, index) => (

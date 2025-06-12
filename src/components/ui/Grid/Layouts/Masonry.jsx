@@ -1,3 +1,5 @@
+import React from 'react';
+
 const Masonry = ({ children }) => (
   <div className="columns-1 sm:columns-2 lg:columns-3 gap-4 space-y-4">
     {React.Children.map(children, (child, index) => (

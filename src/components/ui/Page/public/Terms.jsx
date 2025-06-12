@@ -15,7 +15,7 @@ export const Terms = () => {
             // console.log(paragraph);
             return (
               <div key={i} className="flex flex-col gap-4">
-                <Title as="h1" className="section-title__center--dark">
+                <Title as="h2" className="title-lg__center--dark">
                   {title}
                 </Title>
                 <div>
@@ -29,7 +29,7 @@ export const Terms = () => {
                       // console.log(article);
                       return (
                         <article key={j}>
-                          <Title as="h2" className="article-title__left--dark">
+                          <Title as="h3" className="title-lg__left--dark">
                             {title}
                           </Title>
                           <div>
@@ -45,8 +45,8 @@ export const Terms = () => {
                               return (
                                 <section key={k}>
                                   <Title
-                                    as="h3"
-                                    className="detail-title__left--dark"
+                                    as="h4"
+                                    className="title-sm__left--dark"
                                   >
                                     {title}
                                   </Title>
@@ -67,7 +67,7 @@ export const Terms = () => {
                                           {title && (
                                             <Title
                                               as="h4"
-                                              className="detail-title__left--dark"
+                                              className="title-sm__left--dark"
                                             >
                                               {title}
                                             </Title>

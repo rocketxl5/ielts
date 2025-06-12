@@ -1,3 +1,5 @@
+import React from 'react';
+
 const List = ({ children }) => (
   <ul className="flex flex-col divide-y divide-gray-200">
     {React.Children.map(children, (child, index) => (
