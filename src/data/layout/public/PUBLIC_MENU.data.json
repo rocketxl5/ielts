@@ -8,39 +8,39 @@
         "titleStyle": "main-title",
         "submenu": [
           {
-            "type": "grammar-basics",
+            "type": "grammar_basics",
             "url": "/courses/grammar-basics",
-            "titleKey": "public.menu.courses.submenu.grammar-basics",
+            "titleKey": "public.menu.courses.submenu.grammar_basics",
             "titleStyle": "main-title"
           },
           {
-            "type": "grammar-advanced",
+            "type": "grammar_advanced",
             "url": "/courses/grammar-advanced",
-            "titleKey": "public.menu.courses.submenu.grammar-advanced",
+            "titleKey": "public.menu.courses.submenu.grammar_advanced",
             "titleStyle": "main-title"
           },
           {
-            "type": "ielts-basics",
+            "type": "ielts_basics",
             "url": "/courses/ielts-basics",
-            "titleKey": "public.menu.courses.submenu.ielts-basics",
+            "titleKey": "public.menu.courses.submenu.ielts_basics",
             "titleStyle": "main-title"
           },
           {
-            "type": "ielts-advanced",
+            "type": "ielts_advanced",
             "url": "/courses/ielts-advanced",
-            "titleKey": "public.menu.courses.submenu.ielts-advanced",
+            "titleKey": "public.menu.courses.submenu.ielts_advanced",
             "titleStyle": "main-title"
           },
           {
-            "type": "scored-speaking",
+            "type": "scored_speaking",
             "url": "/courses/scored-speaking",
-            "titleKey": "public.menu.courses.submenu.scored-speaking",
+            "titleKey": "public.menu.courses.submenu.scored_speaking",
             "titleStyle": "main-title"
           },
           {
-            "type": "scored-essay",
+            "type": "scored_essay",
             "url": "/courses/scored-essay",
-            "titleKey": "public.menu.courses.submenu.scored-essay",
+            "titleKey": "public.menu.courses.submenu.scored_essay",
             "titleStyle": "main-title"
           }
         ]
@@ -52,27 +52,21 @@
         "titleStyle": "main-title",
         "submenu": [
           {
-            "type": "free-trial",
+            "type": "free_trial",
             "url": "/mocktests/free-trial",
-            "titleKey": "public.menu.mocktests.submenu.free-trial",
+            "titleKey": "public.menu.mocktests.submenu.free_trial",
             "titleStyle": "main-title"
           },
           {
-            "type": "budget-plan",
-            "url": "/mocktests/budget-plan",
-            "titleKey": "public.menu.mocktests.submenu.budget-plan",
+            "type": "basic_account",
+            "url": "/mocktests/basic-account",
+            "titleKey": "public.menu.mocktests.submenu.basic_account",
             "titleStyle": "main-title"
           },
           {
-            "type": "professional-plan",
-            "url": "/mocktests/professional-plan",
-            "titleKey": "public.menu.mocktests.submenu.professional-plan",
-            "titleStyle": "main-title"
-          },
-          {
-            "type": "executive-plan",
-            "url": "/mocktests/executive-plan",
-            "titleKey": "public.menu.mocktests.submenu.executive-plan",
+            "type": "premium_account",
+            "url": "/mocktests/premium-account",
+            "titleKey": "public.menu.mocktests.submenu.premium_account",
             "titleStyle": "main-title"
           }
         ]

@@ -6,6 +6,7 @@ export const Grid = {
   Split: withSuspense(lazy(() => import('./Layouts/Split'))),
   Masonry: withSuspense(lazy(() => import('./Layouts/Masonry'))),
   Overlay: withSuspense(lazy(() => import('./Layouts/Overlay'))),
+  ResponsiveRow: withSuspense(lazy(() => import('./Layouts/ResponsiveRow'))),
   Row: withSuspense(lazy(() => import('./Layouts/Row'))),
   Column: withSuspense(lazy(() => import('./Layouts/Column'))),
   Grid3: withSuspense(lazy(() => import('./Layouts/Grid3'))),

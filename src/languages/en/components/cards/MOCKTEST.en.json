@@ -8,71 +8,51 @@
         }
       },
       "body": {
-        "title": "Mocktest Free Trial",
+        "title": "Free Trial",
         "text": ""
       },
       "footer": {
         "link": {
-          "label": "Try Now 🚀",
-          "title": "Mocktest Free Trial"
+          "label": "Start Test 🚀",
+          "title": "Free Trial"
         },
         "button": {}
       }
     },
-    "budget_plan": {
+    "basic_account": {
       "header": {
         "image": {
           "alt": "Young man with laptop in a cafe"
         }
       },
       "body": {
-        "title": "Mocktest Buget Plan",
+        "title": "Basic Account",
         "text": ""
       },
       "footer": {
         "link": {
           "label": "Learn More 🚀",
-          "title": "Mocktest Buget Plan"
+          "title": "Basic account"
         },
         "button": {
           "label": "Add to Cart"
         }
       }
     },
-    "professional_plan": {
+    "premium_account": {
       "header": {
         "image": {
           "alt": "Man watching laptop with headphones"
         }
       },
       "body": {
-        "title": "Mocktest Professional Plan",
+        "title": "Premium Account",
         "text": ""
       },
       "footer": {
         "link": {
           "label": "Learn More 🚀",
-          "title": "Mocktest Professional Plan"
-        },
-        "button": {
-          "label": "Add to Cart"
-        }
-      }
-    },
-    "executive_plan": {
-      "header": {
-        "image": {
-          "alt": "Man sitting at a table wathicng his phone"
-        }
-      },
-      "body": {
-        "title": "Mocktest Executive Plan",
-        "text": ""
-      },
-      "footer": {
-        "link": {
-          "label": "Learn More 🚀",
-          "title": "Mocktest Executive Plan"
+          "title": "Premium Account"
         },
         "button": {
           "label": "Add to Cart"

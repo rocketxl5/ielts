@@ -5,27 +5,27 @@
         "label": "课程",
         "title": "课程",
         "submenu": {
-          "grammar-basics": {
+          "grammar_basics": {
             "label": "语法基础",
             "title": "语法基础"
           },
-          "grammar-advanced": {
+          "grammar_advanced": {
             "label": "高级语法",
             "title": "高级语法"
           },
-          "ielts-basics": {
+          "ielts_basics": {
             "label": "雅思基础",
             "title": "雅思基础"
           },
-          "ielts-advanced": {
+          "ielts_advanced": {
             "label": "雅思高级",
             "title": "雅思高级"
           },
-          "scored-speaking": {
+          "scored_speaking": {
             "label": "口语分数",
             "title": "口语分数"
           },
-          "scored-essay": {
+          "scored_essay": {
             "label": "作文分数",
             "title": "作文分数"
           }
@@ -35,21 +35,17 @@
         "label": "模拟测试",
         "title": "模拟测试",
         "submenu": {
-          "free-trial": {
+          "free_trial": {
             "label": "免費試用",
             "title": "免費試用"
           },
-          "budget-plan": {
-            "label": "预算计划",
-            "title": "预算计划"
+          "basic_account": {
+            "label": "基本帳號",
+            "title": "基本帳號"
           },
-          "professional-plan": {
-            "label": "专业计划",
-            "title": "专业计划"
-          },
-          "executive-plan": {
-            "label": "执行计划",
-            "title": "执行计划"
+          "premium_account": {
+            "label": "高級帳號",
+            "title": "高級帳號"
           }
         }
       },
