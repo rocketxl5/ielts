@@ -5,27 +5,27 @@
         "label": "Courses",
         "title": "Courses",
         "submenu": {
-          "grammar-basics": {
+          "grammar_basics": {
             "label": "Grammar Basics",
             "title": "Grammar Basics"
           },
-          "grammar-advanced": {
+          "grammar_advanced": {
             "label": "Grammar Advanced",
             "title": "Grammar Advanced"
           },
-          "ielts-basics": {
+          "ielts_basics": {
             "label": "IELTS Basics",
             "title": "IELTS Basics"
           },
-          "ielts-advanced": {
+          "ielts_advanced": {
             "label": "IELTS Advanced",
             "title": "IELTS Advanced"
           },
-          "scored-speaking": {
+          "scored_speaking": {
             "label": "Scored Speaking",
             "title": "Scored Speakin"
           },
-          "scored-essay": {
+          "scored_essay": {
             "label": "Scored Essay",
             "title": "Scored Essay"
           }
@@ -35,15 +35,15 @@
         "label": "Mock Tests",
         "title": "Mock Tests",
         "submenu": {
-          "free-trial": {
+          "free_trial": {
             "label": "Free Trial",
             "title": "Free Trial"
           },
-          "budget-plan": {
+          "basic_account": {
             "label": "Budget Plan",
             "title": "Budget Plan"
           },
-          "professional-plan": {
+          "premium_account": {
             "label": "Professional Plan",
             "title": "Professional Plan"
           },

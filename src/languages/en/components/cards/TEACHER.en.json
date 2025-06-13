@@ -3,14 +3,14 @@
   "cards": {
     "teacher_01": {
       "header": {
-        "title": "",
+        "country": "ca",
         "image": {
-          "alt": "IELTS7 teacher {{name}} image"
+          "alt": "IELTS7 teacher Steven Tessier image"
         }
       },
       "body": {
-        "title": "",
-        "text": ""
+        "title": "Steven Tessier",
+        "text": "Steven is a veteran teacher with over 30 years of experience teaching and preparing students for IELTS tests..."
       },
       "footer": {
         "link": {

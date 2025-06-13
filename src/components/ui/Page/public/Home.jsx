@@ -14,18 +14,23 @@ export const Home = () => {
   const courses = translate('course');
   const mocktests = translate('mocktest');
   const teachers = translate('teachers');
-  const { title, cards } = teachers;
 
   return (
     <div className="w-full">
       {/* Load Carousel */}
       {<Carousel slideList={slides} />}
       {<Scroller {...courses} />}
-      {<Scroller {...mocktests} />}
       <PageWrapper hasTitle={false}>
-        <Section.Page title={title}>
+        <Section.Page title={mocktests.title}>
+          <Grid.ResponsiveRow>
+            {mocktests.cards.map((card, i) => (
+              <Card.Mocktest key={i} card={card} />
+            ))}
+          </Grid.ResponsiveRow>
+        </Section.Page>
+        <Section.Page title={teachers.title}>
           <Grid.Column>
-            {cards.map((card, i) => (
+            {teachers.cards.map((card, i) => (
               <Card.Teacher key={i} card={card} />
             ))}
           </Grid.Column>
