@@ -11,29 +11,26 @@
 
 /* Custom components layer */
 @layer components {
+
   /* Buttons */
-  .base-btn__style {
-    @apply flex justify-center items-center text-sm leading-5 font-semibold rounded transition-opacity;
-  }
-
   .base-btn {
-    @apply base-btn__style min-w-32 min-h-9;
+    @apply flex justify-center items-center text-sm leading-5 font-semibold rounded transition-opacity min-h-9 min-w-28;
   }
 
-  .large-btn {
-    @apply base-btn__style w-full min-h-9;
+  .btn-flex {
+    @apply flex-1
   }
 
-  .side-btn {
-    @apply absolute top-1/2 transform -translate-y-1/2 z-20 p-2;
+  .wide-btn {
+    @apply base-btn w-full;
   }
 
   .primary-btn {
     @apply base-btn border border-sky-600 bg-sky-600 text-slate-100;
   }
 
-  .primary-btn__large {
-    @apply w-full py-2 px-4 bg-sky-600 text-white rounded-lg hover:bg-sky-700 transition
+  .primary-btn__wide {
+    @apply w-full py-2 bg-sky-600 text-white rounded-lg hover:bg-sky-700 transition;
   }
 
   .secondary-btn {
@@ -41,9 +38,20 @@
   }
 
   .ternary-btn {
-    @apply base-btn border border-yellow-400 bg-yellow-400 text-slate-900;
+    @apply base-btn flex-1 border border-yellow-400 bg-yellow-400 text-slate-900;
   }
 
+  .link-btn {
+    @apply base-btn border-transparent bg-transparent;
+  }
+
+  .link-btn__light {
+    @apply link-btn flex-1 text-sky-600 border border-slate-300 hover:bg-slate-200;
+  }
+
+  .side-btn {
+    @apply absolute top-1/2 transform -translate-y-1/2 z-20 p-2;
+  }
   .expand-btn {
     @apply flex items-center justify-center w-14 h-12 bg-slate-100 border-b border-slate-200 transition-all duration-[175ms] ease-in-out delay-[25ms];
   }
@@ -57,20 +65,12 @@
     @apply flex items-center justify-center text-slate-100 bg-transparent border-none;
   }
 
-  .btn-link {
-    @apply base-btn border-transparent bg-transparent;
-  }
-
   .active-link {
     @apply border-b-[2px] border-orange-500;
   }
 
   .active-sublink {
     @apply text-orange-500;
-  }
-
-  .light-link-btn {
-    @apply btn-link text-sky-600 border border-slate-300 hover:bg-slate-200;
   }
 
   /* Icons */

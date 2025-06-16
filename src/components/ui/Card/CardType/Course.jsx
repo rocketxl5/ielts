@@ -5,7 +5,7 @@ const Course = ({ card, cardWidth, isScrollable = false }) => {
   const wrapperClasses = [
     'w-full',
     'shadow-md',
-    'rounded-2xl',
+    'rounded-lg',
     'bg-slate-50',
     'pb-4',
     isScrollable && 'flex-none snap-start',
@@ -25,26 +25,29 @@ const Course = ({ card, cardWidth, isScrollable = false }) => {
       style={isScrollable && { maxWidth: cardWidth }}
     >
       <div className="flex flex-col h-full">
-        <header className="w-full rounded-t-2xl">
+        <header className="w-full mb-4">
           <PreloadImage
-            className="inline-block w-full h-auto rounded-t-2xl"
+            className="inline-block w-full h-auto rounded-t-lg"
             {...header.image}
           />
         </header>
-        <div className="flex flex-col gap-4 h-full">
-          <Title as="h3" className="card-title">
+        <div className="flex flex-col h-full mb-4">
+          {/* <Title as="h3" className="card-title">
             {body.title}
-          </Title>
+          </Title> */}
           <section className="flex-1 bg-slate-50 tracking-tight leading-snug">
-            <p className="px-4 mx-2 leading-5 text-responsive-xsm text-stone-900">
-              {body.text}
-            </p>
+            <p
+              dangerouslySetInnerHTML={{
+                __html: body.text,
+              }}
+              className="px-4 mx-2 leading-5 text-responsive-xsm text-stone-900"
+            />
           </section>
-          <footer className="flex items-center justify-evenly">
-            <LinkBtn {...link} />
-            <Button.Base {...rest}>{label}</Button.Base>
-          </footer>
         </div>
+        <footer className="flex items-center gap-4 px-4 flex-wrap">
+          <LinkBtn {...link} />
+          {label && <Button.Base {...rest}>{label}</Button.Base>}
+        </footer>
       </div>
     </div>
   );

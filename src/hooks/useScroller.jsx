@@ -14,7 +14,7 @@ const settings = {
   },
   medium: {
     visible: 2,
-    space: 0.05,
+    space: 0.07,
   },
   large: {
     visible: 3,
