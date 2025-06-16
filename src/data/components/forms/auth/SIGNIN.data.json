@@ -21,7 +21,7 @@
     "className": "back-btn"
   },
   "button": {
-    "className": "primary-btn__large"
+    "className": "primary-btn__wide"
   },
   "link": {
     "to": "/signup"

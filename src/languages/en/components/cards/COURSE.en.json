@@ -10,7 +10,7 @@
       },
       "body": {
         "title": "Start strong with Grammar Basics",
-        "text": "Grammar Basics is the ideal course for beginners. Build a solid foundation in essential vocabulary and grammar, giving you the confidence you need."
+        "text": "<span class=\"font-semibold\">IELTS Grammar Basics</span> is the ideal course for beginners. Build a solid foundation in essential vocabulary and grammar."
       },
       "footer": {
         "link": {
@@ -31,7 +31,7 @@
       },
       "body": {
         "title": "Take your English to the next level",
-        "text": "Already know the basics? Grammar Advanced is your next step. You’ll build essential vocabulary and gain a deeper understanding of English grammar"
+        "text": "<span class=\"font-semibold\">IELTS Grammar Advanced</span> is the next step to build essential vocabulary and gain a deeper understanding of English grammar."
       },
       "footer": {
         "link": {
@@ -52,7 +52,7 @@
       },
       "body": {
         "title": "Master IELTS fundamentals",
-        "text": "IELTS Basics introduces you to the test format, scoring criteria, and a step-by-step method to master IELTS reading, speaking, listening, and essay writing."
+        "text": "<span class=\"font-semibold\">IELTS Basics</span> offers a step-by-step method to master IELTS reading, speaking, listening, and essay writing."
       },
       "footer": {
         "link": {
@@ -73,7 +73,7 @@
       },
       "body": {
         "title": "Target IELTS 7.0 and beyond",
-        "text": "If you’re currently at IELTS level 5 or 6, IELTS Advanced is for you. This course offers in-depth materials and expert techniques to help you reach level 7.0 or higher."
+        "text": "<span class=\"font-semibold\">IELTS Advanced</span> provides in-depth materials and expert techniques to help you reach level 7 and higher."
       },
       "footer": {
         "link": {
@@ -94,7 +94,7 @@
       },
       "body": {
         "title": "Boost your speaking skills",
-        "text": "Boost your IELTS Speaking score with mock tests supervised by professional teachers, featuring personalized feedback."
+        "text": "<span class=\"font-semibold\">IELTS Scored Speaking</span> offers a one-on-one learning approach with feedback by one of our professional teachers."
       },
       "footer": {
         "link": {
@@ -115,7 +115,7 @@
       },
       "body": {
         "title": "Improve your writing proficiency",
-        "text": "IELTS Scored Essay prepares you for the real exam with mock essay tests and detailed, one-on-one feedback from a professional teacher to help you improve."
+        "text": "<span class=\"font-semibold\">IELTS Scored Essay</span> is a one-on-one course with mock IELTS essay test supervised by one of our professional teachers."
       },
       "footer": {
         "link": {

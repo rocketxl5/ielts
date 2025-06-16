@@ -11,7 +11,7 @@
       "body": {},
       "footer": {
         "link": {
-          "className": "primary-btn",
+          "className": "primary-btn flex-1",
           "to": "/mocktests/free-trial",
           "titleKey": "mocktest.cards.free_trial.footer.link",
           "titleStyle": "main-title"
@@ -29,7 +29,7 @@
       "body": {},
       "footer": {
         "link": {
-          "className": "light-link-btn",
+          "className": "link-btn__light",
           "to": "/mocktests/basic-account",
           "titleKey": "mocktest.cards.basic_account.footer.link",
           "titleStyle": "main-title"
@@ -50,7 +50,7 @@
       "body": {},
       "footer": {
         "link": {
-          "className": "light-link-btn",
+          "className": "link-btn__light",
           "to": "/mocktests/premium-account",
           "titleKey": "mocktest.cards.premium_account.footer.link",
           "titleStyle": "main-title"

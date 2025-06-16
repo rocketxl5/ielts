@@ -16,15 +16,15 @@ const Mocktest = ({ card, cardWidth, isScrollable = false }) => {
   const { button = null, link } = footer;
   const { label, ...rest } = button;
   return (
-    <div className="rounded-2xl shadow-md p-4 bg-slate-50 w-full flex flex-col gap-4">
-      <div className="flex flex-col h-full gap-2">
-        <header className="w-full rounded-t-2xl border-slate-100">
+    <div className="rounded-2xl shadow-md bg-slate-50 w-full flex flex-col pb-4">
+      <div className="flex flex-col h-full">
+        <header className="w-full border-slate-100">
           <BlurImage
             className="inline-block w-full h-auto rounded-t-2xl"
             {...header.image}
           />
         </header>
-        <div className="flex-1 flex flex-col justify-start bg-slate-50 tracking-tight leading-snug">
+        <div className="flex flex-col gap-4 h-full">
           <Title as="h3" className="card-title">
             {body.title}
           </Title>
@@ -32,9 +32,7 @@ const Mocktest = ({ card, cardWidth, isScrollable = false }) => {
             {body.text}
           </p>
         </div>
-        <footer
-          className={label ? 'flex items-center justify-evenly' : 'px-4 '}
-        >
+        <footer className="flex items-center gap-4 flex-wrap px-4 min-[769px]:max-[880px]:gap-2">
           <LinkBtn {...link} />
           {label && <Button.Base {...rest}>{label}</Button.Base>}
         </footer>
