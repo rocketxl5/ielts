@@ -44,7 +44,7 @@ const Course = ({ card, cardWidth, isScrollable = false }) => {
             />
           </section>
         </div>
-        <footer className="flex items-center gap-4 px-4 flex-wrap">
+        <footer className="flex items-center flex-wrap gap-4 px-4">
           <LinkBtn {...link} />
           {label && <Button.Base {...rest}>{label}</Button.Base>}
         </footer>
