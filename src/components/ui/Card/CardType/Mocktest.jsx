@@ -32,7 +32,7 @@ const Mocktest = ({ card, cardWidth, isScrollable = false }) => {
             {body.text}
           </p>
         </div>
-        <footer className="flex items-center gap-4 flex-wrap px-4 min-[769px]:max-[880px]:gap-2">
+        <footer className="flex items-center flex-wrap gap-4 px-4">
           <LinkBtn {...link} />
           {label && <Button.Base {...rest}>{label}</Button.Base>}
         </footer>
