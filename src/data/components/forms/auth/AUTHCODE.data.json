@@ -1,0 +1,15 @@
+{
+  "type": "code",
+  "fields": [
+    {
+      "type": "code",
+      "inputType": "text",
+      "name": "code",
+      "autoComplete": "code",
+      "isRequired": false
+    }
+  ],
+  "button": {
+    "className": "primary-btn__wide"
+  }
+}

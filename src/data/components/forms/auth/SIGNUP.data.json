@@ -40,13 +40,6 @@
       "autoComplete": "confirm-password",
       "isRequired": true,
       "matchesField": "password"
-    },
-    {
-      "type": "code",
-      "inputType": "text",
-      "name": "code",
-      "autoComplete": "code",
-      "isRequired": false
     }
   ],
   "back": {

@@ -1,0 +1,16 @@
+{
+  "message": "請輸入驗證碼。",
+  "text": "沒有收到驗證碼？",
+  "fields": {
+    "code": {
+      "label": "驗證碼",
+      "placeholder": "請輸入驗證碼"
+    }
+  },
+  "button": {
+    "label": "送出"
+  },
+  "link": {
+    "label": "重新發送驗證碼"
+  }
+}

@@ -26,6 +26,9 @@ const COMPONENTS = {
     },
     signup: {
         form: forms.auth.signup
+    },
+    code: {
+        form: forms.auth.code
     }
 }
 

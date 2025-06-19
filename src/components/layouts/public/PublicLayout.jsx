@@ -7,8 +7,8 @@ export const PublicLayout = () => {
   const { translate } = useTranslationContext();
   const common = translate('common');
   const { showHeader } = useRouteVisibility({
-    hideHeaderOn: ['/signin', '/signup'],
-    hideFooterOn: ['/signin', '/signup'],
+    hideHeaderOn: ['/signin', '/signup', '/code'],
+    hideFooterOn: ['/signin', '/signup', '/code'],
   });
 
   return (
