@@ -2,46 +2,46 @@
   "public": {
     "menu": {
       "courses": {
-        "label": "课程",
-        "title": "课程",
+        "label": "課程",
+        "title": "課程",
         "submenu": {
           "grammar_basics": {
-            "label": "语法基础",
-            "title": "语法基础"
+            "label": "基礎語法",
+            "title": "基礎語法"
           },
           "grammar_advanced": {
-            "label": "高级语法",
-            "title": "高级语法"
+            "label": "高階語法",
+            "title": "高階語法"
           },
           "ielts_basics": {
-            "label": "雅思基础",
-            "title": "雅思基础"
+            "label": "基礎雅思",
+            "title": "基礎雅思"
           },
           "ielts_advanced": {
-            "label": "雅思高级",
-            "title": "雅思高级"
+            "label": "高階雅思",
+            "title": "高階雅思"
           },
           "scored_speaking": {
-            "label": "口语分数",
-            "title": "口语分数"
+            "label": "口說分數",
+            "title": "口說分數"
           },
           "scored_essay": {
-            "label": "作文分数",
-            "title": "作文分数"
+            "label": "寫作分數",
+            "title": "寫作分數"
           }
         }
       },
       "mocktests": {
-        "label": "模拟测试",
-        "title": "模拟测试",
+        "label": "模擬測驗",
+        "title": "模擬測驗",
         "submenu": {
           "free_trial": {
             "label": "免費試用",
             "title": "免費試用"
           },
           "basic_account": {
-            "label": "基本帳號",
-            "title": "基本帳號"
+            "label": "一般帳號",
+            "title": "一般帳號"
           },
           "premium_account": {
             "label": "高級帳號",
@@ -50,8 +50,8 @@
         }
       },
       "teachers": {
-        "label": "教师",
-        "title": "教师",
+        "label": "教師",
+        "title": "教師",
         "submenu": {
           "booking": {
             "label": "預約",
@@ -67,8 +67,8 @@
           }
         }
       },
-      "about": { "label": "关于我们", "title": "关于我们" },
-      "contact": { "label": "联系我们", "title": "联系我们" }
+      "about": { "label": "關於我們", "title": "關於我們" },
+      "contact": { "label": "聯絡我們", "title": "聯絡我們" }
     }
   }
 }
