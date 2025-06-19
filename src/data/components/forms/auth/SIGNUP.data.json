@@ -31,12 +31,12 @@
       "name": "password",
       "autoComplete": "new-password",
       "isRequired": true,
-      "pattern": "^(?=.*[A-Z])(?=.*[!@#$%^&*])(?=.{8,})"
+      "pattern": "^(?=.*\\d)(?=.*[A-Z])(?=.*[a-z])(?=.*[^\\w\\d\\s:])([^\\s]){8,16}$"
     },
     {
       "type": "confirm_password",
       "inputType": "password",
-      "name": "confirm_password",
+      "name": "password_confirmation",
       "autoComplete": "confirm-password",
       "isRequired": true,
       "matchesField": "password"
