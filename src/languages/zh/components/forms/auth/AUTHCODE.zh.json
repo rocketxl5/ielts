@@ -1,10 +1,12 @@
 {
-  "message": "請輸入驗證碼。",
+  "title": "請輸入您的驗證碼。",
   "text": "沒有收到驗證碼？",
   "fields": {
     "code": {
       "label": "驗證碼",
-      "placeholder": "請輸入驗證碼"
+      "placeholder": "輸入 6 位數驗證碼",
+      "requiredMsg": "驗證碼為必填項目",
+      "invalidMsg": "驗證碼格式錯誤"
     }
   },
   "button": {

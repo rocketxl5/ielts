@@ -18,7 +18,7 @@ export function validateAuthForm(values, fields) {
 
     // Required validation
     if (isRequired && !value) {
-      errors[name] = requiredMsg || `${capitalize(name)} is required.`;
+      errors[name] = requiredMsg || `${capitalize(name)} is required`;
       continue;
     }
 
@@ -26,7 +26,7 @@ export function validateAuthForm(values, fields) {
     if (pattern && value) {
       const regex = new RegExp(pattern);
       if (!regex.test(value)) {
-        errors[name] = invalidMsg || `Invalid ${capitalize(name)}.`;
+        errors[name] = invalidMsg || `Invalid ${capitalize(name)}`;
         continue;
       }
     }
@@ -35,7 +35,7 @@ export function validateAuthForm(values, fields) {
     if (matchesField) {
       const matchValue = values[matchesField] || '';
       if (value !== matchValue) {
-        errors[name] = matchMsg || `${capitalize(name)} does not match.`;
+        errors[name] = matchMsg || `${capitalize(name)} does not match`;
       }
     }
   }
