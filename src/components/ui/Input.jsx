@@ -49,8 +49,8 @@ export const Input = ({
           type={show ? 'show' : 'hide'}
           ariaLabel={show ? 'Hide password' : 'Show password'}
           onClick={() => setShow(!show)}
-          className="absolute right-2 top-1/2 -translate-y-1/2"
-          value={{ size: 18, className: 'mid-icon__small' }}
+          btnStyle={'absolute right-2 top-1/2 -translate-y-1/2'}
+          iconStyle={'mid-icon__small'}
         />
       )}
     </div>

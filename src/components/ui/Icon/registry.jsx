@@ -1,30 +1,34 @@
-// React icons barrel 
-import { FiEye, FiEyeOff, FiShoppingCart } from 'react-icons/fi';
-import { FaFacebook, FaYoutube, FaUserCircle } from 'react-icons/fa';
 import {
-  FaSquareInstagram,
-  FaLinkedin,
-  FaGrav,
-  FaCircleCheck,
-} from 'react-icons/fa6';
-import { MdOutlineEmail, MdRocketLaunch } from 'react-icons/md';
-import { TfiAngleLeft, TfiAngleRight } from 'react-icons/tfi';
-import { GoDotFill } from 'react-icons/go';
+  ShoppingCart,
+  Mail,
+  UserCircle,
+  ChevronLeft,
+  ChevronRight,
+  Dot,
+  CircleDot,
+  Rocket,
+  Sparkle, // Best fit for FaGrav
+  CheckCircle,
+  Eye,
+  EyeOff,
+} from 'lucide-react';
+import { FaFacebook, FaInstagram, FaYoutube, FaLinkedin } from 'react-icons/fa';
 
 export const IconRegistry = {
-  cart: FiShoppingCart,
-  mail: MdOutlineEmail,
-  signin: FaUserCircle,
+  cart: ShoppingCart,
+  mail: Mail,
+  signin: UserCircle,
+  previous: ChevronLeft,
+  next: ChevronRight,
+  dot: Dot,
+  dotcircle: CircleDot,
+  rocket: Rocket,
+  current: Sparkle, // No Grav in Lucide; Sparkle gives a youthful feel
+  check: CheckCircle,
+  show: Eye,
+  hide: EyeOff,
   facebook: FaFacebook,
-  instagram: FaSquareInstagram,
+  instagram: FaInstagram,
   youtube: FaYoutube,
   linkedin: FaLinkedin,
-  previous: TfiAngleLeft,
-  next: TfiAngleRight,
-  dot: GoDotFill,
-  rocket: MdRocketLaunch,
-  current: FaGrav,
-  check: FaCircleCheck,
-  show: FiEye,
-  hide: FiEyeOff,
 };

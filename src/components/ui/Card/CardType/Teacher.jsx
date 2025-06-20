@@ -10,8 +10,6 @@ const Teacher = ({ card, isScrollable = false }) => {
     'bg-slate-50',
     'pb-4',
   ];
-  // const { link } = footer;
-  console.log(appData.flags);
 
   return (
     <div className="rounded-2xl shadow-md p-4 bg-slate-50 w-full flex flex-col gap-4"></div>
