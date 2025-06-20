@@ -9,7 +9,7 @@ export const IconBtn = ({ className = '', name, type, value = {}, onClick, ariaL
       aria-label={ariaLabel || name}
       onClick={onClick}
     >
-     <Icon.React type={type} value={value} />
+      <Icon.Lucide type={type} value={value} />
     </Button.Base>
   );
 };

@@ -8,6 +8,10 @@ export const Icon = {
     const { mergeIconStyles } = useIconContext();
     return mergeIconStyles(value, iconType);
   },
+  Dot: (value = {}) => {
+    const iconProps = Icon.MergeStyles('custom', value);
+    return <CutstomIcon.Dot value={{ ...iconProps }} />;
+  },
   Expand: (value = {}) => {
     const iconProps = Icon.MergeStyles('custom', value);
     return <CutstomIcon.Expand value={{ ...iconProps }} />;
@@ -23,11 +27,29 @@ export const Icon = {
       console.warn(`React icon "${type}" not found.`);
       return null;
     }
-    // const iconProps = Icon.MergeStyles('react', value);
+    const iconProps = Icon.MergeStyles('react', value);
     return (
       <IconContext.Provider value={value}>
         <IconComponent />
       </IconContext.Provider>
+    );
+  },
+  Lucide: ({ type, className = '', ...props }) => {
+    const IconComponent = IconRegistry[type];
+
+    if (!IconComponent) {
+      console.warn(`Lucide icon "${type}" not found.`);
+      return null;
+    }
+
+    return (
+      <IconComponent
+        className={className}
+        width="1em" // ✅ Let Tailwind control width
+        height="1em" // ✅ Let Tailwind control height
+        stroke="currentColor" // Optional: ensures `text-*` sets color
+        {...props}
+      />
     );
   },
 };

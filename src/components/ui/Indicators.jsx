@@ -17,13 +17,12 @@ export const Indicators = ({
 }) => {
   return (
     <div
-      className="absolute left-0 right-0 flex gap-4 mx-auto w-fit"
+      className="absolute inset-x-0 mx-auto bottom-4 flex justify-center gap-4 z-10"
       style={{ bottom: settings[variant].bottom }}
     >
       {[...Array(count).keys()].map((_, i) => (
         <Button.Base
           key={i}
-          variant="headerIconBtn"
           disabled={disabled}
           handleClick={() => {
             if (!disabled && !indicators.includes(i)) {
@@ -31,12 +30,10 @@ export const Indicators = ({
             }
           }}
         >
-          <Icon.React
-            type="dot"
-            value={{
-              size: '1.5rem',
-              color: indicators.includes(i) ? '#0080c8' : '#e2e8f0',
-            }}
+          <Icon.Dot
+            className={`w-4 h-4 ${
+              indicators.includes(i) ? 'text-sky-600' : 'text-slate-200'
+            }`}
           />
         </Button.Base>
       ))}
