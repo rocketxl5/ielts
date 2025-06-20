@@ -1,15 +1,23 @@
 import { Button, Icon } from '@components';
 
-export const IconBtn = ({ className = '', name, type, value = {}, onClick, ariaLabel }) => {    
+export const IconBtn = ({
+  btnStyle = '',
+  iconStyle = '',
+  name,
+  type,
+  value = {},
+  onClick,
+  ariaLabel,
+}) => {
   return (
     <Button.Base
       type="button"
       name={name}
-      className={className}
+      className={btnStyle}
       aria-label={ariaLabel || name}
       onClick={onClick}
     >
-      <Icon.Lucide type={type} value={value} />
+      <Icon.Lucide type={type} className={iconStyle} />
     </Button.Base>
   );
 };
