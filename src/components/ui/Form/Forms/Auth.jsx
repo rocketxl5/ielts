@@ -25,11 +25,10 @@ const Auth = ({
       throw { fieldErrors: validationErrors };
     }
     await submitAuthForm(formData, type, login); // passing type in case submit depends on it
-
     if (type === 'signup') {
       navigate('/code');
     } else {
-      navigate('/dashboard');
+      navigate('/');
     }
   };
 
