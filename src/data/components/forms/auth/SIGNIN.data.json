@@ -14,7 +14,8 @@
       "inputType": "password",
       "name": "password",
       "autoComplete": "password",
-      "isRequired": true
+      "isRequired": true,
+      "isShowPassword": true
     }
   ],
   "back": {
