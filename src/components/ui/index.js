@@ -14,6 +14,7 @@ export { Label } from './Label';
 export { LinkBtn } from './Link/LinkBtn';
 export { LinkIcon } from './Link/LinkIcon';
 export { ListItem } from './ListItem/ListItem';
+export { Loader } from './Loader';
 export { Logo } from './Logo';
 export { Page as PageWrapper } from './Page/Page';
 export { Page } from './Page';

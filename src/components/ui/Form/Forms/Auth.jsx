@@ -1,7 +1,8 @@
 import { useEffect } from 'react';
-import { Link } from 'react-router-dom';
-import { Input, Label, Logo } from '@components';
+import { Link, useNavigate } from 'react-router-dom';
+import { Input, Label, Loader, Logo } from '@components';
 import { useAuthForm, useGoBack } from '@/hooks';
+import { useAuthContext } from '@contexts';
 import { logoDark } from '@images';
 import { submitAuthForm, validateAuthForm } from './utils';
 
@@ -14,18 +15,22 @@ const Auth = ({
   title = '',
   type,
 }) => {
+  const navigate = useNavigate();
   const goBack = useGoBack();
-
-  // if (type !== 'signup' && type !== 'signin') {
-  //   return console.log(fields);
-  // }
+  const { login } = useAuthContext();
 
   const handleAuthSubmit = async (formData) => {
     const validationErrors = validateAuthForm(formData, fields);
     if (Object.keys(validationErrors).length > 0) {
       throw { fieldErrors: validationErrors };
     }
-    await submitAuthForm(formData, type); // passing type in case submit depends on it
+    await submitAuthForm(formData, type, login); // passing type in case submit depends on it
+
+    if (type === 'signup') {
+      navigate('/code');
+    } else {
+      navigate('/dashboard');
+    }
   };
 
   const {
@@ -85,7 +90,14 @@ const Auth = ({
                 <Input
                   name={name}
                   value={form[name] ?? ''}
+                  error={!!errorMessage}
                   onChange={handleChange}
+                  onFocus={() =>
+                    setErrors((prev) => ({
+                      ...prev,
+                      [name]: '', // clear this field’s error
+                    }))
+                  }
                   {...rest}
                 />
               </div>
@@ -98,7 +110,7 @@ const Auth = ({
         className={`mb-4 ${button.className}`}
         disabled={isSubmitting}
       >
-        {!isSubmitting ? button.label : 'Submitting...'}
+        {!isSubmitting ? button.label : <Loader size="sm" />}
       </button>
       <div>
         <p className="text-sm text-center text-gray-600">

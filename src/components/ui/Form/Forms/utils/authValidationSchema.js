@@ -25,4 +25,9 @@ export const authValidationSchema = {
     matchesField: "password", // custom rule to match password
     matchMessage: "Passwords do not match",
   },
+  code: {
+    required: true,
+    pattern: /^\d{6}$/,
+    matchMessage: 'Something wrong'
+  }
 };

@@ -9,6 +9,8 @@ export const Input = ({
   disabled = false,
   className = '',
   autoComplete,
+  maxLength = '',
+  error = false,
   ...props
 }) => {
   const inputId = id || name;
@@ -24,7 +26,8 @@ export const Input = ({
       required={required}
       disabled={disabled}
       autoComplete={autoComplete}
-      className="w-full px-4 py-2 border border-gray-300 rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500"
+      maxLength={maxLength}
+      className={`w-full px-4 py-2 border ${!error ? 'border-gray-300' : 'border-red-600'} rounded-lg focus:outline-none focus:ring-2 focus:ring-blue-500`}
       {...props}
     />
   );

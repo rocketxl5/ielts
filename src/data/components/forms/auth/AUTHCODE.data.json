@@ -3,10 +3,12 @@
   "fields": [
     {
       "type": "code",
-      "inputType": "text",
+      "inputType": "numeric",
       "name": "code",
       "autoComplete": "code",
-      "isRequired": false
+      "maxLength": "6",
+      "isRequired": true,
+      "pattern": "^\\d{6}$"
     }
   ],
   "button": {
