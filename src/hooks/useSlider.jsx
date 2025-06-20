@@ -3,8 +3,6 @@ import { Slide } from '@components';
 import { useViewportContext } from '../contexts/viewport/useViewportContext';
 
 export const useSlider = (slideList) => {
-  // console.log(slideList);
-
   const containerRef = useRef(null);
   const intervalRef = useRef(null);
   const touchStartRef = useRef(null);
@@ -151,8 +149,6 @@ export const useSlider = (slideList) => {
 
   // Render the slides
   const slides = useMemo(() => {
-    // console.log(extendedSlides);
-
     return extendedSlides.map((slide, i) => <Slide key={i} slide={slide} />);
   }, [extendedSlides]);
 

@@ -17,8 +17,6 @@ const Course = ({ card, cardWidth, isScrollable = false }) => {
   const { button, link } = footer;
   const { label, ...rest } = button;
 
-  // console.log(link);
-
   return (
     <div
       className={wrapperClasses}

@@ -10,8 +10,6 @@ export const IconProvider = ({ value = {}, children }) => {
   };
 
   const mergeIconStyles = (localProps = {}, iconType) => {
-    // console.log(localProps);
-    
     const merged = {
       className: localProps.className ?? value.className ?? defaults.className,
       style: {
@@ -22,20 +20,20 @@ export const IconProvider = ({ value = {}, children }) => {
       size: localProps.size ?? value.size ?? defaults.size,
       color: localProps.color ?? value.color ?? defaults.color,
     };
-  
+
     switch (iconType) {
       case 'react':
         return {
           size: merged.size,
           color: merged.color,
         };
-  
+
       case 'custom':
         return {
           className: merged.className,
           style: merged.style,
         };
-  
+
       default:
         console.warn(`Unknown icon type: ${iconType}`);
         return merged; // fallback: full merged object
