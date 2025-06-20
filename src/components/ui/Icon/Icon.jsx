@@ -8,27 +8,26 @@ export const Icon = {
     const { mergeIconStyles } = useIconContext();
     return mergeIconStyles(value, iconType);
   },
-  React: ({ type, value = {} }) => {
-    const IconComponent = IconRegistry[type];
-    if (!IconComponent) {
-      console.warn(`React icon "${type}" not found.`);
-      return null;
-    }
-    const iconProps = Icon.MergeStyles('react', value);
-    return (
-      <IconContext.Provider value={iconProps}>
-        <IconComponent />
-      </IconContext.Provider>
-    );
+  Expand: (value = {}) => {
+    const iconProps = Icon.MergeStyles('custom', value);
+    return <CutstomIcon.Expand value={{ ...iconProps }} />;
   },
-
   Hamburger: (value = {}) => {
     const iconProps = Icon.MergeStyles('custom', value);
     return <CutstomIcon.Hamburger value={{ ...iconProps }} />;
   },
+  React: ({ type, value = {} }) => {
+    const IconComponent = IconRegistry[type];
 
-  Expand: (value = {}) => {
-    const iconProps = Icon.MergeStyles('custom', value);
-    return <CutstomIcon.Expand value={{ ...iconProps }} />;
+    if (!IconComponent) {
+      console.warn(`React icon "${type}" not found.`);
+      return null;
+    }
+    // const iconProps = Icon.MergeStyles('react', value);
+    return (
+      <IconContext.Provider value={value}>
+        <IconComponent />
+      </IconContext.Provider>
+    );
   },
 };

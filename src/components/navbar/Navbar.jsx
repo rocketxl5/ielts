@@ -5,7 +5,8 @@ export const Navbar = ({ auth, isLargeViewport }) => {
   const { translate } = useTranslationContext();
   const icon = translate(!auth ? 'app.icon.public' : 'app.icon.auth');
   const menu = translate(!auth ? 'public.menu' : 'auth.menu');
-  // console.log(icon.signin);
+  console.log(icon.signin);
+  
 
   return (
     <div className="flex gap-8 h-full">

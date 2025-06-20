@@ -3,9 +3,11 @@ import { Icon } from '@components';
 
 export const LinkIcon = (props) => {
   const { className, titleKey, titleStyle, type, url } = props;
-  return (
-    <Link to={url} state={{ titleKey: titleKey, titleStyle: titleStyle }}>
-      <Icon.React type={type} className={className} />
-    </Link>
-  );
+console.log(className);
+
+return (
+  <Link to={url} state={{ titleKey: titleKey, titleStyle: titleStyle }}>
+    <Icon.React type={type} value={{ className }} />
+  </Link>
+);
 };

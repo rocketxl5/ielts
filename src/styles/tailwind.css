@@ -75,20 +75,28 @@
   }
 
   /* Icons */
-  .base-size {
+  .base-icon {
     @apply h-8 w-8;
   }
 
+  .small-icon {
+    @apply h-6 w-6
+  }
+
   .orange-icon {
-    @apply base-size text-orange-500;
+    @apply base-icon text-orange-500;
   }
 
   .dark-icon {
-    @apply base-size text-slate-900;
+    @apply base-icon text-slate-900;
   }
 
   .light-icon {
-    @apply base-size text-slate-100;
+    @apply base-icon text-slate-100;
+  }
+
+  .mid-icon__small {
+    @apply small-icon text-gray-400;
   }
 
   .icon-xs {
