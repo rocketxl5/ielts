@@ -1,12 +1,13 @@
-import { useState, useEffect } from 'react';
-import { AuthContext } from './AuthContext';
+import { useState, useEffect } from "react";
+import { AuthContext } from "./AuthContext";
+import { callApi } from "@lib/apis/auth";
 
 export const AuthProvider = ({ children }) => {
   const [auth, setAuth] = useState(null);
   const [loading, setLoading] = useState(true);
 
   useEffect(() => {
-    const stored = localStorage.getItem('auth');
+    const stored = localStorage.getItem("auth");
     if (stored) {
       setAuth(JSON.parse(stored));
     }
@@ -15,9 +16,21 @@ export const AuthProvider = ({ children }) => {
 
   useEffect(() => {
     if (auth) {
-      localStorage.setItem('auth', JSON.stringify(auth));
+      localStorage.setItem("auth", JSON.stringify(auth));
+      callApi(auth, "tokenVerify")
+        .then((response) => {
+          if (!(response.status === 200 && response?.data?.status === true)) {
+            localStorage.removeItem("auth");
+            logout();
+          }
+        })
+        .catch((error) => {
+          console.log("Errors: " + error.toString());
+          localStorage.removeItem("auth");
+          logout();
+        });
     } else {
-      localStorage.removeItem('auth');
+      localStorage.removeItem("auth");
     }
   }, [auth]);
 
