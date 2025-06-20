@@ -1,0 +1,16 @@
+{
+  "title": "Enter your verification code.",
+  "text": "Did not received the code ?",
+  "fields": {
+    "code": {
+      "label": "Verification Code",
+      "placeholder": "Enter Code"
+    }
+  },
+  "button": {
+    "label": "Submit"
+  },
+  "link": {
+    "label": "Resend Code"
+  }
+}

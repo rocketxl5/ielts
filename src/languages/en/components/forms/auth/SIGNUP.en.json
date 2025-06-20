@@ -31,10 +31,6 @@
       "placeholder": "Password",
       "requiredMsg": "Please confirm your password.",
       "matchMsg": "Passwords do not match."
-    },
-    "code": {
-      "label": "Verification Code",
-      "placeholder": "Enter Code"
     }
   },
   "back": {

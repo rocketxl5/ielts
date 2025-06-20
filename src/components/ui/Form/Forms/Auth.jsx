@@ -5,8 +5,20 @@ import { useAuthForm, useGoBack } from '@/hooks';
 import { logoDark } from '@images';
 import { submitAuthForm, validateAuthForm } from './utils';
 
-const Auth = ({ back, button, fields, link, text, title, type }) => {
+const Auth = ({
+  back = null,
+  button,
+  fields,
+  link,
+  text = '',
+  title = '',
+  type,
+}) => {
   const goBack = useGoBack();
+
+  // if (type !== 'signup' && type !== 'signin') {
+  //   return console.log(fields);
+  // }
 
   const handleAuthSubmit = async (formData) => {
     const validationErrors = validateAuthForm(formData, fields);
@@ -36,10 +48,14 @@ const Auth = ({ back, button, fields, link, text, title, type }) => {
       className="max-w-sm mx-auto p-6 bg-white rounded-xl shadow space-y-4"
       noValidate
     >
-      {/* 👇 Back link */}
-      <button type="button" onClick={goBack} className={back.className}>
-        {back.label}
-      </button>
+      {
+        /* 👇 Back link */
+        back && (
+          <button type="button" onClick={goBack} className={back.className}>
+            {back.label}
+          </button>
+        )
+      }
       <div className="pb-4 w-3/5 mx-auto">
         <Logo logo={logoDark} isNav={false} />
       </div>
@@ -84,12 +100,14 @@ const Auth = ({ back, button, fields, link, text, title, type }) => {
       >
         {!isSubmitting ? button.label : 'Submitting...'}
       </button>
-      <p className="text-sm text-center text-gray-600">
-        {text}
-        <Link to={link.to} className="ml-2 text-sky-700 hover:underline">
-          {link.label}
-        </Link>
-      </p>
+      <div>
+        <p className="text-sm text-center text-gray-600">
+          {text}
+          <Link to={link.to} className="ml-2 text-sky-700 hover:underline">
+            {link.label}
+          </Link>
+        </p>
+      </div>
     </form>
   );
 };
