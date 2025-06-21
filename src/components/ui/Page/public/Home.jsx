@@ -5,6 +5,7 @@ import {
   PageWrapper,
   Section,
   Scroller,
+  TeachersSection,
 } from '@components';
 import { useTranslationContext } from '@contexts';
 
@@ -28,13 +29,14 @@ export const Home = () => {
             ))}
           </Grid.ResponsiveRow>
         </Section.Page>
-        <Section.Page title={teachers.title}>
+        {/* <Section.Page title={teachers.title}>
           <Grid.Column>
             {teachers.cards.map((card, i) => (
               <Card.Teacher key={i} card={card} />
             ))}
           </Grid.Column>
-        </Section.Page>
+        </Section.Page> */}
+        <TeachersSection />
       </PageWrapper>
     </div>
   );

@@ -24,4 +24,5 @@ export { Section } from './Section';
 export { Scroller } from './Scroller/Scroller';
 export { Slide } from './Slide';
 export { SlideCard } from './SlideCard';
+export { TeachersSection } from './TearchersSection';
 export { Title } from './Title';
