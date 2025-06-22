@@ -1,15 +1,35 @@
 {
-  "type": "teacher",
-  "features": [
-    { "type": "guidance", "icon": "sparkle", "className": "w-6 h-6 text-blue-500" },
-    { "type": "schedule", "icon": "calendar", "className": "w-6 h-6 text-green-500" },
-    { "type": "support", "icon": "globe", "className": "w-6 h-6 text-violet-500" },
-    { "type": "pricing", "icon": "sliders", "className": "w-6 h-6 text-orange-500" }
-  ],
-  "link": {
-    "className": "cta_wide",
-    "to": "/teachers",
-    "titleKey": "teacher.link.title",
-    "titleStyle": "main-title"
+  "feature": {
+    "teacher": {
+      "features": [
+        {
+          "type": "guidance",
+          "icon": "sparkle",
+          "className": "w-6 h-6 text-blue-500"
+        },
+        {
+          "type": "schedule",
+          "icon": "calendar",
+          "className": "w-6 h-6 text-green-500"
+        },
+        {
+          "type": "support",
+          "icon": "globe",
+          "className": "w-6 h-6 text-violet-500"
+        },
+        {
+          "type": "pricing",
+          "icon": "sliders",
+          "className": "w-6 h-6 text-orange-500"
+        }
+      ],
+      "link": {
+        "type": "link",
+        "className": "cta_wide",
+        "to": "/teachers",
+        "titleKey": "feature.teacher.link",
+        "titleStyle": "main-title"
+      }
+    }
   }
 }

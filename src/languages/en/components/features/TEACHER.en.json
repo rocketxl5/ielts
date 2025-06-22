@@ -1,22 +1,26 @@
 {
-  "title": "Meet Your Teachers",
-  "hook": "Learn from experienced, certified IELTS instructors who understand your goals—and know how to help you reach them.",
-  "features": {
-    "guidance": {
-      "text": "Personal Guidance"
-    },
-    "schedule": {
-      "text": "Your Schedule"
-    },
-    "support": {
-      "text": "Multilingual Support"
-    },
-    "pricing": {
-      "text": "Flexible Pricing"
+  "feature": {
+    "teacher": {
+      "title": "Meet Your Teachers",
+      "hook": "Learn from experienced, certified IELTS instructors who understand your goals—and know how to help you reach them.",
+      "features": {
+        "guidance": {
+          "text": "Personal Guidance"
+        },
+        "schedule": {
+          "text": "Your Schedule"
+        },
+        "support": {
+          "text": "Multilingual Support"
+        },
+        "pricing": {
+          "text": "Flexible Pricing"
+        }
+      },
+      "link": {
+        "label": "Explore Our Teachers →",
+        "title": "Teachers"
+      }
     }
-  },
-  "link": {
-    "label": "Explore Our Teachers →",
-    "title": "Teachers"
   }
 }

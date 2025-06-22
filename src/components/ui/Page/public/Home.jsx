@@ -14,7 +14,7 @@ export const Home = () => {
   const slides = translate('hero.slide');
   const courses = translate('course');
   const mocktests = translate('mocktest');
-  const teachers = translate('teachers');
+  const teachers = translate('feature.teacher');
   console.log(teachers);
 
   return (

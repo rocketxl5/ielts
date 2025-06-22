@@ -14,7 +14,9 @@ const COMPONENTS = {
     },
     course,
     mocktest,
-    teachers,
+    feature: {
+        teacher: teachers.feature.teacher
+    },
     hero: {
         slide: heroSlides.hero.slide
     },
