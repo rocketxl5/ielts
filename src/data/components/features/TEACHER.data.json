@@ -25,7 +25,7 @@
       ],
       "link": {
         "type": "link",
-        "className": "cta_wide",
+        "className": "cta-wide",
         "to": "/teachers",
         "titleKey": "feature.teacher.link",
         "titleStyle": "main-title"
