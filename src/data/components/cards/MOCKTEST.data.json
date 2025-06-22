@@ -11,7 +11,7 @@
       "body": {},
       "footer": {
         "link": {
-          "className": "primary-btn flex-1",
+          "className": "cta-small flex-1",
           "to": "/mocktests/free-trial",
           "titleKey": "mocktest.cards.free_trial.footer.link",
           "titleStyle": "main-title"

@@ -7,7 +7,7 @@
         "card": {
           "position": "right",
           "link": {
-            "className": "primary-btn",
+            "className": "cta-small",
             "to": "./mocktests/free-trial",
             "titleKey": "hero.slide.trial.card.link",
             "titleStyle": "main-title"
@@ -46,7 +46,7 @@
         "card": {
           "position": "left",
           "link": {
-            "className": "primary-btn",
+            "className": "link-btn__light",
             "to": "./courses",
             "titleKey": "hero.slide.courses.card.link",
             "titleStyle": "main-title"

@@ -1,0 +1,26 @@
+{
+  "feature": {
+    "teacher": {
+      "title": "認識您的教師",
+      "hook": "由經驗豐富且具有認證的 IELTS 講師授課，他們了解您的目標，並知道如何幫助您實現。",
+      "features": {
+        "guidance": {
+          "text": "個人化指導"
+        },
+        "schedule": {
+          "text": "專屬學習時程"
+        },
+        "support": {
+          "text": "多語言支援"
+        },
+        "pricing": {
+          "text": "彈性收費方案"
+        }
+      },
+      "link": {
+        "label": "探索我們的教師 →",
+        "title": "教師"
+      }
+    }
+  }
+}

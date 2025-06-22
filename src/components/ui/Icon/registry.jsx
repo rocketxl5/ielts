@@ -6,6 +6,9 @@ import {
   ChevronRight,
   Dot,
   CircleDot,
+  CalendarCheck,
+  Sliders,
+  Globe,
   Rocket,
   Sparkle, // Best fit for FaGrav
   CheckCircle,
@@ -15,6 +18,10 @@ import {
 import { FaFacebook, FaInstagram, FaYoutube, FaLinkedin } from 'react-icons/fa';
 
 export const IconRegistry = {
+  sparkle: Sparkle,
+  globe: Globe,
+  calendar: CalendarCheck,
+  sliders: Sliders,
   cart: ShoppingCart,
   mail: Mail,
   signin: UserCircle,

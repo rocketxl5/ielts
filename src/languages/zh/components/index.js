@@ -1,7 +1,7 @@
 import heroSlides from './hero/SLIDES.json'
 import course from './cards/COURSE.zh.json'
 import mocktest from './cards/MOCKTEST.zh.json'
-import teachers from './cards/TEACHER.zh.json'
+import teachers from './features/TEACHER.zh.json'
 import singinform from './forms/auth/SIGNIN.zh.json'
 import signup from './forms/auth/SIGNUP.zh.json'
 import socialIcons from './icon/SOCIAL.json'
@@ -14,7 +14,9 @@ const COMPONENTS = {
     },
     course,
     mocktest,
-    teachers,
+    feature: {
+        teacher: teachers.feature.teacher
+    },
     hero: {
         slide: heroSlides.hero.slide
     },
