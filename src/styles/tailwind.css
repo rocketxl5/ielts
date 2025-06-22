@@ -61,8 +61,8 @@
     @apply mb-6 text-sm text-gray-600 hover:underline;
   }
 
-  .cta_wide {
-    @apply inline-block w-full mx-auto mt-10 max-w-[500px] px-6 py-3 text-slate-50 bg-orange-400 hover:bg-orange-500 rounded-lg text-lg font-semibold shadow-md transition;
+  .cta-wide {
+    @apply inline-block w-full mx-auto max-w-[500px] px-6 py-3 text-slate-50 bg-orange-400 hover:bg-orange-500 rounded-lg text-lg font-semibold shadow-md transition;
   }
 
   .cta-small {

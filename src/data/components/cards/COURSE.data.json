@@ -11,7 +11,7 @@
       "body": {},
       "footer": {
         "link": {
-          "className": "link-btn__light",
+          "className": "link-btn__light flex-1",
           "to": "/courses/grammar-basics",
           "titleKey": "course.cards.grammar_basics.footer.link",
           "titleStyle": "main-title"
@@ -32,7 +32,7 @@
       "body": {},
       "footer": {
         "link": {
-          "className": "link-btn__light",
+          "className": "link-btn__light flex-1",
           "to": "/courses/grammar-advanced",
           "titleKey": "course.cards.grammar_advanced.footer.link",
           "titleStyle": "main-title"
@@ -53,7 +53,7 @@
       "body": {},
       "footer": {
         "link": {
-          "className": "link-btn__light",
+          "className": "link-btn__light flex-1",
           "to": "/courses/grammar-advanced",
           "titleKey": "course.cards.ielts_basics.footer.link",
           "titleStyle": "main-title"
@@ -74,7 +74,7 @@
       "body": {},
       "footer": {
         "link": {
-          "className": "link-btn__light",
+          "className": "link-btn__light flex-1",
           "to": "/courses/ielts-advanced",
           "titleKey": "course.cards.ielts_advanced.footer.link",
           "titleStyle": "main-title"
@@ -95,7 +95,7 @@
       "body": {},
       "footer": {
         "link": {
-          "className": "link-btn__light",
+          "className": "link-btn__light flex-1",
           "to": "/courses/ielts-scored-speaking",
           "titleKey": "course.cards.ielts_scored_speaking.footer.link",
           "titleStyle": "main-title"
@@ -116,7 +116,7 @@
       "body": {},
       "footer": {
         "link": {
-          "className": "link-btn__light",
+          "className": "link-btn__light flex-1",
           "to": "/courses/ielts-scored-essay",
           "titleKey": "course.cards.ielts_scored_essay.footer.link",
           "titleStyle": "main-title"
