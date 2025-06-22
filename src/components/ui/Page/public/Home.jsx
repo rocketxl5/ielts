@@ -5,7 +5,7 @@ import {
   PageWrapper,
   Section,
   Scroller,
-  TeachersSection,
+  Feature,
 } from '@components';
 import { useTranslationContext } from '@contexts';
 
@@ -14,7 +14,8 @@ export const Home = () => {
   const slides = translate('hero.slide');
   const courses = translate('course');
   const mocktests = translate('mocktest');
-  const teachers = translate('teachers');
+  const teachers = translate('feature.teacher');
+  console.log(teachers);
 
   return (
     <div className="w-full">
@@ -29,14 +30,9 @@ export const Home = () => {
             ))}
           </Grid.ResponsiveRow>
         </Section.Page>
-        {/* <Section.Page title={teachers.title}>
-          <Grid.Column>
-            {teachers.cards.map((card, i) => (
-              <Card.Teacher key={i} card={card} />
-            ))}
-          </Grid.Column>
-        </Section.Page> */}
-        <TeachersSection />
+        <Section.Feature title={teachers.title}>
+          <Feature {...teachers} />
+        </Section.Feature>
       </PageWrapper>
     </div>
   );
