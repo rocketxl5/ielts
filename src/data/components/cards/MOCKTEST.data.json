@@ -29,7 +29,7 @@
       "body": {},
       "footer": {
         "link": {
-          "className": "link-btn__light",
+          "className": "link-btn__light flex-1",
           "to": "/mocktests/basic-account",
           "titleKey": "mocktest.cards.basic_account.footer.link",
           "titleStyle": "main-title"
@@ -50,7 +50,7 @@
       "body": {},
       "footer": {
         "link": {
-          "className": "link-btn__light",
+          "className": "link-btn__light flex-1",
           "to": "/mocktests/premium-account",
           "titleKey": "mocktest.cards.premium_account.footer.link",
           "titleStyle": "main-title"
