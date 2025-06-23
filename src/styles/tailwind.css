@@ -14,7 +14,7 @@
 
   /* Buttons */
   .base-btn {
-    @apply flex justify-center items-center text-sm leading-5 font-semibold rounded transition-opacity min-h-9 min-w-28 shadow-md;
+    @apply flex justify-center items-center text-sm leading-5 font-semibold rounded transition-opacity min-h-9 min-w-[116px] shadow-md;
   }
 
   .btn-flex {
