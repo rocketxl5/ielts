@@ -1,3 +1,4 @@
+export { apiClient } from './apiClient';
 export { arrayToKeyedObject } from './arrayToKeyedObject';
 export { capitalize } from './capitalize';
 export { deepMergeObjects } from './deepMergeObjects';
