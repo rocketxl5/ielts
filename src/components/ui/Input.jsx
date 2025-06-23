@@ -50,7 +50,6 @@ export const Input = ({
           ariaLabel={show ? 'Hide password' : 'Show password'}
           onClick={() => setShow(!show)}
           className="absolute right-0 px-3 top-0 bottom-0 h-full text-gray-300 text-2xl"
-          value={{ size: 18, className: 'mid-icon__small' }}
         />
       )}
     </div>
