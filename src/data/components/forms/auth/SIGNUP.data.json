@@ -28,9 +28,10 @@
     {
       "type": "password",
       "inputType": "password",
-      "name": "password",
+      "name": "signup_password",
       "autoComplete": "new-password",
       "isRequired": true,
+      "isShowPassword": true,
       "pattern": "^(?=.*\\d)(?=.*[A-Z])(?=.*[a-z])(?=.*[^\\w\\d\\s:])([^\\s]){8,16}$"
     },
     {
@@ -39,6 +40,7 @@
       "name": "password_confirmation",
       "autoComplete": "confirm-password",
       "isRequired": true,
+      "isShowPassword": true,
       "matchesField": "password"
     }
   ],

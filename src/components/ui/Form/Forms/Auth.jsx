@@ -87,6 +87,7 @@ const Auth = ({
                   hasError={!!errorMessage}
                 ></Label>
                 <Input
+                  key={name} // 👈 forces reset on form switch
                   name={name}
                   value={form[name] ?? ''}
                   error={!!errorMessage}
