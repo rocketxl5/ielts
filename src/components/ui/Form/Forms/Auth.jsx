@@ -15,8 +15,8 @@ const Auth = ({
   title = '',
   type,
 }) => {
-  const showCaptcha = type === 'signup';
-  const useHCaptcha = false;
+  // const showCaptcha = type === 'signup';
+  // const useHCaptcha = false;
   const navigate = useNavigate();
   const goBack = useGoBack();
   const { login } = useAuthContext();
@@ -50,7 +50,8 @@ const Auth = ({
     captchaError,
     captchaComponent,
     resetCaptcha,
-  } = useCaptcha({ useHCaptcha, showCaptcha });
+    showCaptcha,
+  } = useCaptcha(type === 'signup');
 
   useEffect(() => {
     resetForm(); // Clears form when switching between 'signin' and 'signup'
