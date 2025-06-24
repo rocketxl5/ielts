@@ -1,7 +1,7 @@
 import { useEffect } from 'react';
 import { Link, useNavigate } from 'react-router-dom';
 import { Input, Label, Loader, Logo } from '@components';
-import { useAuthForm, useGoBack } from '@/hooks';
+import { useAuthForm, useCaptcha, useGoBack } from '@/hooks';
 import { useAuthContext } from '@contexts';
 import { logoDark } from '@images';
 import { submitAuthForm, validateAuthForm } from './utils';
@@ -15,6 +15,8 @@ const Auth = ({
   title = '',
   type,
 }) => {
+  // const showCaptcha = type === 'signup';
+  // const useHCaptcha = false;
   const navigate = useNavigate();
   const goBack = useGoBack();
   const { login } = useAuthContext();
@@ -25,13 +27,13 @@ const Auth = ({
       throw { fieldErrors: validationErrors };
     }
     await submitAuthForm(formData, type, login); // passing type in case submit depends on it
+
     if (type === 'signup') {
       navigate('/code');
     } else {
       navigate('/');
     }
   };
-
   const {
     form,
     errors,
@@ -42,8 +44,18 @@ const Auth = ({
     setErrors,
   } = useAuthForm(fields, handleAuthSubmit);
 
+  const {
+    captchaToken,
+    setCaptchaError,
+    captchaError,
+    captchaComponent,
+    resetCaptcha,
+    showCaptcha,
+  } = useCaptcha(type === 'signup');
+
   useEffect(() => {
     resetForm(); // Clears form when switching between 'signin' and 'signup'
+    resetCaptcha();
   }, [type]);
 
   return (
@@ -105,6 +117,11 @@ const Auth = ({
           }
         )}
       </div>
+      {showCaptcha && (
+        <div className="transform scale-[1.1] origin-top-left">
+          {captchaComponent}
+        </div>
+      )}
       <button
         type="submit"
         className={`mb-4 ${button.className}`}
