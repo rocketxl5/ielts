@@ -44,7 +44,7 @@ export const useCaptcha = (showCaptcha = true) => {
 
   // The JSX to render captcha or null if not showing
   const captchaComponent = showCaptcha ? (
-    <div className="mb-4">
+    <>
       {useHCaptcha ? (
         <HCaptcha
           className="w-full"
@@ -63,7 +63,7 @@ export const useCaptcha = (showCaptcha = true) => {
       {captchaError && (
         <p className="text-red-600 text-sm mt-1">{captchaError}</p>
       )}
-    </div>
+    </>
   ) : null;
 
   return {

@@ -117,11 +117,15 @@ const Auth = ({
           }
         )}
       </div>
+
       {showCaptcha && (
-        <div className="transform scale-[1.1] origin-top-left">
-          {captchaComponent}
+        <div className="w-full flex justify-center">
+          <div className="transform scale-90 4xsm:scale-[1.1] origin-bottom-top mb-2">
+            {captchaComponent}
+          </div>
         </div>
       )}
+
       <button
         type="submit"
         className={`mb-4 ${button.className}`}
