@@ -26,6 +26,14 @@ const Auth = ({
     if (Object.keys(validationErrors).length > 0) {
       throw { fieldErrors: validationErrors };
     }
+
+    if (showCaptcha && !useHCaptcha) {
+      await triggerCaptcha(); // get reCAPTCHA token
+      if (!captchaToken) {
+        setCaptchaError('Please complete the CAPTCHA');
+        throw { fieldErrors: {} };
+      }
+    }
     await submitAuthForm(formData, type, login); // passing type in case submit depends on it
 
     if (type === 'signup') {
@@ -51,6 +59,9 @@ const Auth = ({
     captchaComponent,
     resetCaptcha,
     showCaptcha,
+    triggerCaptcha,
+    isDetecting,
+    useHCaptcha,
   } = useCaptcha(type === 'signup');
 
   useEffect(() => {
@@ -118,9 +129,9 @@ const Auth = ({
         )}
       </div>
 
-      {showCaptcha && (
+      {captchaComponent && (
         <div className="w-full flex justify-center">
-          <div className="transform scale-90 4xsm:scale-[1.1] origin-bottom-top mb-2">
+          <div className="transform scale-90 4xsm:scale-[1.1] origin-bottom-top mb-2 max-w-[280px] w-full">
             {captchaComponent}
           </div>
         </div>
@@ -129,7 +140,7 @@ const Auth = ({
       <button
         type="submit"
         className={`mb-4 ${button.className}`}
-        disabled={isSubmitting}
+        disabled={isSubmitting || isDetecting}
       >
         {!isSubmitting ? button.label : <Loader size="sm" />}
       </button>

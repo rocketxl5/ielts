@@ -1,7 +1,7 @@
 import { useState, useEffect } from 'react';
 import axios from 'axios';
-import ReCAPTCHA from 'react-google-recaptcha';
 import HCaptcha from '@hcaptcha/react-hcaptcha';
+import { useGoogleReCaptcha } from 'react-google-recaptcha-v3';
 
 const RECAPTCHA_SITE_KEY = import.meta.env.VITE_RECAPTCHA_SITE_KEY;
 const HCAPTCHA_SITE_KEY = import.meta.env.VITE_HCAPTCHA_SITE_KEY;
@@ -12,8 +12,7 @@ export const useCaptcha = (showCaptcha = true) => {
   const [isDetecting, setIsDetecting] = useState(true);
   const [useHCaptcha, setUseHCaptcha] = useState(false);
 
-  console.log(RECAPTCHA_SITE_KEY);
-  console.log(HCAPTCHA_SITE_KEY);
+  const { executeRecaptcha } = useGoogleReCaptcha();
 
   useEffect(() => {
     axios
@@ -23,41 +22,48 @@ export const useCaptcha = (showCaptcha = true) => {
         setUseHCaptcha(isChina);
       })
       .catch(() => {
-        setUseHCaptcha(false); // fallback to reCAPTCHA
+        setUseHCaptcha(false);
       })
       .finally(() => {
         setIsDetecting(false);
       });
   }, []);
 
-  // Called when user completes the captcha
+  const triggerCaptcha = async (action = 'submit') => {
+    if (useHCaptcha) return; // hCaptcha is handled via UI
+
+    if (!executeRecaptcha) {
+      setCaptchaError('reCAPTCHA not ready');
+      return;
+    }
+
+    try {
+      const token = await executeRecaptcha(action);
+      setCaptchaToken(token);
+      setCaptchaError('');
+    } catch (err) {
+      setCaptchaError('reCAPTCHA failed');
+    }
+  };
+
   const onCaptchaChange = (token) => {
     setCaptchaToken(token);
     setCaptchaError('');
   };
 
-  // Reset error or token
   const resetCaptcha = () => {
     setCaptchaToken(null);
     setCaptchaError('');
   };
 
-  // The JSX to render captcha or null if not showing
   const captchaComponent = showCaptcha ? (
     <>
-      {useHCaptcha ? (
+      {useHCaptcha && (
         <HCaptcha
           className="w-full"
           sitekey={HCAPTCHA_SITE_KEY}
           onVerify={onCaptchaChange}
           onExpire={() => setCaptchaToken(null)}
-        />
-      ) : (
-        <ReCAPTCHA
-          className="w-full"
-          sitekey={RECAPTCHA_SITE_KEY}
-          onChange={onCaptchaChange}
-          onExpired={() => setCaptchaToken(null)}
         />
       )}
       {captchaError && (
@@ -72,6 +78,8 @@ export const useCaptcha = (showCaptcha = true) => {
     captchaError,
     captchaComponent,
     resetCaptcha,
+    triggerCaptcha,
+    isDetecting,
     showCaptcha,
   };
 };
