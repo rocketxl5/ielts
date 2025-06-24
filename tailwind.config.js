@@ -44,6 +44,8 @@ export default {
   theme: {
     extend: {
       screens: {
+        '4xsm': '385px',
+        '3xsm': '480px',
         '2xsm': { 'max': '576px' },
         'xsm': { min: '577px', max: '639px' },
         '3xl': '1281px',
