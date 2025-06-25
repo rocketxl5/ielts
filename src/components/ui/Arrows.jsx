@@ -4,11 +4,11 @@ export const Arrows = ({ options, slideHandler }) => {
   return options.map((option, i) => {
     const { className, type } = option;
     return (
-      <Button.Base
+      <Button.Root
         key={i}
         className={`${className} side-btn`}
         name="arrowBtn"
-        handleClick={() => slideHandler(type)}
+        onClick={() => slideHandler(type)}
       >
         {
           <Icon.Lucide
@@ -16,7 +16,7 @@ export const Arrows = ({ options, slideHandler }) => {
             className={`w-12 h-12 text-stone-600 ${type === 'next' ? 'translate-x-0.5' : '-translate-x-0.5'}`}
           />
         }
-      </Button.Base>
+      </Button.Root>
     );
   });
 };

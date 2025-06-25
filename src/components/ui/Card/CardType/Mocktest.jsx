@@ -13,8 +13,11 @@ const Mocktest = ({ card, cardWidth, isScrollable = false }) => {
     .join(' ');
 
   const { header, body, footer } = card;
-  const { button = null, link } = footer;
-  const { label, ...rest } = button;
+  const { buttons } = footer;
+  // const { label, ...rest } = button;
+  // console.log(buttons);
+  console.log(card);
+
   return (
     <div className="rounded-2xl shadow-md bg-slate-50 w-full flex flex-col pb-4">
       <div className="flex flex-col h-full">
@@ -32,9 +35,9 @@ const Mocktest = ({ card, cardWidth, isScrollable = false }) => {
             {body.text}
           </p>
         </div>
-        <footer className="flex items-center flex-wrap gap-4 px-4">
-          <LinkBtn {...link} />
-          {label && <Button.Base {...rest}>{label}</Button.Base>}
+        <footer className="flex items-center gap-4 px-4">
+          {/* <LinkBtn {...link} />
+          {label && <Button.Root {...rest}>{label}</Button.Root>} */}
         </footer>
       </div>
     </div>

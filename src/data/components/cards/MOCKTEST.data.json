@@ -10,13 +10,18 @@
       },
       "body": {},
       "footer": {
-        "link": {
-          "className": "cta-small flex-1",
-          "to": "/mocktests/free-trial",
-          "titleKey": "mocktest.cards.free_trial.footer.link",
-          "titleStyle": "main-title"
-        },
-        "button": {}
+        "buttons": [
+          {
+            "type": "link",
+            "variant": "cta",
+            "to": "/mocktests/free-trial",
+            "titleKey": "mocktest.cards.free_trial.footer.link",
+            "titleStyle": "main-title"
+          },
+          {
+            "type": "button"
+          }
+        ]
       }
     },
     {
@@ -28,16 +33,21 @@
       },
       "body": {},
       "footer": {
-        "link": {
-          "className": "link-btn__light flex-1",
-          "to": "/mocktests/basic-account",
-          "titleKey": "mocktest.cards.basic_account.footer.link",
-          "titleStyle": "main-title"
-        },
-        "button": {
-          "className": "ternary-btn",
-          "product": "basic_account_id"
-        }
+        "buttons": [
+          {
+            "type": "link",
+            "variant": "link",
+            "to": "/mocktests/basic-account",
+            "titleKey": "mocktest.cards.basic_account.footer.link",
+            "titleStyle": "main-title",
+            "isLink": true
+          },
+          {
+            "type": "button",
+            "variant": "ternary",
+            "product": "basic_account_id"
+          }
+        ]
       }
     },
     {
@@ -49,16 +59,20 @@
       },
       "body": {},
       "footer": {
-        "link": {
-          "className": "link-btn__light flex-1",
-          "to": "/mocktests/premium-account",
-          "titleKey": "mocktest.cards.premium_account.footer.link",
-          "titleStyle": "main-title"
-        },
-        "button": {
-          "className": "ternary-btn",
-          "product": "premium_account_id"
-        }
+        "buttons": [
+          {
+            "type": "link",
+            "variant": "link",
+            "to": "/mocktests/premium-account",
+            "titleKey": "mocktest.cards.premium_account.footer.link",
+            "titleStyle": "main-title"
+          },
+          {
+            "type": "button",
+            "variant": "ternary",
+            "product": "premium_account_id"
+          }
+        ]
       }
     }
   ]

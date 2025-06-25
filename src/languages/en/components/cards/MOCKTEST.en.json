@@ -12,11 +12,13 @@
         "text": ""
       },
       "footer": {
-        "link": {
-          "label": "Start Test 🚀",
-          "title": "Free Trial"
-        },
-        "button": {}
+        "buttons": {
+          "link": {
+            "label": "Start Test 🚀",
+            "title": "Free Trial"
+          },
+          "button": {}
+        }
       }
     },
     "basic_account": {
@@ -30,12 +32,14 @@
         "text": ""
       },
       "footer": {
-        "link": {
-          "label": "Learn More ✨",
-          "title": "Basic account"
-        },
-        "button": {
-          "label": "Add to Cart"
+        "buttons": {
+          "link": {
+            "label": "Learn More ✨",
+            "title": "Basic account"
+          },
+          "button": {
+            "label": "Add to Cart"
+          }
         }
       }
     },
@@ -50,12 +54,14 @@
         "text": ""
       },
       "footer": {
-        "link": {
-          "label": "Learn More ✨",
-          "title": "Premium Account"
-        },
-        "button": {
-          "label": "Add to Cart"
+        "buttons": {
+          "link": {
+            "label": "Learn More ✨",
+            "title": "Premium Account"
+          },
+          "button": {
+            "label": "Add to Cart"
+          }
         }
       }
     }

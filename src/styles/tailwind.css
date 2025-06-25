@@ -13,8 +13,67 @@
 @layer components {
 
   /* Buttons */
+  /* UPDATED */
+
+  /* BASE CLASS */
+  .btn {
+  @apply inline-flex items-center justify-center font-semibold rounded transition-all duration-200 shadow-md;
+}
+/* SIZES */
+.btn-sm {
+  @apply px-3 py-1.5 text-sm min-h-8;
+}
+
+.btn-md {
+  @apply px-4 py-2 text-base min-h-10;
+}
+
+.btn-lg {
+  @apply px-6 py-3 text-lg min-h-12;
+}
+
+/* VARIANTS */
+.btn-primary {
+  @apply bg-sky-600 text-white border border-sky-600 hover:bg-sky-700;
+}
+
+.btn-secondary {
+  @apply bg-green-600 text-white border border-green-600 hover:bg-green-700;
+}
+
+.btn-ternary {
+  @apply bg-yellow-400 text-slate-900 border border-yellow-400 hover:bg-yellow-300;
+}
+
+.btn-link {
+  @apply text-sky-600 bg-transparent border border-transparent hover:underline;
+}
+
+.btn-link-light {
+  @apply text-sky-600 border border-sky-300 bg-stone-100;
+}
+
+.btn-cta {
+  @apply bg-orange-400 text-white hover:bg-orange-500;
+}
+
+/* UTILITY */
+.btn-side {
+  @apply absolute top-1/2 -translate-y-1/2 z-20 rounded-full bg-slate-50/20;
+}
+
+.btn-expand {
+  @apply w-14 h-12 bg-slate-100 border-b border-slate-200;
+}
+
+.btn-back {
+  @apply mb-6 text-sm text-gray-600 hover:underline;
+}
+
+
+  /* OLD */
   .base-btn {
-    @apply flex justify-center items-center text-sm leading-5 font-semibold rounded transition-opacity min-h-9 min-w-[116px] shadow-md;
+    @apply flex justify-center items-center text-sm leading-5 font-semibold rounded transition-opacity min-h-9 w-full min-w-[104px] shadow-md;
   }
 
   .btn-flex {
@@ -38,7 +97,7 @@
   }
 
   .ternary-btn {
-    @apply base-btn flex-1 border border-yellow-400 bg-yellow-400 text-slate-900;
+    @apply base-btn border border-yellow-400 bg-yellow-400 text-slate-900;
   }
 
   .link-btn {
@@ -53,9 +112,6 @@
     @apply absolute top-1/2 transform -translate-y-1/2 z-20 rounded-full bg-slate-50/20 flex items-center justify-center;
   }
 
-  .expand-btn {
-    @apply flex items-center justify-center w-14 h-12 bg-slate-100 border-b border-slate-200 transition-all duration-[175ms] ease-in-out delay-[25ms];
-  }
 
   .back-btn {
     @apply mb-6 text-sm text-gray-600 hover:underline;
@@ -66,6 +122,10 @@
   }
 
   .cta-small {
+    @apply base-btn text-slate-50 bg-orange-400 hover:bg-orange-500;
+  }
+
+  .cta-mid {
     @apply base-btn text-slate-50 bg-orange-400 hover:bg-orange-500;
   }
 

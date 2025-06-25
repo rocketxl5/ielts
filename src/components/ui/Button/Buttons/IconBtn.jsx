@@ -10,7 +10,7 @@ export const IconBtn = ({
   ariaLabel,
 }) => {
   return (
-    <Button.Base
+    <button
       type="button"
       name={name}
       className={btnStyle}
@@ -18,6 +18,6 @@ export const IconBtn = ({
       onClick={onClick}
     >
       <Icon.Lucide type={type} className={iconStyle} />
-    </Button.Base>
+    </button>
   );
 };

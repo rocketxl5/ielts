@@ -1,12 +1,6 @@
-export const ExpandIcon = ({value = {}}) => {
-  const {className, style} = value
+export const ExpandIcon = () => {
   return (
-    <svg
-      className={className}
-      style={style}
-      fill="currentColor"
-      viewBox="0 0 100 100"
-    >
+    <svg className={'dark-icon'} fill="currentColor" viewBox="0 0 100 100">
       <rect
         className="line left"
         width="50"

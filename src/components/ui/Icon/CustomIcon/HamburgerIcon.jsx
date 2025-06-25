@@ -1,12 +1,6 @@
-export const HamburgerIcon = ({ value = {} }) => {
-  const { className, style } = value;
+export const HamburgerIcon = () => {
   return (
-    <svg
-      className={className}
-      style={style}
-      fill="currentColor"
-      viewBox="0 0 100 100"
-    >
+    <svg className="light-icon" fill="currentColor" viewBox="0 0 100 100">
       <rect
         className="line top"
         width="90"

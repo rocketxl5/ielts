@@ -46,19 +46,22 @@ export const ViewportProvider = ({ children }) => {
 const size =
   viewportWidth <= 480
     ? 'small'
-    : viewportWidth <= 578
-    ? 'compact'
-    : viewportWidth <= 768
-    ? 'medium'
-    : viewportWidth <= 1024
-    ? 'large'
-    : 'xlarge';
+    : viewportWidth <= 524
+      ? 'compact'
+      : viewportWidth <= 768
+        ? 'medium'
+        : viewportWidth <= 1024
+          ? 'large'
+          : viewportWidth <= 1280
+            ? 'xlarge'
+            : 'xxlarge';
 
 // Dynamic flags based on viewport width
 const isSmallViewport = viewportWidth <= 480;
 const isMediumViewport = viewportWidth > 578 && viewportWidth <= 640;
 const isLargeViewport = viewportWidth <= 1024;
 const isXLargeViewport = viewportWidth > 1024;
+const isXXLargeViewport = viewportWidth >= 1280;
 
 return (
   <ViewportContext.Provider
@@ -68,6 +71,7 @@ return (
       isTouch,
       isSmallViewport,
       isXLargeViewport, // this will now update dynamically on resize
+      isXXLargeViewport,
       isPortrait,
       size,
     }}

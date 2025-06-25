@@ -1,7 +1,6 @@
 import { Arrows, Indicators, Title } from '@components';
 import { useScroller } from '@hooks';
 import { useViewportContext } from '@contexts';
-// import styles from './Scroller.module.css';
 
 export const Scroller = ({ title, type, cards }) => {
   const {
@@ -16,7 +15,7 @@ export const Scroller = ({ title, type, cards }) => {
   const { isXLargeViewport } = useViewportContext();
 
   return (
-    <section className="relative w-full max-w-[1024px] h-auto mx-auto mb-8 lg:mb-12">
+    <section className="relative w-full h-auto mx-auto mb-8 lg:mb-12">
       <Title as="h2" className="title-lg__center--dark mb-8">
         {title}
       </Title>
@@ -30,7 +29,7 @@ export const Scroller = ({ title, type, cards }) => {
           slideHandler={slideHandler}
         />
       )}
-      <div className="relative max-w-full lg:max-w-[960px] mx-auto pb-14 snap-x snap-mandatory overscroll-contain [scrollbar-width:none] overflow-x-hidden">
+      <div className="relative max-w-full lg:max-w-screen-xl mx-auto pb-14 snap-x snap-mandatory overscroll-contain [scrollbar-width:none] overflow-x-hidden">
         {/* Indicators */}
         {cards && (
           <Indicators

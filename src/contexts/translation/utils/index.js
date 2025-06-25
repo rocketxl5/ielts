@@ -1,4 +1,5 @@
 export { getValueByPath } from './getValueByPath'
 export { joinPath } from './joinPath'
+export { mergeArrayToObject } from './mergeArrayToObject'
 export { mergeTranslations } from './mergeTranslations'
 export { recursiveMerge } from './recursiveMerge'

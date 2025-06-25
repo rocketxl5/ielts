@@ -1,18 +1,20 @@
-import { Button, Icon } from '@components';
+import { Icon } from '@components';
 import { useMenuContext } from '@contexts';
 
 export const HamburgerBtn = () => {
-  const { isOpenMenu, toggleMenu } = useMenuContext();  
+  const { isOpenMenu, toggleMenu } = useMenuContext();
+
   return (
-    <Button.Base
-      className="hamburger-btn"
-      name="hamburger-btn"
+    <button
+      type="button"
+      className="hamburger"
+      name="hamburger"
       aria-controls="mobile-menu"
       aria-expanded={isOpenMenu}
       aria-label="Toggle menu"
-      handleClick={() => toggleMenu()}
+      onClick={toggleMenu}
     >
-      {<Icon.Hamburger />}
-    </Button.Base>
+      <Icon.Hamburger />
+    </button>
   );
 };

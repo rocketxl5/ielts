@@ -14,15 +14,19 @@ const settings = {
   },
   medium: {
     visible: 2,
-    space: 0.07,
+    space: 0.03,
   },
   large: {
     visible: 3,
-    space: 0.03,
+    space: 0.01,
   },
   xlarge: {
-    visible: 3,
-    space: 0.04,
+    visible: 4,
+    space: 0.01,
+  },
+  xxlarge: {
+    visible: 4,
+    space: 0.01,
   },
 };
 
