@@ -1,6 +1,7 @@
 import * as CutstomIcon from './CustomIcon';
 import { IconContext } from 'react-icons';
 import { IconRegistry } from './registry';
+import { getIconClasses } from './iconConfig';
 import { useIconContext } from '@contexts';
 
 export const Icon = {
@@ -20,31 +21,32 @@ export const Icon = {
     const iconProps = Icon.MergeStyles('custom', value);
     return <CutstomIcon.Hamburger value={{ ...iconProps }} />;
   },
-  React: ({ type, value = {} }) => {
+  React: ({ type, value }) => {
     const IconComponent = IconRegistry[type];
 
     if (!IconComponent) {
-      console.warn(`React icon "${type}" not found.`);
+      console.warn(`React icon not found.`);
       return null;
     }
-    const iconProps = Icon.MergeStyles('react', value);
     return (
       <IconContext.Provider value={value}>
         <IconComponent />
       </IconContext.Provider>
     );
   },
-  Lucide: ({ type, className = '', ...props }) => {
+  Lucide: ({ type, size, className, variant, ...props }) => {
     const IconComponent = IconRegistry[type];
 
     if (!IconComponent) {
-      console.warn(`Lucide icon "${type}" not found.`);
+      console.warn(`Lucide icon not found.`);
       return null;
     }
 
+    const classes = getIconClasses({ size, className, variant });
+
     return (
       <IconComponent
-        className={className}
+        className={classes}
         width="1em" // ✅ Let Tailwind control width
         height="1em" // ✅ Let Tailwind control height
         stroke="currentColor" // Optional: ensures `text-*` sets color

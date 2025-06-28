@@ -3,8 +3,8 @@ import { Button, Icon } from '@components';
 export const IconBtn = ({
   btnStyle = '',
   iconStyle = '',
+  iconType = 'lucide',
   name,
-  type,
   value = {},
   onClick,
   ariaLabel,

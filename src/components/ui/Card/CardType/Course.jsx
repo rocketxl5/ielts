@@ -13,9 +13,7 @@ const Course = ({ card, cardWidth, isScrollable = false }) => {
     .filter(Boolean)
     .join(' ');
 
-  const { header, body, footer } = card;
-  const { button, link } = footer;
-  const { label, ...rest } = button;
+  const { buttons, image, text, title } = card;
 
   return (
     <div
@@ -23,28 +21,32 @@ const Course = ({ card, cardWidth, isScrollable = false }) => {
       style={isScrollable && { maxWidth: cardWidth }}
     >
       <div className="flex flex-col h-full">
-        <header className="w-full mb-4">
+        <header className="w-full">
           <PreloadImage
             className="inline-block w-full h-auto rounded-t-lg"
-            {...header.image}
+            {...image}
           />
         </header>
         <div className="flex flex-col h-full mb-4">
-          {/* <Title as="h3" className="card-title">
-            {body.title}
-          </Title> */}
-          <section className="flex-1 bg-slate-50 tracking-tight leading-snug">
-            <p
-              dangerouslySetInnerHTML={{
-                __html: body.text,
-              }}
-              className="px-4 mx-2 leading-5 text-responsive-xsm text-stone-900"
-            />
-          </section>
+          <Title as="h3" className="card-title mb-2">
+            {title}
+          </Title>
+          <p
+            dangerouslySetInnerHTML={{
+              __html: text,
+            }}
+            className="px-4 text-responsive-xsm text-stone-900 flex-1 bg-slate-50 tracking-tight leading-snug"
+          />
         </div>
-        <footer className="flex px-4 gap-4">
-          <LinkBtn {...link} />
-          {label && <Button.Root {...rest}>{label}</Button.Root>}
+        <footer className="flex items-center gap-4 px-4">
+          {buttons.map((button, i) => {
+            const { label, ...rest } = button;
+            return (
+              <Button.Root key={i} {...rest}>
+                {label}
+              </Button.Root>
+            );
+          })}
         </footer>
       </div>
     </div>

@@ -1,4 +1,5 @@
 import { Button, Icon } from '@components';
+import { cn } from '@utils';
 
 const settings = {
   carousel: {
@@ -22,7 +23,7 @@ export const Indicators = ({
     >
       {[...Array(count).keys()].map((_, i) => (
         <Button.Root
-          size="sm"
+          size="xsm"
           variant="base"
           key={i}
           disabled={disabled}

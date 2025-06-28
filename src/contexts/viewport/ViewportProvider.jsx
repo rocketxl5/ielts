@@ -61,7 +61,8 @@ const isSmallViewport = viewportWidth <= 480;
 const isMediumViewport = viewportWidth > 578 && viewportWidth <= 640;
 const isLargeViewport = viewportWidth <= 1024;
 const isXLargeViewport = viewportWidth > 1024;
-const isXXLargeViewport = viewportWidth >= 1280;
+const is2XLargeViewport = viewportWidth >= 1280;
+const isWideViewport = viewportWidth > 1324;
 
 return (
   <ViewportContext.Provider
@@ -71,7 +72,8 @@ return (
       isTouch,
       isSmallViewport,
       isXLargeViewport, // this will now update dynamically on resize
-      isXXLargeViewport,
+      is2XLargeViewport,
+      isWideViewport,
       isPortrait,
       size,
     }}

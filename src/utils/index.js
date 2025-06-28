@@ -1,5 +1,6 @@
 export { arrayToKeyedObject } from './arrayToKeyedObject';
 export { capitalize } from './capitalize';
+export { cn } from './cn';
 export { deepMergeObjects } from './deepMergeObjects';
 export { getBlurPlaceholder } from './getBlurPlaceholder';
 export { getFirstKey } from './getFirstKey';

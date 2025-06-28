@@ -2,66 +2,47 @@
   "title": "IELTS Mocktests",
   "cards": {
     "free_trial": {
-      "header": {
-        "image": {
-          "alt": "Two young women watching computer screen"
-        }
+      "image": {
+        "alt": "Two young women watching computer screen"
       },
-      "body": {
-        "title": "Free Trial",
-        "text": ""
-      },
-      "footer": {
-        "buttons": {
-          "link": {
-            "label": "Start Test 🚀",
-            "title": "Free Trial"
-          },
-          "button": {}
+      "title": "Free Trial",
+      "text": "",
+      "buttons": {
+        "link": {
+          "label": "Start Test 🚀",
+          "title": "Free Trial"
         }
       }
     },
     "basic_account": {
-      "header": {
-        "image": {
-          "alt": "Young man with laptop in a cafe"
-        }
+      "image": {
+        "alt": "Young man with laptop in a cafe"
       },
-      "body": {
-        "title": "Basic Account",
-        "text": ""
-      },
-      "footer": {
-        "buttons": {
-          "link": {
-            "label": "Learn More ✨",
-            "title": "Basic account"
-          },
-          "button": {
-            "label": "Add to Cart"
-          }
+      "title": "Basic Account",
+      "text": "",
+      "buttons": {
+        "link": {
+          "label": "Learn More ✨",
+          "title": "Basic account"
+        },
+        "button": {
+          "label": "Add to Cart"
         }
       }
     },
     "premium_account": {
-      "header": {
-        "image": {
-          "alt": "Man watching laptop with headphones"
-        }
+      "image": {
+        "alt": "Man watching laptop with headphones"
       },
-      "body": {
-        "title": "Premium Account",
-        "text": ""
-      },
-      "footer": {
-        "buttons": {
-          "link": {
-            "label": "Learn More ✨",
-            "title": "Premium Account"
-          },
-          "button": {
-            "label": "Add to Cart"
-          }
+      "title": "Premium Account",
+      "text": "",
+      "buttons": {
+        "link": {
+          "label": "Learn More ✨",
+          "title": "Premium Account"
+        },
+        "button": {
+          "label": "Add to Cart"
         }
       }
     }

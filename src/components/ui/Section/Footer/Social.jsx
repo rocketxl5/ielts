@@ -21,7 +21,7 @@ const Social = ({ children, title }) => {
               target="_blank"
               rel="noreferrer"
             >
-              <Icon.React type={type} value={{ className: 'light-icon' }} />
+              <Icon.React type={type} value={'light-icon'} />
             </a>
           );
         })}

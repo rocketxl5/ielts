@@ -4,7 +4,6 @@ import {
   UserCircle,
   ChevronLeft,
   ChevronRight,
-  Dot,
   CircleDot,
   CalendarCheck,
   Sliders,
@@ -27,7 +26,6 @@ export const IconRegistry = {
   signin: UserCircle,
   previous: ChevronLeft,
   next: ChevronRight,
-  dot: Dot,
   dotcircle: CircleDot,
   rocket: Rocket,
   current: Sparkle, // No Grav in Lucide; Sparkle gives a youthful feel

@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom';
 import { forwardRef } from 'react';
-import { getButtonClasses } from './utils/buttonConfig';
+import { getBtnClasses } from './utils/btnConfig';
 
 export const Button = forwardRef(
   (
@@ -8,19 +8,31 @@ export const Button = forwardRef(
       children,
       variant = 'bare', // 'primary' | 'secondary' | 'link' | 'ghost' | 'bare'
       size = 'md', // 'sm' | 'md' | 'lg'
+      flex = false,
       wide = false,
-      to,
       onClick,
       className = '',
+      type = '',
       ...props
     },
     ref
   ) => {
-    const classes = getButtonClasses({ variant, size, wide, className });
+    variant === 'arrow' && console.log(getBtnClasses({ variant }));
 
-    if (to) {
+    const classes = getBtnClasses({ flex, variant, size, wide, className });
+
+    if (type === 'link') {
+      // console.log(props);
+
+      const { titleKey, titleStyle, ...rest } = props;
+
       return (
-        <Link ref={ref} to={to} className={classes} {...props}>
+        <Link
+          {...rest}
+          className={classes}
+          state={{ titleKey: titleKey, titleStyle: titleStyle }}
+          ref={ref}
+        >
           {children}
         </Link>
       );
