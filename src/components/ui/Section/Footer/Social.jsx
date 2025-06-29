@@ -15,13 +15,14 @@ const Social = ({ children, title }) => {
           const { key, href, text, type } = icon;
           return (
             <a
+              className="w-8 h-8"
               key={key}
               href={href}
               aria-label={text}
               target="_blank"
               rel="noreferrer"
             >
-              <Icon.React type={type} value={{ className: 'light-icon' }} />
+              <Icon.React type={type} variant={'light'} size={'xl'} />
             </a>
           );
         })}

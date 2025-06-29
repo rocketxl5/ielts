@@ -1,30 +1,51 @@
+import { Link } from 'react-router-dom';
 import { forwardRef } from 'react';
+import { getBtnClasses } from './utils/btnConfig';
 
 export const Button = forwardRef(
   (
     {
       children,
+      variant = 'bare',
+      flex = false,
+      wide = false,
+      onClick,
       className = '',
-      name = '',
-      type = 'button',
-      handleClick = () => {},
-      disabled = false,
-      ...ariaProps
+      type = '',
+      size = '',
+      ...props
     },
     ref
   ) => {
+    const classes = getBtnClasses({ flex, variant, size, wide, className });
+
+    if (type === 'link') {
+      const { titleKey, titleStyle, ...rest } = props;
+
+      return (
+        <Link
+          {...rest}
+          className={classes}
+          state={{ titleKey: titleKey, titleStyle: titleStyle }}
+          ref={ref}
+        >
+          {children}
+        </Link>
+      );
+    }
+
     return (
       <button
-        className={className}
-        name={name}
-        type={type}
-        disabled={disabled}
-        onClick={handleClick}
         ref={ref}
-        {...ariaProps} // Only includes ARIA attributes if passed
+        type={type}
+        onClick={onClick}
+        className={classes}
+        {...props}
       >
         {children}
       </button>
     );
   }
 );
+
+// Button.displayName = 'Button';

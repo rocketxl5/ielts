@@ -5,7 +5,7 @@
         "card": {
           "title": "IELTS Mock Tests Like No Other",
           "text": "The best way to be IELTS-prepared!",
-          "link": {
+          "button": {
             "label": "Start Test 🚀",
             "title": "Free Trial"
           }
@@ -19,8 +19,8 @@
         "card": {
           "title": "Flexibility To Fit Your Needs",
           "text": "Unlimited access to online courses and exercises.",
-          "link": {
-            "label": "Learn More ✨",
+          "button": {
+            "label": "Explore ✨",
             "title": "Courses"
           }
         },
@@ -33,7 +33,7 @@
         "card": {
           "title": "Everything You Need To Succeed",
           "text": "Basic to Advanced Courses.",
-          "link": {
+          "button": {
             "label": "Sign Up"
           }
         },

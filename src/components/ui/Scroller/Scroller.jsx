@@ -1,7 +1,11 @@
-import { Arrows, Indicators, Title } from '@components';
+import { Button, Icon, Indicators, Title } from '@components';
 import { useScroller } from '@hooks';
 import { useViewportContext } from '@contexts';
-// import styles from './Scroller.module.css';
+
+const sideBtns = [
+  { type: 'next', className: 'right-[-3.5rem]' },
+  { type: 'previous', className: 'left-[-3.5rem]' },
+];
 
 export const Scroller = ({ title, type, cards }) => {
   const {
@@ -13,24 +17,37 @@ export const Scroller = ({ title, type, cards }) => {
     marginFix,
     gapOffset,
   } = useScroller(cards, type);
-  const { isXLargeViewport } = useViewportContext();
+  const { isWideViewport } = useViewportContext();
 
   return (
-    <section className="relative w-full max-w-[1024px] h-auto mx-auto mb-8 lg:mb-12">
+    <section className="relative w-full h-auto mx-auto mb-8 lg:mb-12">
       <Title as="h2" className="title-lg__center--dark mb-8">
         {title}
       </Title>
-      {/* Desktop Navigation Arrows */}
-      {isXLargeViewport && (
-        <Arrows
-          options={[
-            { type: 'next', className: 'right-0' },
-            { type: 'previous', className: 'left-0' },
-          ]}
-          slideHandler={slideHandler}
-        />
-      )}
-      <div className="relative max-w-full lg:max-w-[960px] mx-auto pb-14 snap-x snap-mandatory overscroll-contain [scrollbar-width:none] overflow-x-hidden">
+      {/* Desktop Navigation Arrow */}
+      {isWideViewport &&
+        sideBtns.map((btn, i) => {
+          const { type, className } = btn;
+          return (
+            <Button.Root
+              key={i}
+              className={`bg-slate-300/20 ${className}`}
+              size="sm"
+              variant="arrow"
+              onClick={() => slideHandler(type)}
+            >
+              {
+                <Icon.Lucide
+                  type={type}
+                  className={`${type === 'next' ? 'translate-x-0.5' : '-translate-x-0.5'}`}
+                  size="full"
+                  variant="dark"
+                />
+              }
+            </Button.Root>
+          );
+        })}
+      <div className="relative max-w-full lg:max-w-screen-xl mx-auto pb-14 snap-x snap-mandatory overscroll-contain [scrollbar-width:none] overflow-x-hidden">
         {/* Indicators */}
         {cards && (
           <Indicators

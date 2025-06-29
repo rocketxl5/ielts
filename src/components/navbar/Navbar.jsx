@@ -1,4 +1,4 @@
-import { Button, LinkIcon, DesktopMenu, MobileMenu } from '@components';
+import { Button, Icon, DesktopMenu, MobileMenu } from '@components';
 import { useTranslationContext } from '@contexts';
 
 export const Navbar = ({ auth, isLargeViewport }) => {
@@ -27,9 +27,25 @@ export const Navbar = ({ auth, isLargeViewport }) => {
       >
         <Button.Translation />
         {/* Signin button */}
-        {!auth && <LinkIcon {...icon?.signin} />}
+        {!auth && (
+          <Button.Root
+            type={'link'}
+            size={'fixedSm'}
+            variant={'nav'}
+            to={'/signin'}
+          >
+            {<Icon.Lucide type="signin" variant={'light'} size="full" />}
+          </Button.Root>
+        )}
         {/* Cart button */}
-        <LinkIcon {...icon?.cart} />
+        <Button.Root
+          type={'link'}
+          size={'fixedSm'}
+          variant={'nav'}
+          to={'/signin'}
+        >
+          {<Icon.Lucide type={'cart'} variant={'light'} size={'full'} />}
+        </Button.Root>
         {/* Only render HamburgerBtn on mobile */}
         {isLargeViewport && <Button.Hamburger />}
       </div>

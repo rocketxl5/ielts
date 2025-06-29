@@ -1,4 +1,5 @@
 import { Button, Icon } from '@components';
+import { cn } from '@utils';
 
 const settings = {
   carousel: {
@@ -17,14 +18,16 @@ export const Indicators = ({
 }) => {
   return (
     <div
-      className="absolute inset-x-0 mx-auto bottom-4 flex justify-center gap-4 z-10"
+      className="absolute inset-x-0 mx-auto bottom-4 flex justify-center gap-4"
       style={{ bottom: settings[variant].bottom }}
     >
       {[...Array(count).keys()].map((_, i) => (
-        <Button.Base
+        <Button.Root
+          size="xsm"
+          variant="base"
           key={i}
           disabled={disabled}
-          handleClick={() => {
+          onClick={() => {
             if (!disabled && !indicators.includes(i)) {
               slideHandler(i);
             }
@@ -35,7 +38,7 @@ export const Indicators = ({
               indicators.includes(i) ? 'text-sky-600' : 'text-slate-200'
             }`}
           />
-        </Button.Base>
+        </Button.Root>
       ))}
     </div>
   );

@@ -4,7 +4,6 @@ import {
   UserCircle,
   ChevronLeft,
   ChevronRight,
-  Dot,
   CircleDot,
   CalendarCheck,
   Sliders,
@@ -18,16 +17,15 @@ import {
 import { FaFacebook, FaInstagram, FaYoutube, FaLinkedin } from 'react-icons/fa';
 
 export const IconRegistry = {
-  sparkle: Sparkle,
-  globe: Globe,
-  calendar: CalendarCheck,
-  sliders: Sliders,
+  guide: Sparkle,
+  global: Globe,
+  schedule: CalendarCheck,
+  tune: Sliders,
   cart: ShoppingCart,
   mail: Mail,
   signin: UserCircle,
   previous: ChevronLeft,
   next: ChevronRight,
-  dot: Dot,
   dotcircle: CircleDot,
   rocket: Rocket,
   current: Sparkle, // No Grav in Lucide; Sparkle gives a youthful feel

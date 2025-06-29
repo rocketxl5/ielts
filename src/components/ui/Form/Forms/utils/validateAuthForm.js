@@ -18,6 +18,7 @@ export function validateAuthForm(values, fields) {
 
     // Required validation
     if (isRequired && !value) {
+      console.log(name);
       errors[name] = requiredMsg || `${capitalize(name)} is required`;
       continue;
     }

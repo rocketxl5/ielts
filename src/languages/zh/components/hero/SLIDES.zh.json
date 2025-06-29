@@ -2,40 +2,45 @@
   "hero": {
     "slide": {
       "trial": {
-        "alt": "測試你的能力投影片",
-        "sources": {},
         "card": {
           "title": "前所未有的 IELTS 模擬測驗",
           "text": "讓你充分準備 IELTS 的最佳方式！",
-          "link": {
+          "button": {
             "label": "立即試用",
             "title": "免費試用"
-          }
+          },
+          "image": {
+            "alt": "測試你的能力投影片"
+          },
+          "sources": {}
         }
       },
       "courses": {
-        "alt": "符合你需求的彈性課程投影片",
-        "sources": {},
         "card": {
           "title": "符合你需求的彈性課程",
           "text": "無限存取線上課程與練習。",
-          "link": {
-            "label": "了解更多",
+          "button": {
+            "label": "探索 ✨",
             "title": "課程"
           }
-        }
+        },
+        "image": {
+          "alt": "符合你需求的彈性課程投影片"
+        },
+        "sources": {}
       },
       "signup": {
-        "alt": "成功所需的一切投影片",
-        "sources": {},
         "card": {
           "title": "成功所需的一切",
           "text": "從基礎到進階的完整課程。",
-          "link": {
-            "label": "立即註冊",
-            "title": "註冊"
+          "button": {
+            "label": "立即註冊"
           }
-        }
+        },
+        "image": {
+          "alt": "成功所需的一切投影片"
+        },
+        "sources": {}
       }
     }
   }

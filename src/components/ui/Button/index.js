@@ -1,10 +1,9 @@
-import { Button as Base } from './Button'
-import { ExpandBtn, HamburgerBtn, IconBtn, TranslationBtn } from './Buttons/index'
+import { Button as Root } from './Button'
+import { ExpandBtn as Expand, HamburgerBtn as Hamburger, TranslationBtn as Translation } from './Buttons/index'
 
 export const Button = {
-  Base,
-  Expand: ExpandBtn,
-  Hamburger: HamburgerBtn,
-  Icon: IconBtn,
-  Translation: TranslationBtn,
+  Root,
+  Expand,
+  Hamburger,
+  Translation,
 };

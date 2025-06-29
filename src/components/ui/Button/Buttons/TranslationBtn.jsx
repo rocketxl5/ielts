@@ -1,5 +1,4 @@
 import { useState, useEffect } from 'react';
-import { Button } from '@components';
 import { useTranslationContext } from '@contexts';
 
 export const TranslationBtn = () => {
@@ -11,12 +10,14 @@ export const TranslationBtn = () => {
   }, [language]);
 
   return (
-    <Button.Base
+    <button
       className="text-sm font-semibold border-2 border-slate-100 rounded-sm py-[6px] min-w-[30px] text-center text-slate-100 leading-none"
       name="translation"
-      handleClick={() => changeLanguage(translation.toLowerCase())}
+      type="button"
+      onClick={() => changeLanguage(translation.toLowerCase())}
+      aria-label={`Switch to ${translation} language`}
     >
       {translation}
-    </Button.Base>
+    </button>
   );
 };
