@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { Button, PreloadImage, LinkBtn, Title } from '@components';
+import { Button, PreloadImage, Title } from '@components';
 
 const Course = ({ btnSize, card, cardWidth, isScrollable = false }) => {
   const wrapperClasses = [

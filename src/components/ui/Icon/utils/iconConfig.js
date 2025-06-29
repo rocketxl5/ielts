@@ -10,9 +10,13 @@ export const iconVariant = {
     default: 'text-slate-600',
     primary: 'text-sky-600',
     secondary: 'text-green-600',
-    ghost: 'text-slate-500',
+    ghost: 'text-slate-300',
     light: 'text-slate-100',
-    dark: 'text-stone-600'
+    dark: 'text-stone-600',
+    blue: 'text-blue-500',
+    violet: 'text-violet-500',
+    green: 'text-green-500',
+    orange: 'text-orange-500'
 };
 
 // FINAL VERSION
@@ -39,8 +43,8 @@ export const getIconClasses = ({
     fallback = false, // ✅ boolean fallback flag
 }) => {
     const sizeClass = fallback ? '' : iconSize[size] || 'w-full h-full';
-
-    return [sizeClass, iconVariant[variant] || '', className]
+    const variantClass = fallback ? '' : iconVariant[variant] || 'text-orange-500';
+    return [sizeClass, variantClass || '', className]
         .filter(Boolean)
         .join(' ');
 };

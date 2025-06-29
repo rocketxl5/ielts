@@ -3,31 +3,31 @@
     "teacher": {
       "features": [
         {
-          "type": "guidance",
-          "icon": "sparkle",
-          "className": "w-6 h-6 text-blue-500"
+          "type": "guide",
+          "variant": "blue",
+          "size": "md"
         },
         {
           "type": "schedule",
-          "icon": "calendar",
-          "className": "w-6 h-6 text-green-500"
+          "variant": "green",
+          "size": "md"
         },
         {
-          "type": "support",
-          "icon": "globe",
-          "className": "w-6 h-6 text-violet-500"
+          "type": "global",
+          "variant": "violet",
+          "size": "md"
         },
         {
-          "type": "pricing",
-          "icon": "sliders",
-          "className": "w-6 h-6 text-orange-500"
+          "type": "tune",
+          "variant": "orange",
+          "size": "md"
         }
       ],
-      "link": {
+      "button": {
         "type": "link",
-        "className": "cta-wide",
+        "variant": "feature",
         "to": "/teachers",
-        "titleKey": "feature.teacher.link",
+        "titleKey": "feature.teacher.button",
         "titleStyle": "main-title"
       }
     }

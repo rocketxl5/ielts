@@ -17,8 +17,6 @@ export const Button = forwardRef(
     },
     ref
   ) => {
-    variant === 'arrow' && console.log(getBtnClasses({ variant }));
-
     const classes = getBtnClasses({ flex, variant, size, wide, className });
 
     if (type === 'link') {

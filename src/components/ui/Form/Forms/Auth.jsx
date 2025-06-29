@@ -15,14 +15,9 @@ const Auth = ({
   title = '',
   type,
 }) => {
-  // const showCaptcha = type === 'signup';
-  // const useHCaptcha = false;
   const navigate = useNavigate();
   const goBack = useGoBack();
   const { login } = useAuthContext();
-
-  console.log(fields);
-  
 
   const handleAuthSubmit = async (formData) => {
     const validationErrors = validateAuthForm(formData, fields);

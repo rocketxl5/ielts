@@ -1,4 +1,4 @@
-import { Button, BlurImage, LinkBtn, Title } from '@components';
+import { Button, BlurImage, Title } from '@components';
 import { useViewportContext } from '@contexts';
 
 const Mocktest = ({ card, cardWidth, isScrollable = false }) => {

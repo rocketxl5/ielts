@@ -17,10 +17,10 @@ import {
 import { FaFacebook, FaInstagram, FaYoutube, FaLinkedin } from 'react-icons/fa';
 
 export const IconRegistry = {
-  sparkle: Sparkle,
-  globe: Globe,
-  calendar: CalendarCheck,
-  sliders: Sliders,
+  guide: Sparkle,
+  global: Globe,
+  schedule: CalendarCheck,
+  tune: Sliders,
   cart: ShoppingCart,
   mail: Mail,
   signin: UserCircle,

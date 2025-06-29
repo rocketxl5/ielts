@@ -3,7 +3,7 @@ import { capitalize } from '@utils';
 
 export const Footer = ({ sections, copyright }) => {
   return (
-    <footer className="w-full min-w-[375px] max-w-screen-xl min-h-12 mx-auto mt-4 bg-slate-800 text-slate-100">
+    <footer className="w-full min-w-[375px] max-w-screen-xl min-h-12 mx-auto mt-4 bg-slate-800 text-slate-100 rounded-t-md">
       <div className="w-full grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8 px-6 py-8">
         {sections.map((section, i) => {
           const { type, ...rest } = section;

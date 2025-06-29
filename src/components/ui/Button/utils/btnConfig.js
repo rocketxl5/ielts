@@ -13,6 +13,8 @@ export const btnVariant = {
   secondary: `${base} bg-green-600 text-white hover:bg-green-700 border border-green-600 rounded`,
   side: `${base} bg-slate-50/20 rounded-full hover:bg-slate-100/50 shadow-md`,
   ternary: `${base} bg-yellow-400 text-slate-900 hover:bg-yellow-500 border border-yellow-400 rounded`,
+  wide: 'inline-block w-full mx-auto max-w-[500px] px-6 py-3 text-slate-50 bg-orange-400 hover:bg-orange-500 rounded-lg text-lg font-semibold shadow-md transition',
+  feature: 'inline-block w-full mx-auto max-w-[500px] px-6 py-3 text-slate-50 bg-orange-400 hover:bg-orange-500 rounded-lg text-lg font-semibold shadow-md transition'
 };
 
 // export const btnSize = {
