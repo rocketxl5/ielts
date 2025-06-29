@@ -19,7 +19,8 @@ export const FlexCard = ({ title, header, body, footer, cardWidth, isScrollable 
 
   return (
     <div
-    className={wrapperClasses} style={isScrollable && { maxWidth: cardWidth }}
+      className={wrapperClasses}
+      style={isScrollable && { maxWidth: cardWidth }}
     >
       <div className="flex flex-col h-full gap-4">
         {/* Header */}
@@ -40,9 +41,7 @@ export const FlexCard = ({ title, header, body, footer, cardWidth, isScrollable 
 
         {/* Body */}
         <div className="flex-1 flex flex-col justify-start bg-slate-50 tracking-tight leading-snug">
-          {text && (
-            <p className="px-4 sm:text-sm text-stone-700">{text}</p>
-          )}
+          {text && <p className="px-4 sm:text-sm text-stone-700">{text}</p>}
         </div>
 
         {/* Footer */}
@@ -57,7 +56,7 @@ export const FlexCard = ({ title, header, body, footer, cardWidth, isScrollable 
             </Link>
           )}
           {cta?.text && (
-            <Button.Base variant={cta.variant}>{cta.text}</Button.Base>
+            <Button.Root variant={cta.variant}>{cta.text}</Button.Root>
           )}
         </footer>
       </div>

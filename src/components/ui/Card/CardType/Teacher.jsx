@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom';
-import { Button, PreloadImage, LinkBtn, Title } from '@components';
+import { Button, PreloadImage, Title } from '@components';
 import { appData } from '@data';
 
 const Teacher = ({ card, isScrollable = false }) => {

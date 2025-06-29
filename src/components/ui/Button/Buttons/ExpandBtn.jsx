@@ -4,14 +4,14 @@ import { useMenuContext } from '@contexts';
 export const ExpandBtn = ({ index, value }) => {
   const { openIndex, setOpenIndex } = useMenuContext();
   return (
-    <Button.Base
-      className="expand-btn"
-      name="expand-btn"
+    <button
+      className="expand"
+      name="expand"
       aria-controls={`submenu-${index}`}
       aria-expanded={openIndex === index}
-      handleClick={() => setOpenIndex(index !== openIndex ? index : null)}
+      onClick={() => setOpenIndex(index !== openIndex ? index : null)}
     >
       {<Icon.Expand {...value} />}
-    </Button.Base>
+    </button>
   );
 };

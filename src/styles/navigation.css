@@ -1,58 +1,61 @@
 /* source @ https://www.youtube.com/watch?v=R00QiudbD4Y&t=3167s */
 
 /* HamburgerIcon button animation */
-.hamburger-btn .line {
+.hamburger .line {
   transition: y 100ms ease-in 100ms, transform 100ms ease-in, opacity 0ms 100ms;
   transform-origin: center;
 }
 
-/* Open Menu/Searchbar hamburger-btn [X] animation rules */
-.hamburger-btn[aria-expanded='true'] .line {
+/* Open Menu/Searchbar hamburger [X] animation rules */
+.hamburger[aria-expanded='true'] .line {
   transition: y 100ms ease-in, transform 100ms ease-in 100ms, opacity 0ms 100ms;
 }
 
-.hamburger-btn[aria-expanded='true'] :is(.top, .bottom) {
+.hamburger[aria-expanded='true'] :is(.top, .bottom) {
   y: 45px;
 }
 
-.hamburger-btn[aria-expanded='true'] .top {
+.hamburger[aria-expanded='true'] .top {
   transform: rotate(45deg);
   -webkit-transform: rotate(45deg);
 }
 
-.hamburger-btn[aria-expanded='true'] .middle {
+.hamburger[aria-expanded='true'] .middle {
   opacity: 0;
 }
 
-.hamburger-btn[aria-expanded='true'] .bottom {
+.hamburger[aria-expanded='true'] .bottom {
   transform: rotate(-45deg);
   -webkit-transform: rotate(-45deg);
 }
 
+.expand {
+  @apply flex items-center justify-center w-14 h-12 bg-slate-100 border-b border-slate-200 transition-all duration-[175ms] ease-in-out delay-[25ms];
+}
 
 /* Submenu expand button animation */
-.expand-btn .line {
+.expand .line {
   transform-origin: center;
   transition: transform 175ms ease-in-out 50ms;
 }
 
-.expand-btn .left {
+.expand .left {
   transform: rotate(-45deg);
 }
 
-.expand-btn .right {
+.expand .right {
   transform: rotate(45deg);
 }
 
-.expand-btn[aria-expanded='true'] .left {
+.expand[aria-expanded='true'] .left {
   transform: rotate(0) translate(15px, -15px) scaleX(0.9);
 }
 
-.expand-btn[aria-expanded='true'] .right {
+.expand[aria-expanded='true'] .right {
   transform: rotate(0) translate(-15px, -15px) scaleX(0.9);
 }
 
-.expand-btn[aria-expanded='true'] {
+.expand[aria-expanded='true'] {
   background-color: #f8fafc;
   border-bottom-color: transparent;
   /* Optional: background transition if needed */

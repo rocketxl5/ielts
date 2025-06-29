@@ -2,16 +2,12 @@
   "title": "IELTS 模擬測驗",
   "cards": {
     "free_trial": {
-      "header": {
-        "image": {
-          "alt": "兩位年輕女性正在看電腦螢幕"
-        }
+      "image": {
+        "alt": "兩位年輕女性正在看電腦螢幕"
       },
-      "body": {
-        "title": "免費試用",
-        "text": ""
-      },
-      "footer": {
+
+      "text": "",
+      "buttons": {
         "link": {
           "label": "開始測驗 🚀",
           "title": "免費試用"
@@ -20,18 +16,14 @@
       }
     },
     "basic_account": {
-      "header": {
-        "image": {
-          "alt": "年輕男子在咖啡廳使用筆電"
-        }
+      "image": {
+        "alt": "年輕男子在咖啡廳使用筆電"
       },
-      "body": {
-        "title": "基本帳號",
-        "text": ""
-      },
-      "footer": {
+
+      "text": "",
+      "buttons": {
         "link": {
-          "label": "了解更多 🚀",
+          "label": "探索 ✨",
           "title": "基本帳號"
         },
         "button": {
@@ -40,18 +32,15 @@
       }
     },
     "premium_account": {
-      "header": {
-        "image": {
-          "alt": "男子戴耳機看筆電"
-        }
+      "image": {
+        "alt": "男子戴耳機看筆電"
       },
-      "body": {
-        "title": "高級帳號",
-        "text": ""
-      },
-      "footer": {
+
+      "title": "高級帳號",
+      "text": "",
+      "buttons": {
         "link": {
-          "label": "了解更多 🚀",
+          "label": "探索 ✨",
           "title": "高級帳號"
         },
         "button": {

@@ -1,10 +1,15 @@
-import { Arrows, Indicators } from '@components';
+import { Button, Icon, Indicators } from '@components';
 import { useViewportContext } from '@contexts';
 import { useSlider } from '@hooks';
 import styles from './Carousel.module.css';
 
+const sideBtns = [
+  { type: 'next', className: 'right-4' },
+  { type: 'previous', className: 'left-4' },
+];
+
 export const Carousel = ({ slideList }) => {
-  const { isXLargeViewport } = useViewportContext();
+  const { isWideViewport } = useViewportContext();
   const { slides, indicators, slideHandler, containerRef, isTransitioning } =
     useSlider(slideList);
 
@@ -26,16 +31,29 @@ export const Carousel = ({ slideList }) => {
           variant="carousel"
         />
       )}
-      {/* Navigation Arrows on wide screen */}
-      {isXLargeViewport && (
-        <Arrows
-          options={[
-            { type: 'next', className: 'right-4' },
-            { type: 'previous', className: 'left-4' },
-          ]}
-          slideHandler={slideHandler}
-        />
-      )}
+      {/* Navigation Arrow on wide screen */}
+      {isWideViewport &&
+        sideBtns.map((btn, i) => {
+          const { type, className } = btn;
+          return (
+            <Button.Root
+              key={i}
+              className={`bg-slate-50/20 ${className}`}
+              size="sm"
+              variant="arrow"
+              onClick={() => slideHandler(type)}
+            >
+              {
+                <Icon.Lucide
+                  type={type}
+                  className={`${type === 'next' ? 'translate-x-0.5' : '-translate-x-0.5'}`}
+                  size="full"
+                  variant="dark"
+                />
+              }
+            </Button.Root>
+          );
+        })}
     </section>
   );
 };

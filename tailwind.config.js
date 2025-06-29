@@ -51,12 +51,36 @@ export default {
         '3xl': '1281px',
       },
       fontSize: {
-        'responsive-xsm': 'clamp(0.8rem, 1vw, 0.9rem)', // e.g. small body
-        'responsive-sm': 'clamp(0.975rem, 1.5vw, 1rem)', // e.g. small body
-        'responsive-base': 'clamp(1rem, 2vw, 1.25rem)',
-        'responsive-md': 'clamp(1.3rem, 3vw, 1.5rem)', // e.g. small body
-        'responsive-lg': 'clamp(1.5rem, 3vw, 2rem)', // e.g. section headings
-        'responsive-xl': 'clamp(1.5rem, 4vw, 3rem)', // e.g. page title
+        'responsive-xsm': 'clamp(0.7rem, 0.9vw, 0.85rem)',
+        'responsive-sm': 'clamp(0.80rem, 1.2vw, 0.95rem)',
+        'responsive-base': 'clamp(0.9rem, 1.5vw, 1.05rem)',  // ✅ Reduced
+        'responsive-md': 'clamp(1.05rem, 2vw, 1.3rem)',
+        'responsive-lg': 'clamp(1.2rem, 2.5vw, 1.65rem)',
+        'responsive-xl': 'clamp(1.4rem, 3.5vw, 2.2rem)',
+      },
+      minHeight: {
+        'btn-xsm': 'clamp(2rem, 2vw, 2.25rem)',    // lowered min from 1.75rem to 2rem, max kept 2.25rem
+        'btn-sm': 'clamp(2rem, 2.5vw, 2.5rem)',    // min 2rem, max 2.5rem
+        'btn-md': 'clamp(2rem, 3vw, 2.5rem)',     // min 2rem, max 2.75rem
+        'btn-base': 'clamp(2rem, 3.5vw, 2.5rem)', // min 2rem, max 2.75rem (reduced max from 3rem)
+        'btn-lg': 'clamp(2rem, 4vw, 2.5rem)',     // min 2rem, max 2.75rem (reduced max)
+        'btn-xlg': 'clamp(2rem, 5vw, 2.5rem)',    // min 2rem, max 2.75rem (reduced max)
+      },
+      minWidth: {
+        'btn-xsm': 'clamp(5rem,12vw,7rem)',
+        'btn-sm': 'clamp(6rem,13vw,9rem)',
+        'btn-md': 'clamp(7rem,15vw,10rem)',
+        'btn-base': 'clamp(7.5rem,16vw,11rem)',
+        'btn-lg': 'clamp(8rem,18vw,12rem)',
+        'btn-xlg': 'clamp(9rem,20vw,14rem)',
+      },
+      padding: {
+        'btn-xsm': 'clamp(0.4rem,1vw,0.6rem)',
+        'btn-sm': 'clamp(0.5rem,1.5vw,0.75rem)',
+        'btn-md': 'clamp(0.65rem,2vw,0.9rem)',
+        'btn-base': 'clamp(0.7rem,2.2vw,1rem)',
+        'btn-lg': 'clamp(0.8rem,3vw,1.2rem)',
+        'btn-xlg': 'clamp(1rem,4vw,1.5rem)',
       }
     },
   },

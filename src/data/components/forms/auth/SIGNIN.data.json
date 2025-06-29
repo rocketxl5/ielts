@@ -12,7 +12,7 @@
     {
       "type": "password",
       "inputType": "password",
-      "name": "signin_password",
+      "name": "password",
       "autoComplete": "password",
       "isRequired": true,
       "isShowPassword": true

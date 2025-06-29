@@ -15,8 +15,6 @@ const Auth = ({
   title = '',
   type,
 }) => {
-  // const showCaptcha = type === 'signup';
-  // const useHCaptcha = false;
   const navigate = useNavigate();
   const goBack = useGoBack();
   const { login } = useAuthContext();

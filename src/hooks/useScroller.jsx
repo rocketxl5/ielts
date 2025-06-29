@@ -6,23 +6,33 @@ import { capitalize } from '@utils';
 const settings = {
   small: {
     visible: 1,
-    space: 0.175,
+    space: 0.05,
+    btnSize: 'base',
   },
   compact: {
-    visible: 1,
-    space: 0.4,
+    visible: 2,
+    space: 0.005,
+    btnSize: 'sm',
   },
   medium: {
     visible: 2,
-    space: 0.07,
+    space: 0.01,
+    btnSize: 'sm',
   },
   large: {
     visible: 3,
-    space: 0.03,
+    space: 0.005,
+    btnSize: 'sm',
   },
   xlarge: {
-    visible: 3,
-    space: 0.04,
+    visible: 4,
+    space: 0.01,
+    btnSize: 'sm',
+  },
+  xxlarge: {
+    visible: 4,
+    space: 0.01,
+    btnSize: 'sm', // Optional if you support bigger buttons
   },
 };
 
@@ -30,6 +40,7 @@ export const useScroller = (cardList, cardType) => {
   const containerRef = useRef(null);
   const touchStartRef = useRef(null);
 
+  const [btnSize, setBtnSize] = useState('md'); // default
   const [cardWidth, setCardWidth] = useState(0);
   const [cloneCount, setCloneCount] = useState(null);
   const [currentIndex, setCurrentIndex] = useState(null);
@@ -86,7 +97,7 @@ export const useScroller = (cardList, cardType) => {
 
     let active = settings[size] ?? settings.small;
 
-    const { space, visible } = active;
+    const { space, visible, btnSize: newBtnSize = 'md' } = active;
     const containerWidth = containerRef.current.clientWidth;
 
     const gap = space * containerWidth;
@@ -98,6 +109,7 @@ export const useScroller = (cardList, cardType) => {
     setScrollStep(newCardWidth + gap);
     setMarginFix(gap / 2);
     setGapOffset(gap);
+    setBtnSize(newBtnSize);
   }, [size]);
 
   useEffect;
@@ -227,6 +239,7 @@ export const useScroller = (cardList, cardType) => {
       <CardComponent
         key={i}
         card={card}
+        btnSize={btnSize}
         cardWidth={cardWidth}
         isScrollable={true}
       />
