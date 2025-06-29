@@ -13,7 +13,7 @@ export const Feature = ({ hook, features, button }) => {
           return (
             <div
               key={i}
-              className="flex items-center gap-3 text-left sm:text-center sm:flex-col sm:items-center"
+              className="flex items-center gap-3 text-center flex-col"
             >
               <div className="p-3 bg-white shadow rounded-full">
                 <Icon.Lucide {...rest} />
@@ -23,7 +23,7 @@ export const Feature = ({ hook, features, button }) => {
           );
         })}
       </div>
-      <div className="mb-8">
+      <div className="my-8">
         <Button.Root {...rest} size={null}>
           {label}
         </Button.Root>
