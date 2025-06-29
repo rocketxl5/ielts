@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Button } from '@components';
+import { Button, Icon } from '@components';
 
 export const Input = ({
   inputType = 'text',
@@ -44,14 +44,19 @@ export const Input = ({
         {...props}
       />
       {isShowPassword && (
-        <Button.Icon
+        <Button.Root
+          type="button" // ✅ double safe
           name="toggle-password"
-          type={show ? 'show' : 'hide'}
-          ariaLabel={show ? 'Hide password' : 'Show password'}
+          variant="password"
+          aria-label={show ? 'Hide password' : 'Show password'}
           onClick={() => setShow(!show)}
-          btnStyle={'absolute right-0 px-3 top-1/2 -translate-y-1/2'}
-          iconStyle={'mid-icon__small'}
-        />
+        >
+          <Icon.Lucide
+            type={show ? 'show' : 'hide'}
+            className="h-6 w-6 text-gray-400"
+            size="full"
+          />
+        </Button.Root>
       )}
     </div>
   );

@@ -1,7 +1,7 @@
 import { Link } from 'react-router-dom';
 import { Button, PreloadImage, LinkBtn, Title } from '@components';
 
-const Course = ({ card, cardWidth, isScrollable = false }) => {
+const Course = ({ btnSize, card, cardWidth, isScrollable = false }) => {
   const wrapperClasses = [
     'w-full',
     'shadow-md',
@@ -42,7 +42,7 @@ const Course = ({ card, cardWidth, isScrollable = false }) => {
           {buttons.map((button, i) => {
             const { label, ...rest } = button;
             return (
-              <Button.Root key={i} {...rest}>
+              <Button.Root key={i} {...rest} size={btnSize}>
                 {label}
               </Button.Root>
             );

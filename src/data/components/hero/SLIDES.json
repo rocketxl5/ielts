@@ -6,10 +6,12 @@
         "key": "hero.slide.trial",
         "card": {
           "position": "right",
-          "link": {
-            "className": "cta-small",
+          "button": {
+            "type": "link",
+            "variant": "cta",
+            "className": "btn-base",
             "to": "./mocktests/free-trial",
-            "titleKey": "hero.slide.trial.card.link",
+            "titleKey": "hero.slide.trial.card.button",
             "titleStyle": "main-title"
           }
         },
@@ -45,10 +47,12 @@
         "key": "hero.slide.courses",
         "card": {
           "position": "left",
-          "link": {
-            "className": "link-btn__light",
+          "button": {
+            "type": "link",
+            "variant": "link",
+            "className": "btn-base",
             "to": "./courses",
-            "titleKey": "hero.slide.courses.card.link",
+            "titleKey": "hero.slide.courses.card.button",
             "titleStyle": "main-title"
           }
         },
@@ -84,8 +88,10 @@
         "key": "hero.slide.signup",
         "card": {
           "position": "left",
-          "link": {
-            "className": "secondary-btn",
+          "button": {
+            "type": "link",
+            "className": "btn-base",
+            "variant": "primary",
             "to": "./signup"
           }
         },

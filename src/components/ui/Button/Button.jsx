@@ -6,13 +6,13 @@ export const Button = forwardRef(
   (
     {
       children,
-      variant = 'bare', // 'primary' | 'secondary' | 'link' | 'ghost' | 'bare'
-      size = 'md', // 'sm' | 'md' | 'lg'
+      variant = 'bare',
       flex = false,
       wide = false,
       onClick,
       className = '',
       type = '',
+      size = '',
       ...props
     },
     ref
@@ -22,8 +22,6 @@ export const Button = forwardRef(
     const classes = getBtnClasses({ flex, variant, size, wide, className });
 
     if (type === 'link') {
-      // console.log(props);
-
       const { titleKey, titleStyle, ...rest } = props;
 
       return (
@@ -39,7 +37,13 @@ export const Button = forwardRef(
     }
 
     return (
-      <button ref={ref} onClick={onClick} className={classes} {...props}>
+      <button
+        ref={ref}
+        type={type}
+        onClick={onClick}
+        className={classes}
+        {...props}
+      >
         {children}
       </button>
     );

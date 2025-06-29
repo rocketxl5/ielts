@@ -1,9 +1,11 @@
 import { Link } from 'react-router-dom';
-import { LinkBtn } from './Link/LinkBtn';
+import { Button } from '@components';
+import { useViewportContext } from '@contexts';
 
 export const SlideCard = ({ card }) => {
-  const { position, text, title, link } = card;
-  const { key } = link;
+  const { position, text, title, button } = card;
+  const { label, ...rest } = button;
+  const { isSmallViewport } = useViewportContext();
   const positionClasses = {
     left: `
       2xsm:left-1/2 2xsm:-translate-x-1/2
@@ -47,7 +49,9 @@ export const SlideCard = ({ card }) => {
           </header>
           <p className="mb-2 font-semibold text-sm">{text}</p>
           <div className=" flex flex-1 flex-col justify-end ml-auto">
-            <LinkBtn {...link} />
+            <Button.Root {...rest} size={null}>
+              {label}
+            </Button.Root>
           </div>
         </div>
       </div>

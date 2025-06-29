@@ -21,6 +21,9 @@ const Auth = ({
   const goBack = useGoBack();
   const { login } = useAuthContext();
 
+  console.log(fields);
+  
+
   const handleAuthSubmit = async (formData) => {
     const validationErrors = validateAuthForm(formData, fields);
     if (Object.keys(validationErrors).length > 0) {
