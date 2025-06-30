@@ -1,127 +1,125 @@
 {
-  "hero": {
-    "slide": [
-      {
-        "type": "trial",
-        "key": "hero.slide.trial",
-        "card": {
-          "position": "right",
-          "button": {
-            "type": "link",
-            "variant": "cta",
-            "className": "btn-base",
-            "to": "./mocktests/free-trial",
-            "titleKey": "hero.slide.trial.card.button",
-            "titleStyle": "main-title"
-          }
-        },
-        "image": {
-          "src": "https://storage.ieltstaipei.com/public/images/home/IELTS_online_home_im_02.jpg",
-          "position": "right"
-        },
-        "sources": [
-          {
-            "type": "image/webp",
-            "media": "(max-width: 576px)",
-            "srcset": "https://storage.ieltstaipei.com/public/images/home/IELTS_online_home_im_02_mobile.webp"
-          },
-          {
-            "type": "image/webp",
-            "media": "(min-width: 577px)",
-            "srcset": "https://storage.ieltstaipei.com/public/images/home/IELTS_online_home_im_02.webp"
-          },
-          {
-            "type": "image/jpeg",
-            "media": "(max-width: 576px)",
-            "srcset": "https://storage.ieltstaipei.com/public/images/home/IELTS_online_home_im_02_mobile.jpg"
-          },
-          {
-            "type": "image/jpeg",
-            "media": "(min-width: 577px)",
-            "srcset": "https://storage.ieltstaipei.com/public/images/home/IELTS_online_home_im_02.jpg"
-          }
-        ]
+  "slides": [
+    {
+      "type": "trial",
+      "key": "hero.slide.trial",
+      "card": {
+        "position": "right",
+        "button": {
+          "type": "link",
+          "variant": "cta",
+          "className": "btn-base",
+          "to": "./mocktests/free-trial",
+          "titleKey": "hero.slide.trial.card.button",
+          "titleStyle": "main-title"
+        }
       },
-      {
-        "type": "courses",
-        "key": "hero.slide.courses",
-        "card": {
-          "position": "left",
-          "button": {
-            "type": "link",
-            "variant": "link",
-            "className": "btn-base",
-            "to": "./courses",
-            "titleKey": "hero.slide.courses.card.button",
-            "titleStyle": "main-title"
-          }
-        },
-        "image": {
-          "src": "https://storage.ieltstaipei.com/public/images/home/IELTS_online_home_im_01.jpg",
-          "position": "center"
-        },
-        "sources": [
-          {
-            "type": "image/webp",
-            "media": "(max-width: 576px)",
-            "srcset": "https://storage.ieltstaipei.com/public/images/home/IELTS_online_home_im_01_mobile.webp"
-          },
-          {
-            "type": "image/webp",
-            "media": "(min-width: 577px)",
-            "srcset": "https://storage.ieltstaipei.com/public/images/home/IELTS_online_home_im_01.webp"
-          },
-          {
-            "type": "image/jpeg",
-            "media": "(max-width: 576px)",
-            "srcset": "https://storage.ieltstaipei.com/public/images/home/IELTS_online_home_im_01_mobile.jpg"
-          },
-          {
-            "type": "image/jpeg",
-            "media": "(min-width: 577px)",
-            "srcset": "https://storage.ieltstaipei.com/public/images/home/IELTS_online_home_im_01.jpg"
-          }
-        ]
+      "image": {
+        "src": "https://storage.ieltstaipei.com/public/images/home/IELTS_online_home_im_02.jpg",
+        "position": "right"
       },
-      {
-        "type": "signup",
-        "key": "hero.slide.signup",
-        "card": {
-          "position": "left",
-          "button": {
-            "type": "link",
-            "className": "btn-base",
-            "variant": "primary",
-            "to": "./signup"
-          }
+      "sources": [
+        {
+          "type": "image/webp",
+          "media": "(max-width: 576px)",
+          "srcset": "https://storage.ieltstaipei.com/public/images/home/IELTS_online_home_im_02_mobile.webp"
         },
-        "image": {
-          "src": "https://storage.ieltstaipei.com/public/images/home/IELTS_online_home_im_01.jpg",
-          "position": "left"
+        {
+          "type": "image/webp",
+          "media": "(min-width: 577px)",
+          "srcset": "https://storage.ieltstaipei.com/public/images/home/IELTS_online_home_im_02.webp"
         },
-        "sources": [
-          {
-            "type": "image/webp",
-            "media": "(max-width: 576px)",
-            "srcset": "https://storage.ieltstaipei.com/public/images/home/IELTS_online_home_im_03_mobile.webp"
-          },
-          {
-            "type": "image/webp",
-            "media": "(min-width: 577px)",
-            "srcset": "https://storage.ieltstaipei.com/public/images/home/IELTS_online_home_im_03.webp"
-          },
-          {
-            "type": "image/jpeg",
-            "media": "(max-width: 576px)",
-            "srcset": "https://storage.ieltstaipei.com/public/images/home/IELTS_online_home_im_03_mobile.jpg"
-          },
-          {
-            "type": "image/jpeg",
-            "media": "(min-width: 577px)",
-            "srcset": "https://storage.ieltstaipei.com/public/images/home/IELTS_online_home_im_03.jpg"
-          }
-        ]
-      }
-    ]
-  }
+        {
+          "type": "image/jpeg",
+          "media": "(max-width: 576px)",
+          "srcset": "https://storage.ieltstaipei.com/public/images/home/IELTS_online_home_im_02_mobile.jpg"
+        },
+        {
+          "type": "image/jpeg",
+          "media": "(min-width: 577px)",
+          "srcset": "https://storage.ieltstaipei.com/public/images/home/IELTS_online_home_im_02.jpg"
+        }
+      ]
+    },
+    {
+      "type": "courses",
+      "key": "hero.slide.courses",
+      "card": {
+        "position": "left",
+        "button": {
+          "type": "link",
+          "variant": "link",
+          "className": "btn-base",
+          "to": "./courses",
+          "titleKey": "hero.slide.courses.card.button",
+          "titleStyle": "main-title"
+        }
+      },
+      "image": {
+        "src": "https://storage.ieltstaipei.com/public/images/home/IELTS_online_home_im_01.jpg",
+        "position": "center"
+      },
+      "sources": [
+        {
+          "type": "image/webp",
+          "media": "(max-width: 576px)",
+          "srcset": "https://storage.ieltstaipei.com/public/images/home/IELTS_online_home_im_01_mobile.webp"
+        },
+        {
+          "type": "image/webp",
+          "media": "(min-width: 577px)",
+          "srcset": "https://storage.ieltstaipei.com/public/images/home/IELTS_online_home_im_01.webp"
+        },
+        {
+          "type": "image/jpeg",
+          "media": "(max-width: 576px)",
+          "srcset": "https://storage.ieltstaipei.com/public/images/home/IELTS_online_home_im_01_mobile.jpg"
+        },
+        {
+          "type": "image/jpeg",
+          "media": "(min-width: 577px)",
+          "srcset": "https://storage.ieltstaipei.com/public/images/home/IELTS_online_home_im_01.jpg"
+        }
+      ]
+    },
+    {
+      "type": "signup",
+      "key": "hero.slide.signup",
+      "card": {
+        "position": "left",
+        "button": {
+          "type": "link",
+          "className": "btn-base",
+          "variant": "primary",
+          "to": "./signup"
+        }
+      },
+      "image": {
+        "src": "https://storage.ieltstaipei.com/public/images/home/IELTS_online_home_im_01.jpg",
+        "position": "left"
+      },
+      "sources": [
+        {
+          "type": "image/webp",
+          "media": "(max-width: 576px)",
+          "srcset": "https://storage.ieltstaipei.com/public/images/home/IELTS_online_home_im_03_mobile.webp"
+        },
+        {
+          "type": "image/webp",
+          "media": "(min-width: 577px)",
+          "srcset": "https://storage.ieltstaipei.com/public/images/home/IELTS_online_home_im_03.webp"
+        },
+        {
+          "type": "image/jpeg",
+          "media": "(max-width: 576px)",
+          "srcset": "https://storage.ieltstaipei.com/public/images/home/IELTS_online_home_im_03_mobile.jpg"
+        },
+        {
+          "type": "image/jpeg",
+          "media": "(min-width: 577px)",
+          "srcset": "https://storage.ieltstaipei.com/public/images/home/IELTS_online_home_im_03.jpg"
+        }
+      ]
+    }
+  ]
 }

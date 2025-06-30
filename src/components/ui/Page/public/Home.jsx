@@ -1,7 +1,7 @@
 import {
   Card,
   Grid,
-  Carousel,
+  Hero,
   PageWrapper,
   Section,
   Scroller,
@@ -11,17 +11,23 @@ import { useTranslationContext } from '@contexts';
 
 export const Home = () => {
   const { translate } = useTranslationContext();
-  const slides = translate('hero.slide');
-  const courses = translate('course');
-  const mocktests = translate('mocktest');
-  const teachers = translate('feature.teacher');
+  const slides = translate('hero.slides');
+  const courses = translate('courses.cards');
+  const mocktests = translate('mocktests.cards');
+  const teachers = translate('teachers.cards');
+  const feature = translate('feature.teacher');
+  console.log(teachers);
 
   return (
     <div className="w-full">
-      {/* Load Carousel */}
-      {<Carousel slideList={slides} />}
+      {/* Load Hero */}
+      <Hero slideList={slides} />
       <PageWrapper hasTitle={false}>
-        {<Scroller {...courses} />}
+        {/* Load Scroller with courses cards */}
+        <Section.Page title={courses.title}>
+          <Scroller cards={courses.cards} type={courses.type} />
+        </Section.Page>
+        {/* Load Grid layout with mocktests cards */}
         <Section.Page title={mocktests.title}>
           <Grid.ResponsiveRow>
             {mocktests.cards.map((card, i) => (
@@ -29,10 +35,17 @@ export const Home = () => {
             ))}
           </Grid.ResponsiveRow>
         </Section.Page>
-        <Section.Feature title={teachers.title}>
-          <Feature {...teachers} />
+        {/* Load Teachers feature with courses cards */}
+        <Section.Feature title={teachers.title} variant="main">
+          <Feature {...teachers.feature} />
         </Section.Feature>
       </PageWrapper>
+      {/* Load Hero */}
+      {/* {<Hero slideList={slides} />}
+        {<Scroller {...courses} />}
+        <Section.Feature title={teachers.title}>
+          <Feature {...teachers} />
+        </Section.Feature>*/}
     </div>
   );
 };

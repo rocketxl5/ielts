@@ -31,25 +31,24 @@ export const TranslationProvider = ({ children }) => {
     setLanguage(language);
   };
 
-  // Translate the props
-  // based on the selected language
   const translate = (path) => {
     const lang = getValueByPath(translations[language], path);
     const data = getValueByPath(appData, path);
 
-    // Case 1: Neither translation nor data exists → warn and fallback
-    if (!data) {
-      console.warn(`Translation data missing for path: ${path}`);
-      return `${path} (Translation missing)`;
+    if (data === undefined) {
+      console.warn(`⚠️ Data missing for path: '${path}'`);
     }
-    if (!lang) {
-      console.warn(`Translation language missing for path: ${path}`);
-      return `${path} (Translation missing)`;
+
+    if (lang === undefined) {
+      console.warn(`⚠️ Language missing for path: '${path}'`);
+    }
+
+    if (data === undefined && lang === undefined) {
+      return `${path} (Missing in both data and lang)`;
     }
 
     return mergeTranslations(lang, data);
   };
-
   return (
     <TranslationContext.Provider
       value={{

@@ -1,9 +1,3 @@
-import courses from './COURSE.data.json'
-import mocktests from './MOCKTEST.data.json'
-import teachers from './TEACHER.data.json'
-
-export const cards = {
-    courses,
-    mocktests,
-    teachers
-}
+export { default as courses } from './COURSES.data.json';
+export { default as mocktests } from './MOCKTESTS.data.json';
+export { default as teachers } from './TEACHERS.data.json';

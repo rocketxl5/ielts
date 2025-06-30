@@ -1,7 +1,5 @@
-import heroSlides from './hero/SLIDES.en.json'
-import course from './cards/COURSE.en.json'
-import mocktest from './cards/MOCKTEST.en.json'
-import teachers from './features/TEACHER.en.json'
+import hero from './hero/SLIDES.en.json'
+import { courses, mocktests, teachers } from './cards/index.js'
 import singinform from './forms/auth/SIGNIN.en.json'
 import signup from './forms/auth/SIGNUP.en.json'
 import socialIcons from './icon/SOCIAL.en.json'
@@ -12,13 +10,17 @@ const COMPONENTS = {
     app: {
         icon: appIcons.app.icon
     },
-    course,
-    mocktest,
-    feature: {
-        teacher: teachers.feature.teacher
+    courses: {
+        cards: courses.cards
+    },
+    mocktests: {
+        cards: mocktests.cards
+    },
+    teachers: {
+        cards: teachers.cards
     },
     hero: {
-        slide: heroSlides.hero.slide
+        slides: hero.slides
     },
     social: {
         icon: socialIcons.social.icon

@@ -1,62 +1,50 @@
-import { joinPath, recursiveMerge } from './index';
-import { deepMergeObjects, isObject, mergeObjects } from '@utils';
+/**
+ * Recursively merge language (translations) with data (app content).
+ * 
+ * Handles:
+ *  - Object ↔ Object (deep merge)
+ *  - Array ↔ Array (positional merge)
+ *  - Array ↔ Object (match by `type` key)
+ * 
+ * Fallback priority:
+ *  → language > data
+ * 
+ * @param {any} lang - The language source (usually an object, but could be primitive).
+ * @param {any} data - The data source (usually an object, but could be primitive).
+ * @returns {any} - The deeply merged result.
+ */
 
-export const mergeTranslations = (langData, baseData) => {
-  if (Array.isArray(baseData)) {
-    return baseData.map(baseItem => {
-      const langItem = Array.isArray(langData)
-        ? langData.find(langObj => langObj.type === baseItem.type) || {}
-        : langData[baseItem.type] || {};
+import { isPlainObject, mergeArrayWithObject } from './index';
 
-      const mergedItem = {
-        ...baseItem,
-        ...langItem,
-      };
-
-      // Auto-detect keys in `baseItem` whose values are arrays of objects
-      Object.keys(baseItem).forEach(key => {
-        if (
-          Array.isArray(baseItem[key]) &&
-          baseItem[key].every(child => typeof child === 'object' && child !== null)
-        ) {
-          mergedItem[key] = recursiveMerge(langItem[key], baseItem[key]);
-        }
-        else if (
-          typeof baseItem[key] === 'object' &&
-          baseItem[key] !== null &&
-          !Array.isArray(baseItem[key])
-        ) {
-          // Use deepMergeObjects for nested plain objects
-          mergedItem[key] = deepMergeObjects(baseItem[key], langItem[key] || {});
-        }
-
-      });
-
-      return mergedItem;
-    });
+export const mergeTranslations = (lang, data) => {
+  // 1️⃣ Both are arrays → merge positionally by index
+  if (Array.isArray(data) && Array.isArray(lang)) {
+    return mergeArrayWithArray(data, lang);
   }
 
+  // 2️⃣ Data is array, Lang is object → merge by `type` keys
+  if (Array.isArray(data) && isPlainObject(lang)) {
+    return mergeArrayWithObject(data, lang);
+  }
 
-  if (isObject(baseData) && isObject(langData)) {
-    const result = { ...baseData, ...langData };
+  // 3️⃣ Both are plain objects → deep merge by keys
+  if (isPlainObject(data) && isPlainObject(lang)) {
+    const result = { ...data }; // Start with data as the base
 
-    Object.keys(baseData).forEach(key => {
-      const baseValue = baseData[key];
-      const langValue = langData[key];
-
-      if (Array.isArray(baseValue)) {
-        // Recursively merge arrays of objects
-        result[key] = mergeTranslations(langValue, baseValue);
-      } else if (isObject(baseValue)) {
-        // Deep merge nested objects
-        result[key] = mergeObjects(baseValue, langValue || {});
+    for (const key in lang) {
+      if (key in data) {
+        // If key exists in both, recursively merge it
+        result[key] = mergeTranslations(lang[key], data[key]);
       } else {
-        // Primitive value: lang overrides base
-        result[key] = langValue ?? baseValue;
+        // If key only exists in lang, take it as-is
+        result[key] = lang[key];
       }
-    });
+    }
 
     return result;
   }
-}
 
+  // 4️⃣ Fallback for primitives (string, number, boolean, null) or mismatched types
+  // → Prioritize lang if it exists, otherwise data
+  return lang ?? data;
+};
