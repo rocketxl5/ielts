@@ -1,0 +1,103 @@
+{
+  "cards": {
+    "title": "IELTS 課程",
+    "cards": {
+      "grammar_basics": {
+        "title": "文法入門",
+        "image": {
+          "alt": "IELTS 文法基礎課程圖片"
+        },
+        "text": "文法入門是初學者的理想課程。建立基本詞彙與文法基礎，讓你自信邁出英語學習的第一步。",
+        "buttons": {
+          "link": {
+            "label": "探索 ✨",
+            "title": "文法入門"
+          },
+          "button": {
+            "label": "加入購物車"
+          }
+        }
+      },
+      "grammar_advanced": {
+        "title": "進階文法",
+        "image": {
+          "alt": "IELTS 文法進階課程圖片"
+        },
+        "text": "已具備基本英語能力？文法進階課程是你邁向下一步的理想選擇。強化詞彙、深化文法理解，助你達到 IELTS 7.0。",
+        "buttons": {
+          "link": {
+            "label": "探索 ✨",
+            "title": "進階文法"
+          },
+          "button": {
+            "label": "加入購物車"
+          }
+        }
+      },
+      "ielts_basics": {
+        "title": "IELTS 入門",
+        "image": {
+          "alt": "IELTS 基礎課程圖片"
+        },
+        "text": "IELTS 入門課程介紹考試格式與評分標準，並透過循序漸進的方法掌握閱讀、口說、聽力與寫作技巧。",
+        "buttons": {
+          "link": {
+            "label": "探索 ✨",
+            "title": "IELTS 入門"
+          },
+          "button": {
+            "label": "加入購物車"
+          }
+        }
+      },
+      "ielts_advanced": {
+        "title": "IELTS 進階",
+        "image": {
+          "alt": "IELTS 進階課程圖片"
+        },
+        "text": "目前 IELTS 水平為 5 或 6 分？此進階課程提供深入教材與專業技巧，幫助你突破 7.0。",
+        "buttons": {
+          "link": {
+            "label": "探索 ✨",
+            "title": "IELTS 進階"
+          },
+          "button": {
+            "label": "加入購物車"
+          }
+        }
+      },
+      "ielts_scored_speaking": {
+        "title": "IELTS 評分口說",
+        "image": {
+          "alt": "IELTS 評分口說課程圖片"
+        },
+        "text": "透過專業教師監督的模擬測驗及個人化回饋，幫助你提升 IELTS 口說分數。",
+        "buttons": {
+          "link": {
+            "label": "探索 ✨",
+            "title": "IELTS 評分口說"
+          },
+          "button": {
+            "label": "加入購物車"
+          }
+        }
+      },
+      "ielts_scored_essay": {
+        "title": "IELTS 評分寫作",
+        "image": {
+          "alt": "IELTS 評分寫作課程圖片"
+        },
+        "text": "IELTS 寫作評分課程提供模擬測驗與專業教師一對一回饋，幫助你針對真實考試做好萬全準備。",
+        "buttons": {
+          "link": {
+            "label": "探索 ✨",
+            "title": "IELTS 評分寫作"
+          },
+          "button": {
+            "label": "加入購物車"
+          }
+        }
+      }
+    }
+  }
+}

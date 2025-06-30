@@ -1,14 +1,14 @@
 import { Button, Icon, Indicators } from '@components';
 import { useViewportContext } from '@contexts';
 import { useSlider } from '@hooks';
-import styles from './Carousel.module.css';
+import styles from './Hero.module.css';
 
 const sideBtns = [
   { type: 'next', className: 'right-4' },
   { type: 'previous', className: 'left-4' },
 ];
 
-export const Carousel = ({ slideList }) => {
+export const Hero = ({ slideList }) => {
   const { isWideViewport } = useViewportContext();
   const { slides, indicators, slideHandler, containerRef, isTransitioning } =
     useSlider(slideList);

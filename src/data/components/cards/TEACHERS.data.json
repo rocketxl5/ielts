@@ -1,0 +1,93 @@
+{
+  "cards": {
+    "type": "teacher",
+    "feature": {
+      "type": "feature", 
+      "icons": [
+        {
+          "type": "guide",
+          "variant": "blue",
+          "size": "md"
+        },
+        {
+          "type": "schedule",
+          "variant": "green",
+          "size": "md"
+        },
+        {
+          "type": "global",
+          "variant": "violet",
+          "size": "md"
+        },
+        {
+          "type": "tune",
+          "variant": "orange",
+          "size": "md"
+        }
+      ],
+      "button": {
+        "type": "link",
+        "variant": "feature",
+        "to": "/teachers",
+        "titleKey": "teachers.cards.feature.button",
+        "titleStyle": "main-title"
+      }
+    },
+    "cards": [
+      {
+        "type": "teacher_01",
+        "header": {
+          "image": {
+            "src": "https://storage-school.ieltstaipei.com/ielts-dojo/production/user/ZDaTNQdqBQWPQVUS.png?t=0f58c8a"
+          }
+        },
+        "body": {},
+        "footer": {
+          "link": {
+            "className": "primary-btn",
+            "to": "teachers/{{name}}",
+            "titleKey": "teacher.cards.teacher_01.footer.link",
+            "titleStyle": "main-title"
+          },
+          "button": {}
+        }
+      },
+      {
+        "type": "teacher_02",
+        "header": {
+          "image": {
+            "src": "https://storage-school.ieltstaipei.com/ielts-dojo/production/user/5QXZ7HiiF7ER3rLM.png?t=0f58c8a"
+          }
+        },
+        "body": {},
+        "footer": {
+          "link": {
+            "className": "primary-btn",
+            "to": "teachers/{{name}}",
+            "titleKey": "teacher.cards.teacher_02.footer.link",
+            "titleStyle": "main-title"
+          },
+          "button": {}
+        }
+      },
+      {
+        "type": "teacher_03",
+        "header": {
+          "image": {
+            "src": "https://storage-school.ieltstaipei.com/ielts-dojo/production/user/D4nrCI0kapCx2FOk.jpg?t=0f58c8a"
+          }
+        },
+        "body": {},
+        "footer": {
+          "link": {
+            "className": "primary-btn",
+            "to": "teachers/{{name}}",
+            "titleKey": "teacher.cards.teacher_03.footer.link",
+            "titleStyle": "main-title"
+          },
+          "button": {}
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,155 @@
+{
+  "cards": {
+    "title": "IELTS7 專業師資",
+    "feature": {
+      "title": "認識您的教師",
+      "hook": "由經驗豐富且具有認證的 IELTS 講師授課，他們了解您的目標，並知道如何幫助您實現。",
+      "icons": {
+        "guide": {
+          "text": "個人化指導"
+        },
+        "schedule": {
+          "text": "專屬學習時程"
+        },
+        "global": {
+          "text": "多語言支援"
+        },
+        "tune": {
+          "text": "彈性收費方案"
+        }
+      },
+      "button": {
+        "label": "探索我們的教師 →",
+        "title": "教師"
+      }
+    },
+    "cards": {
+      "type_name_1": {
+        "header": {
+          "title": "",
+          "image": {
+            "alt": ""
+          }
+        },
+        "body": {
+          "title": "",
+          "text": ""
+        },
+        "footer": {
+          "link": {
+            "label": "",
+            "title": ""
+          },
+          "button": {
+            "label": ""
+          }
+        }
+      },
+      "type_name_2": {
+        "header": {
+          "title": "",
+          "image": {
+            "alt": ""
+          }
+        },
+        "body": {
+          "title": "",
+          "text": ""
+        },
+        "footer": {
+          "link": {
+            "label": "",
+            "title": ""
+          },
+          "button": {
+            "label": ""
+          }
+        }
+      },
+      "type_name_3": {
+        "header": {
+          "title": "",
+          "image": {
+            "alt": ""
+          }
+        },
+        "body": {
+          "title": "",
+          "text": ""
+        },
+        "footer": {
+          "link": {
+            "label": "",
+            "title": ""
+          },
+          "button": {
+            "label": ""
+          }
+        }
+      },
+      "type_name_4": {
+        "header": {
+          "title": "",
+          "image": {
+            "alt": ""
+          }
+        },
+        "body": {
+          "title": "",
+          "text": ""
+        },
+        "footer": {
+          "link": {
+            "label": "",
+            "title": ""
+          },
+          "button": {
+            "label": ""
+          }
+        }
+      },
+      "type_name_5": {
+        "header": {
+          "title": "",
+          "image": {
+            "alt": ""
+          }
+        },
+        "body": {
+          "title": "",
+          "text": ""
+        },
+        "footer": {
+          "link": {
+            "label": "",
+            "title": ""
+          },
+          "button": {
+            "label": ""
+          }
+        }
+      },
+      "type_name_6": {
+        "header": {
+          "title": "",
+          "image": {
+            "alt": ""
+          }
+        },
+        "body": {
+          "title": "",
+          "text": ""
+        },
+        "footer": {
+          "link": {
+            "label": "",
+            "title": ""
+          },
+          "button": {
+            "label": ""
+          }
+        }
+      }
+    }
+  }
+}

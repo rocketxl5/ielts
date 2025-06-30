@@ -1,5 +1,5 @@
 import { Button, Icon } from '@components';
-export const Feature = ({ hook, features, button }) => {
+export const Feature = ({ hook, icons, button }) => {
   const { label, ...rest } = button;
   return (
     <div className="max-w-5xl mx-auto grid sm:gap-10 gap-6 text-center">
@@ -8,8 +8,8 @@ export const Feature = ({ hook, features, button }) => {
       </div>
 
       <div className="flex flex-col sm:flex-row justify-center gap-6 mt-8">
-        {features.map((feature, i) => {
-          const { text, ...rest } = feature;
+        {icons.map((icon, i) => {
+          const { text, ...rest } = icon;
           return (
             <div
               key={i}

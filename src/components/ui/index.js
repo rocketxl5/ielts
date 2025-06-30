@@ -4,7 +4,7 @@ export { Bullet } from './Bullet';
 export { Button } from './Button';
 export { Grid } from './Grid';
 export { Card } from './Card';
-export { Carousel } from './Carousel/Carousel';
+export { Hero } from './Hero/Hero';
 export { FallbackLoader } from './FallbackLoader';
 export { Feature } from './Feature/Feature';
 export { Form } from './Form';

@@ -7,7 +7,7 @@ const sideBtns = [
   { type: 'previous', className: 'left-[-3.5rem]' },
 ];
 
-export const Scroller = ({ title, type, cards }) => {
+export const Scroller = ({ type, cards }) => {
   const {
     containerRef,
     indicators,
@@ -20,11 +20,7 @@ export const Scroller = ({ title, type, cards }) => {
   const { isWideViewport } = useViewportContext();
 
   return (
-    <section className="relative w-full h-auto mx-auto mb-8 lg:mb-12">
-      <Title as="h2" className="title-lg__center--dark mb-8">
-        {title}
-      </Title>
-      {/* Desktop Navigation Arrow */}
+    <>
       {isWideViewport &&
         sideBtns.map((btn, i) => {
           const { type, className } = btn;
@@ -69,6 +65,6 @@ export const Scroller = ({ title, type, cards }) => {
           {currentCards}
         </div>
       </div>
-    </section>
+    </>
   );
 };

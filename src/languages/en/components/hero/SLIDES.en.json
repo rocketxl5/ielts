@@ -1,47 +1,45 @@
 {
-  "hero": {
-    "slide": {
-      "trial": {
-        "card": {
-          "title": "IELTS Mock Tests Like No Other",
-          "text": "The best way to be IELTS-prepared!",
-          "button": {
-            "label": "Start Test 🚀",
-            "title": "Free Trial"
-          }
-        },
-        "image": {
-          "alt": "Test Your Skills Slide"
-        },
-        "sources": {}
+  "slides": {
+    "trial": {
+      "card": {
+        "title": "IELTS Mock Tests Like No Other",
+        "text": "The best way to be IELTS-prepared!",
+        "button": {
+          "label": "Start Test 🚀",
+          "title": "Free Trial"
+        }
       },
-      "courses": {
-        "card": {
-          "title": "Flexibility To Fit Your Needs",
-          "text": "Unlimited access to online courses and exercises.",
-          "button": {
-            "label": "Explore ✨",
-            "title": "Courses"
-          }
-        },
-        "image": {
-          "alt": "Flexibility To Fit Your Needs Slide"
-        },
-        "sources": {}
+      "image": {
+        "alt": "Test Your Skills Slide"
       },
-      "signup": {
-        "card": {
-          "title": "Everything You Need To Succeed",
-          "text": "Basic to Advanced Courses.",
-          "button": {
-            "label": "Sign Up"
-          }
-        },
-        "image": {
-          "alt": "Everything You Need To Succeed Slide"
-        },
-        "sources": {}
-      }
+      "sources": {}
+    },
+    "courses": {
+      "card": {
+        "title": "Flexibility To Fit Your Needs",
+        "text": "Unlimited access to online courses and exercises.",
+        "button": {
+          "label": "Explore ✨",
+          "title": "Courses"
+        }
+      },
+      "image": {
+        "alt": "Flexibility To Fit Your Needs Slide"
+      },
+      "sources": {}
+    },
+    "signup": {
+      "card": {
+        "title": "Everything You Need To Succeed",
+        "text": "Basic to Advanced Courses.",
+        "button": {
+          "label": "Sign Up"
+        }
+      },
+      "image": {
+        "alt": "Everything You Need To Succeed Slide"
+      },
+      "sources": {}
     }
   }
 }

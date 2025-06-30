@@ -35,7 +35,7 @@ const Course = ({ btnSize, card, cardWidth, isScrollable = false }) => {
             dangerouslySetInnerHTML={{
               __html: text,
             }}
-            className="px-4 text-responsive-xsm text-stone-900 flex-1 bg-slate-50 tracking-tight leading-snug"
+            className="px-4 text-md text-stone-900 flex-1 bg-slate-50 tracking-tight leading-snug"
           />
         </div>
         <footer className="flex items-center gap-4 px-4">

@@ -1,0 +1,113 @@
+{
+  "cards": {
+    "title": "IELTS7 Professional Teachers",
+      "feature": {
+      "title": "Meet Your Teachers",
+      "hook": "Learn from experienced, certified IELTS instructors who understand your goals—and know how to help you reach them.",
+      "icons": {
+        "guide": {
+          "text": "Personal Guidance"
+        },
+        "schedule": {
+          "text": "Your Schedule"
+        },
+        "global": {
+          "text": "Multilingual Support"
+        },
+        "tune": {
+          "text": "Flexible Pricing"
+        }
+      },
+      "button": {
+        "label": "Explore Our Teachers →",
+        "title": "Teachers"
+      }
+    },
+    "cards": {
+      "teacher_01": {
+        "header": {
+          "country": "ca",
+          "image": {
+            "alt": "IELTS7 teacher Steven Tessier image"
+          }
+        },
+        "body": {
+          "title": "Steven Tessier",
+          "text": "Steven is a veteran teacher with over 30 years of experience teaching and preparing students for IELTS tests..."
+        },
+        "footer": {
+          "link": {
+            "label": "",
+            "title": ""
+          },
+          "button": {
+            "label": ""
+          }
+        }
+      },
+      "teacher_02": {
+        "header": {
+          "title": "",
+          "image": {
+            "alt": "IELTS7 teacher {{name}} image"
+          }
+        },
+        "body": {
+          "title": "",
+          "text": ""
+        },
+        "footer": {
+          "link": {
+            "label": "",
+            "title": ""
+          },
+          "button": {
+            "label": ""
+          }
+        }
+      },
+      "teacher_03": {
+        "header": {
+          "title": "",
+          "image": {
+            "alt": "IELTS7 teacher {{name}} image"
+          }
+        },
+        "body": {
+          "title": "",
+          "text": ""
+        },
+        "footer": {
+          "link": {
+            "label": "",
+            "title": ""
+          },
+          "button": {
+            "label": ""
+          }
+        }
+      },
+      "teacher_04": {
+        "header": {
+          "title": "",
+          "image": {
+            "alt": "IELTS7 teacher {{name}} image"
+          }
+        },
+        "body": {
+          "title": "",
+          "text": ""
+        },
+        "footer": {
+          "link": {
+            "label": "",
+            "title": ""
+          },
+          "button": {
+            "label": ""
+          }
+        }
+      }
+    }
+  }
+}
