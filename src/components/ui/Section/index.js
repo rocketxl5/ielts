@@ -1,6 +1,4 @@
-import { Footer } from './Footer';
-import { PageSection as Page } from './Page'
-import { Feature } from './Feature'
+import { FeatureSection as Feature, FooterSections as Footer, PageSection as Page } from './Sections/index';
 
 export const Section = {
     Feature,

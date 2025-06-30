@@ -6,7 +6,7 @@ export { Grid } from './Grid';
 export { Card } from './Card';
 export { Hero } from './Hero/Hero';
 export { FallbackLoader } from './FallbackLoader';
-export { Feature } from './Feature/Feature';
+export { Feature } from './Feature';
 export { Form } from './Form';
 export { Icon } from './Icon/Icon';
 export { Input } from './Input';

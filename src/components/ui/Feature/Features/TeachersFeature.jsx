@@ -1,6 +1,10 @@
 import { Button, Icon } from '@components';
-export const Feature = ({ hook, icons, button }) => {
+export const TeachersFeature = ({ feature, cards }) => {
+  console.log(cards);
+  
+    const {icons, button, hook, title} = feature;
   const { label, ...rest } = button;
+
   return (
     <div className="max-w-5xl mx-auto grid sm:gap-10 gap-6 text-center">
       <div>
@@ -24,7 +28,7 @@ export const Feature = ({ hook, icons, button }) => {
         })}
       </div>
       <div className="my-8">
-        <Button.Root {...rest} size={null}>
+        <Button.Root {...rest} data={ cards} size={null}>
           {label}
         </Button.Root>
       </div>
