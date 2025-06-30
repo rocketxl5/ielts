@@ -7,4 +7,5 @@ export const Card = {
   Mocktest: withSuspense(lazy(() => import('./CardType/Mocktest'))),
   Testimonial: withSuspense(lazy(() => import('./CardType/Testimonial'))),
   // Add more card types as needed
+  Flex: withSuspense(lazy(() => import('./CardType/Flex'))),
 };

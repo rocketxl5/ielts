@@ -15,8 +15,7 @@ export const Home = () => {
   const courses = translate('courses.cards');
   const mocktests = translate('mocktests.cards');
   const teachers = translate('teachers.cards');
-  const feature = translate('feature.teacher');
-  console.log(teachers);
+  console.log(teachers.feature);
 
   return (
     <div className="w-full">
@@ -37,15 +36,9 @@ export const Home = () => {
         </Section.Page>
         {/* Load Teachers feature with courses cards */}
         <Section.Feature title={teachers.title} variant="main">
-          <Feature {...teachers.feature} />
+          <Feature.Teachers feature={teachers.feature} cards={teachers.cards} />
         </Section.Feature>
       </PageWrapper>
-      {/* Load Hero */}
-      {/* {<Hero slideList={slides} />}
-        {<Scroller {...courses} />}
-        <Section.Feature title={teachers.title}>
-          <Feature {...teachers} />
-        </Section.Feature>*/}
     </div>
   );
 };
