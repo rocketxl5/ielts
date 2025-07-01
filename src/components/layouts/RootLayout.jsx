@@ -1,5 +1,5 @@
 import { Outlet } from 'react-router-dom';
-import { HideMenu, Overlay, ScrollToTop } from '@components';
+import { HideMenu, Overlay, ScrollToTop } from '@helpers';
 import { useViewportContext } from '@contexts';
 
 export const RootLayout = () => {

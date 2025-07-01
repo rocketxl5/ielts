@@ -1,7 +1,7 @@
 import { Button, BlurImage, Title } from '@components';
 import { useViewportContext } from '@contexts';
 
-const Mocktest = ({ card, cardWidth, isScrollable = false }) => {
+const MocktestCard = ({ card, cardWidth, isScrollable = false }) => {
   const { isSmallViewport } = useViewportContext();
   const wrapperClasses = [
     'w-full',
@@ -51,4 +51,4 @@ const Mocktest = ({ card, cardWidth, isScrollable = false }) => {
   );
 };
 
-export default Mocktest;
+export default MocktestCard;

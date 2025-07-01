@@ -1,4 +1,5 @@
 export { CaptchaProvider } from './CaptchaProvider'
+export { FallbackLoader } from './FallbackLoader'
 export { HideMenu } from './HideMenu'
 export { Overlay } from './Overlay'
 export { ScrollToTop } from './ScrollToTop'

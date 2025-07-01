@@ -1,5 +1,5 @@
 import { lazy } from 'react';
-import { FallbackLoader } from '@components';
 import { withSuspense } from '@hoc';
+import { FallbackLoader } from '@helpers';
 
 export const PageSection = withSuspense(lazy(() => import('./PageSection.jsx')), FallbackLoader)
