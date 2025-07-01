@@ -15,7 +15,7 @@ export const Home = () => {
   const courses = translate('courses.cards');
   const mocktests = translate('mocktests.cards');
   const teachers = translate('teachers.cards');
-  console.log(teachers.feature);
+  console.log(teachers);
 
   return (
     <div className="w-full">

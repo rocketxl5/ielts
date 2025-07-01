@@ -1,4 +1,5 @@
 export { arrayToKeyedObject } from './arrayToKeyedObject';
+export { buildUrl } from './buildUrl';
 export { capitalize } from './capitalize';
 export { cn } from './cn';
 export { deepMergeObjects } from './deepMergeObjects';

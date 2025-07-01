@@ -1,6 +1,6 @@
 [
   {
-    "type": "teachers",
+    "type": "teacher_01",
     "header": { "title": "Steven Tessier" },
     "body": {
       "text": "Steven is a veteran teacher with over 30 years of experience teaching and preparing students for IELTS tests...",
@@ -16,7 +16,7 @@
     }
   },
   {
-    "type": "teachers",
+    "type": "teacher_02",
     "header": { "title": "Shad Gilbert" },
     "body": {
       "text": "Shad is a senior teacher with over 20 years experience teaching in the United States, China and Taiwan...",
@@ -32,7 +32,7 @@
     }
   },
   {
-    "type": "teachers",
+    "type": "teacher_03",
     "header": { "title": "SKate Licup" },
     "body": {
       "text": "Kate has TESOL certificate in English teaching...",

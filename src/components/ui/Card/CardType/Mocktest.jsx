@@ -36,13 +36,13 @@ const Mocktest = ({ card, cardWidth, isScrollable = false }) => {
           {buttons.map((button, i) => {
             const { label, ...rest } = button;
             return (
-              <Button.Root
+              <Button.Base
                 key={i}
                 {...rest}
                 size={isSmallViewport ? 'base' : 'sm'}
               >
                 {label}
-              </Button.Root>
+              </Button.Base>
             );
           })}
         </footer>

@@ -25,7 +25,7 @@ export const Scroller = ({ type, cards }) => {
         sideBtns.map((btn, i) => {
           const { type, className } = btn;
           return (
-            <Button.Root
+            <Button.Base
               key={i}
               className={`bg-slate-300/20 ${className}`}
               size="sm"
@@ -40,7 +40,7 @@ export const Scroller = ({ type, cards }) => {
                   variant="dark"
                 />
               }
-            </Button.Root>
+            </Button.Base>
           );
         })}
       <div className="relative max-w-full lg:max-w-screen-xl mx-auto pb-14 snap-x snap-mandatory overscroll-contain [scrollbar-width:none] overflow-x-hidden">

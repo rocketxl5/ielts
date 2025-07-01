@@ -42,9 +42,9 @@ const Course = ({ btnSize, card, cardWidth, isScrollable = false }) => {
           {buttons.map((button, i) => {
             const { label, ...rest } = button;
             return (
-              <Button.Root key={i} {...rest} size={btnSize}>
+              <Button.Base key={i} {...rest} size={btnSize}>
                 {label}
-              </Button.Root>
+              </Button.Base>
             );
           })}
         </footer>

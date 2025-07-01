@@ -2,7 +2,7 @@
   "cards": {
     "type": "teacher",
     "feature": {
-      "type": "feature", 
+      "type": "feature",
       "icons": [
         {
           "type": "guide",
@@ -36,57 +36,106 @@
     "cards": [
       {
         "type": "teacher_01",
-        "header": {
-          "image": {
-            "src": "https://storage-school.ieltstaipei.com/ielts-dojo/production/user/ZDaTNQdqBQWPQVUS.png?t=0f58c8a"
+        "image": {
+          "src": "https://storage-school.ieltstaipei.com/ielts-dojo/production/user/ZDaTNQdqBQWPQVUS.png?t=0f58c8a"
+        },
+        "profile": {
+          "rates": {
+            "low": [
+              { "type": "01_lesson" },
+              { "type": "10_lesson" },
+              { "type": "20_lesson" }
+            ],
+            "high": [
+              { "type": "01_lesson" },
+              { "type": "10_lesson" },
+              { "type": "20_lesson" }
+            ]
           }
         },
-        "body": {},
-        "footer": {
-          "link": {
-            "className": "primary-btn",
-            "to": "teachers/{{name}}",
-            "titleKey": "teacher.cards.teacher_01.footer.link",
-            "titleStyle": "main-title"
+
+        "link": {
+          "className": "primary-btn",
+          "to": "{{slug}}",
+          "titleKey": "teacher.cards.teacher_01.footer.link",
+          "titleStyle": "main-title"
+        },
+        "buttons": [
+          {
+            "type": "booking"
           },
-          "button": {}
-        }
+          {
+            "type": "info"
+          }
+        ]
       },
       {
         "type": "teacher_02",
-        "header": {
-          "image": {
-            "src": "https://storage-school.ieltstaipei.com/ielts-dojo/production/user/5QXZ7HiiF7ER3rLM.png?t=0f58c8a"
+        "image": {
+          "src": "https://storage-school.ieltstaipei.com/ielts-dojo/production/user/5QXZ7HiiF7ER3rLM.png?t=0f58c8a"
+        },
+        "profile": {
+          "rates": {
+            "low": [
+              { "type": "01_lesson" },
+              { "type": "10_lesson" },
+              { "type": "20_lesson" }
+            ],
+            "high": [
+              { "type": "01_lesson" },
+              { "type": "10_lesson" },
+              { "type": "20_lesson" }
+            ]
           }
         },
-        "body": {},
-        "footer": {
-          "link": {
-            "className": "primary-btn",
-            "to": "teachers/{{name}}",
-            "titleKey": "teacher.cards.teacher_02.footer.link",
-            "titleStyle": "main-title"
+        "link": {
+          "className": "primary-btn",
+          "to": "{{slug}}",
+          "titleKey": "teacher.cards.teacher_02.footer.link",
+          "titleStyle": "main-title"
+        },
+        "buttons": [
+          {
+            "type": "booking"
           },
-          "button": {}
-        }
+          {
+            "type": "info"
+          }
+        ]
       },
       {
         "type": "teacher_03",
-        "header": {
-          "image": {
-            "src": "https://storage-school.ieltstaipei.com/ielts-dojo/production/user/D4nrCI0kapCx2FOk.jpg?t=0f58c8a"
+        "image": {
+          "src": "https://storage-school.ieltstaipei.com/ielts-dojo/production/user/D4nrCI0kapCx2FOk.jpg?t=0f58c8a"
+        },
+        "profile": {
+          "rates": {
+            "low": [
+              { "type": "01_lesson" },
+              { "type": "10_lesson" },
+              { "type": "20_lesson" }
+            ],
+            "high": [
+              { "type": "01_lesson" },
+              { "type": "10_lesson" },
+              { "type": "20_lesson" }
+            ]
           }
         },
-        "body": {},
-        "footer": {
-          "link": {
-            "className": "primary-btn",
-            "to": "teachers/{{name}}",
-            "titleKey": "teacher.cards.teacher_03.footer.link",
-            "titleStyle": "main-title"
+        "link": {
+          "className": "primary-btn",
+          "to": "{{slug}}",
+          "titleKey": "teacher.cards.teacher_03.footer.link",
+          "titleStyle": "main-title"
+        },
+        "buttons": [
+          {
+            "type": "booking"
           },
-          "button": {}
-        }
+          {
+            "type": "info"
+          }
+        ]
       }
     ]
   }
