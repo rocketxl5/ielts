@@ -10,7 +10,7 @@ export const iconVariant = {
     default: 'text-slate-600',
     primary: 'text-sky-600',
     secondary: 'text-green-600',
-    ghost: 'text-slate-300',
+    ghost: 'text-gray-300',
     light: 'text-slate-100',
     dark: 'text-stone-600',
     blue: 'text-blue-500',

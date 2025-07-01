@@ -48,7 +48,7 @@ export default {
         '3xsm': '480px',
         '2xsm': { 'max': '576px' },
         'xsm': { min: '577px', max: '639px' },
-        '3xl': '1281px',
+        'xxl': '1281px',
       },
       fontSize: {
         'responsive-xsm': 'clamp(0.7rem, 0.9vw, 0.85rem)',

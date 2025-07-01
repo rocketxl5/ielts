@@ -3,9 +3,9 @@ export const base = 'inline-flex items-center justify-center w-full font-semibol
 
 export const btnVariant = {
   bare: '',
-  arrow: 'absolute top-1/2 transform -translate-y-1/2 z-20 rounded-full bg-slate-50/20 flex items-center justify-center z-20',
+  icon: 'absolute top-1/2 transform -translate-y-1/2 rounded-full bg-slate-50/20 flex items-center justify-center text-gray-300 z-20',
   nav: `bg-tranparent`,
-  password: 'absolute right-0 px-3 top-1/2 -translate-y-1/2',
+  password: 'absolute right-0 px-3 top-1/2 -translate-y-1/2 flex items-center justify-center',
   cta: `${base} text-slate-50 bg-orange-400 hover:bg-orange-500 rounded`,
   ghost: `${base} bg-transparent text-slate-700 hover:bg-slate-100 rounded`,
   link: `${base} border-sky-300 bg-stone-100 text-sky-600 border border-sky-300 rounded`,
@@ -24,9 +24,11 @@ export const btnSize = {
   base: 'text-responsive-base min-h-[clamp(2.5rem,4.5vw,3rem)] px-[clamp(0.7rem,2.8vw,1rem)]', // ⭐️ new base size
   lg: 'text-responsive-md   min-h-[clamp(2.75rem,5vw,3.25rem)] px-[clamp(0.8rem,3vw,1.2rem)]',
   xlg: 'text-responsive-md   min-h-[clamp(3rem,6vw,3.5rem)] px-[clamp(1rem,4vw,1.5rem)]',
-  fixedSm: 'w-8 h-8 min-w-8 min-h-8 text-sm',
-  fixedMd: 'w-10 h-10 min-w-10 min-h-10 text-base',
-  fixedLg: 'w-12 h-12 min-w-12 min-h-12 text-lg',
+  fixedSm: 'w-8 h-8 min-w-8 min-h-8',
+  fixedBase: 'w-12 h-12 min-w-12 min-h-12',
+  fixedMd: 'w-[3.5rem] h-[3.5rem] min-w-[3.5rem] min-h-[3.5rem]',
+  fixedLg: 'w-14 h-14 min-w-14 min-h-14',
+  fixedLg: 'w-20 h-20 min-w-20 min-h-20',
 };
 // export const btnSize = {
 //   xsm: 'text-responsive-xsm min-h-[clamp(2rem,3vw,2.25rem)] min-w-[clamp(2.5rem,8vw,3.5rem)]',

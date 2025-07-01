@@ -9,17 +9,11 @@ const settings = {
     bottom: '0.5rem',
   },
 };
-export const Indicators = ({
-  count,
-  disabled,
-  indicators,
-  slideHandler,
-  variant,
-}) => {
+export const Indicators = ({ count, disabled, indicators, slideHandler, layout }) => {
   return (
     <div
       className="absolute inset-x-0 mx-auto bottom-4 flex justify-center gap-4"
-      style={{ bottom: settings[variant].bottom }}
+      style={{ bottom: settings[layout].bottom }}
     >
       {[...Array(count).keys()].map((_, i) => (
         <Button.Base

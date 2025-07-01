@@ -1,12 +1,7 @@
-import { Button, Icon, Indicators } from '@components';
+import { Indicators, SlideArrows } from '@components';
 import { useViewportContext } from '@contexts';
 import { useSlider } from '@hooks';
 import styles from './Hero.module.css';
-
-const sideBtns = [
-  { type: 'next', className: 'right-4' },
-  { type: 'previous', className: 'left-4' },
-];
 
 export const Hero = ({ slideList }) => {
   const { isWideViewport } = useViewportContext();
@@ -28,32 +23,11 @@ export const Hero = ({ slideList }) => {
           disabled={isTransitioning}
           indicators={indicators}
           slideHandler={slideHandler}
-          variant="carousel"
+          layout="carousel"
         />
       )}
       {/* Navigation Arrow on wide screen */}
-      {isWideViewport &&
-        sideBtns.map((btn, i) => {
-          const { type, className } = btn;
-          return (
-            <Button.Base
-              key={i}
-              className={`bg-slate-50/20 ${className}`}
-              size="sm"
-              variant="arrow"
-              onClick={() => slideHandler(type)}
-            >
-              {
-                <Icon.Lucide
-                  type={type}
-                  className={`${type === 'next' ? 'translate-x-0.5' : '-translate-x-0.5'}`}
-                  size="full"
-                  variant="dark"
-                />
-              }
-            </Button.Base>
-          );
-        })}
+      {isWideViewport && <SlideArrows layout="hero" onClick={slideHandler} />}
     </section>
   );
 };
