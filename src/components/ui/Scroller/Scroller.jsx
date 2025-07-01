@@ -19,30 +19,10 @@ export const Scroller = ({ type, cards }) => {
   } = useScroller(cards, type);
   const { isWideViewport } = useViewportContext();
 
+  console.log(isWideViewport);
+
   return (
     <>
-      {isWideViewport &&
-        sideBtns.map((btn, i) => {
-          const { type, className } = btn;
-          return (
-            <Button.Base
-              key={i}
-              className={`bg-slate-300/20 ${className}`}
-              size="sm"
-              variant="arrow"
-              onClick={() => slideHandler(type)}
-            >
-              {
-                <Icon.Lucide
-                  type={type}
-                  className={`${type === 'next' ? 'translate-x-0.5' : '-translate-x-0.5'}`}
-                  size="full"
-                  variant="dark"
-                />
-              }
-            </Button.Base>
-          );
-        })}
       <div className="relative max-w-full lg:max-w-screen-xl mx-auto pb-14 snap-x snap-mandatory overscroll-contain [scrollbar-width:none] overflow-x-hidden">
         {/* Indicators */}
         {cards && (
@@ -54,6 +34,30 @@ export const Scroller = ({ type, cards }) => {
             variant="scroller"
           />
         )}
+        {isWideViewport &&
+          sideBtns.map((btn, i) => {
+            const { type, className } = btn;
+            console.log(className);
+
+            return (
+              <Button.Base
+                key={i}
+                className={`bg-slate-300/20 ${className}`}
+                size="sm"
+                variant="arrow"
+                onClick={() => slideHandler(type)}
+              >
+                {
+                  <Icon.Lucide
+                    type={type}
+                    className={`${type === 'next' ? 'translate-x-0.5' : '-translate-x-0.5'}`}
+                    size="full"
+                    variant="dark"
+                  />
+                }
+              </Button.Base>
+            );
+          })}
         <div
           className="flex w-full transition-transform duration-300 ease-in-out"
           style={{

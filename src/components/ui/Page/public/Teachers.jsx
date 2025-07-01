@@ -1,14 +1,14 @@
-import { useLocation } from 'react-router-dom';
 import { Card, Grid, PageWrapper } from '@components';
-import { useTranslationContext } from '@contexts';
+import { useTeacherContext } from '@contexts';
 
 export const Teachers = () => {
-  const location = useLocation();
-  const { data } = location.state || {};
+  const { cards } = useTeacherContext();
   return (
     <PageWrapper>
       <Grid.Column>
-        {data && data.map((item, i) => <Card.Teacher key={i} {...item} />)}
+        {cards.map((card, i) => (
+          <Card.Teacher key={i} {...card} />
+        ))}
       </Grid.Column>
     </PageWrapper>
   );

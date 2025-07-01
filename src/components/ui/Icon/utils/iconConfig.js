@@ -21,30 +21,30 @@ export const iconVariant = {
 
 // FINAL VERSION
 
-// export const getIconClasses = ({
-//   size,
-//   variant = 'default',
-//   className = '',
-// }) => {
-//   return [
-//     size ? iconSize[size] : 'w-full h-full', // ✅ If size is provided, use it. Else fallback to full size.
-//     iconVariant[variant] || '',
-//     className,
-//   ]
-//     .filter(Boolean)
-//     .join(' ');
-// };
-
-// REFACTOR VERSION
 export const getIconClasses = ({
-    size = 'md',
+    size,
     variant = 'default',
     className = '',
-    fallback = false, // ✅ boolean fallback flag
 }) => {
-    const sizeClass = fallback ? '' : iconSize[size] || 'w-full h-full';
-    const variantClass = fallback ? '' : iconVariant[variant] || 'text-orange-500';
-    return [sizeClass, variantClass || '', className]
+    return [
+        size ? iconSize[size] : 'w-full h-full', // ✅ If size is provided, use it. Else fallback to full size.
+        iconVariant[variant] || '',
+        className,
+    ]
         .filter(Boolean)
         .join(' ');
 };
+
+// REFACTOR VERSION
+// export const getIconClasses = ({
+//     size = 'md',
+//     variant = 'default',
+//     className = '',
+//     fallback = false, // ✅ boolean fallback flag
+// }) => {
+//     const sizeClass = fallback ? '' : iconSize[size] || 'w-full h-full';
+//     const variantClass = fallback ? '' : iconVariant[variant] || 'text-orange-500';
+//     return [sizeClass, variantClass || '', className]
+//         .filter(Boolean)
+//         .join(' ');
+// };

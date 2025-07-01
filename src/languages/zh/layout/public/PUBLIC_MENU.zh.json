@@ -51,21 +51,7 @@
       },
       "teachers": {
         "label": "教師",
-        "title": "教師",
-        "submenu": {
-          "booking": {
-            "label": "預約",
-            "title": "預約教師"
-          },
-          "learning": {
-            "label": "學習",
-            "title": "學習最重要的事"
-          },
-          "pricing": {
-            "label": "價格",
-            "title": "彈性的收費方案"
-          }
-        }
+        "title": "教師"
       },
       "about": { "label": "關於我們", "title": "關於我們" },
       "contact": { "label": "聯絡我們", "title": "聯絡我們" }

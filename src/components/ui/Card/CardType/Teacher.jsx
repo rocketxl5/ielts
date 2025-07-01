@@ -1,11 +1,11 @@
 import { Link } from 'react-router-dom';
 import { Button } from '@components';
-import { usePathPrefix } from '@hooks';
+import { usePathPrefix, useTeacherProfile } from '@hooks';
 import { buildUrl } from '@utils';
 
 const Teacher = ({
+  about,
   image,
-  profile,
   link,
   buttons,
   type,
@@ -29,7 +29,9 @@ const Teacher = ({
     slug: type,
   });
 
-  console.log(url);
+  // const profile = useTeacherProfile();
+  // const { image, about, rates, link, buttons } = profile;
+  // const { name, bio, country } = about;
 
   return (
     <div
@@ -60,8 +62,8 @@ const Teacher = ({
 
         {/* Footer */}
         <footer className="px-4 flex justify-evenly gap-2">
-          <Link to={url} state={{ data: { ...profile, image } }}>
-            <span>{profile.name}</span>
+          <Link to={url}>
+            <span>{about.name}</span>
           </Link>
           {/* {link?.url && (
             <Link

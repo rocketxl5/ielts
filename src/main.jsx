@@ -13,6 +13,7 @@ import {
   IconProvider,
   MenuProvider,
   ViewportProvider,
+  TeacherProvider,
   TranslationProvider,
 } from '@contexts';
 // App component
@@ -29,9 +30,11 @@ const app = (
     <MenuProvider>
       <ViewportProvider>
         <TranslationProvider>
-          <IconProvider>
-            <RouterProvider router={router} />
-          </IconProvider>
+          <TeacherProvider>
+            <IconProvider>
+              <RouterProvider router={router} />
+            </IconProvider>
+          </TeacherProvider>
         </TranslationProvider>
       </ViewportProvider>
     </MenuProvider>

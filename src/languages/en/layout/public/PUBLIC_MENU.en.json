@@ -51,21 +51,7 @@
       },
       "teachers": {
         "label": "Teachers",
-        "title": "Teachers",
-        "submenu": {
-          "booking": {
-            "label": "Booking",
-            "title": "Book A Teacher"
-          },
-          "learning": {
-            "label": "Learning",
-            "title": "Leaning What Matters"
-          },
-          "pricing": {
-            "label": "Pricing",
-            "title": "Flexible Pricing Plan"
-          }
-        }
+        "title": "Teachers"
       },
       "about": {
         "label": "About Us",

@@ -1,12 +1,12 @@
-import { useLocation } from 'react-router-dom';
 import { PageWrapper, Section, Grid } from '@components';
+import { useTeacherProfile } from '@hooks';
 
 export const Teacher = () => {
-  const location = useLocation();
-  const { data } = location.state || {};
-  console.log(data);
+  const profile = useTeacherProfile();
+  console.log(profile);
 
-  const { bio, rates, name, country, image } = data;
+  const { image, about, rates, link, buttons } = profile;
+  const { name, bio, country } = about;
   return (
     <PageWrapper>
       <Grid.Grid3>
