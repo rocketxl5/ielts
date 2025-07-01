@@ -3,7 +3,7 @@ import { Button } from '@components';
 import { usePathPrefix, useTeacherProfile } from '@hooks';
 import { buildUrl } from '@utils';
 
-const Teacher = ({
+const TeacherCard = ({
   about,
   image,
   link,
@@ -83,4 +83,4 @@ const Teacher = ({
   );
 };
 
-export default Teacher;
+export default TeacherCard;

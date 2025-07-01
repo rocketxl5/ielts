@@ -1,6 +1,7 @@
 import { useParams } from 'react-router-dom';
 import { GoogleReCaptchaProvider } from 'react-google-recaptcha-v3';
-import { CaptchaProvider, Form, PageWrapper } from '@components';
+import { Form, PageWrapper } from '@components';
+import { CaptchaProvider } from '@helpers';
 import { useTranslationContext } from '@contexts';
 
 const RECAPTCHA_SITE_KEY = import.meta.env.VITE_RECAPTCHA_SITE_KEY;

@@ -1,7 +1,7 @@
 import { PageWrapper, Section, Grid } from '@components';
 import { useTeacherProfile } from '@hooks';
 
-export const Teacher = () => {
+export const TeacherPage = () => {
   const profile = useTeacherProfile();
   console.log(profile);
 

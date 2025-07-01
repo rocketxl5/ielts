@@ -1,7 +1,7 @@
 import { Link } from 'react-router-dom';
 import { Button, PreloadImage, Title } from '@components';
 
-const Course = ({ btnSize, card, cardWidth, isScrollable = false }) => {
+const CourseCard = ({ btnSize, card, cardWidth, isScrollable = false }) => {
   const wrapperClasses = [
     'w-full',
     'shadow-md',
@@ -53,4 +53,4 @@ const Course = ({ btnSize, card, cardWidth, isScrollable = false }) => {
   );
 };
 
-export default Course;
+export default CourseCard;
