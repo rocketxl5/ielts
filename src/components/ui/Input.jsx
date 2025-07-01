@@ -44,7 +44,7 @@ export const Input = ({
         {...props}
       />
       {isShowPassword && (
-        <Button.Root
+        <Button.Base
           type="button" // ✅ double safe
           name="toggle-password"
           variant="password"
@@ -56,7 +56,7 @@ export const Input = ({
             className="h-6 w-6 text-gray-300"
             size="full"
           />
-        </Button.Root>
+        </Button.Base>
       )}
     </div>
   );

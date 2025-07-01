@@ -28,9 +28,9 @@ export const TeachersFeature = ({ feature, cards }) => {
         })}
       </div>
       <div className="my-8">
-        <Button.Root {...rest} data={ cards} size={null}>
+        <Button.Base {...rest} data={cards} size={null}>
           {label}
-        </Button.Root>
+        </Button.Base>
       </div>
     </div>
   );

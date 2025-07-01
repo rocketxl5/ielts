@@ -49,9 +49,9 @@ export const SlideCard = ({ card }) => {
           </header>
           <p className="mb-2 font-semibold text-sm">{text}</p>
           <div className=" flex flex-1 flex-col justify-end ml-auto">
-            <Button.Root {...rest} size={null}>
+            <Button.Base {...rest} size={null}>
               {label}
-            </Button.Root>
+            </Button.Base>
           </div>
         </div>
       </div>

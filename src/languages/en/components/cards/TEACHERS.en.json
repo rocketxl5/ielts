@@ -1,7 +1,7 @@
 {
   "cards": {
     "title": "IELTS7 Professional Teachers",
-      "feature": {
+    "feature": {
       "title": "Meet Your Teachers",
       "hook": "Learn from experienced, certified IELTS instructors who understand your goals—and know how to help you reach them.",
       "icons": {
@@ -25,86 +25,181 @@
     },
     "cards": {
       "teacher_01": {
-        "header": {
+        "image": {
+          "alt": "IELTS7 teacher Steven Tessier image"
+        },
+        "profile": {
+          "name": "Steven Tessier",
           "country": "ca",
-          "image": {
-            "alt": "IELTS7 teacher Steven Tessier image"
+          "bio": "Steven is a veteran teacher with over 30 years of experience teaching and preparing students for IELTS tests...",
+          "rates": {
+            "low": {
+              "duration": "25 mins",
+              "01_lesson": {
+                "desc": "1 lesson",
+                "price": "$26.00"
+              },
+              "10_lesson": {
+                "desc": "2 lessons",
+                "price": "$36.00"
+              },
+              "20_lesson": {
+                "desc": "3 lessons",
+                "price": "$46.00"
+              }
+            },
+            "high": {
+              "duration": "50 mins",
+              "01_lesson": {
+                "desc": "1 lesson",
+                "price": "$36.00"
+              },
+              "10_lesson": {
+                "desc": "2 lessons",
+                "price": "$46.00"
+              },
+              "20_lesson": {
+                "desc": "3 lessons",
+                "price": "$56.00"
+              }
+            }
           }
         },
-        "body": {
-          "title": "Steven Tessier",
-          "text": "Steven is a veteran teacher with over 30 years of experience teaching and preparing students for IELTS tests..."
+        "link": {
+          "label": "{{name}}"
         },
-        "footer": {
-          "link": {
-            "label": "",
-            "title": ""
+        "buttons": {
+          "booking": {
+            "label": "Book A Session"
           },
-          "button": {
-            "label": ""
+          "info": {
+            "label": "Contact Us"
           }
         }
       },
       "teacher_02": {
-        "header": {
-          "title": "",
-          "image": {
-            "alt": "IELTS7 teacher {{name}} image"
+        "image": {
+          "alt": "IELTS7 teacher {{name}} image"
+        },
+        "profile": {
+          "name": "Shad Gilbert",
+          "country": "us",
+          "bio": "Shad is a senior teacher with over 20 years experience teaching in the United States, China and Taiwan...",
+          "rates": {
+            "low": {
+              "duration": "25 mins",
+              "01_lesson": {
+                "desc": "1 lesson",
+                "price": "$26.00"
+              },
+              "10_lesson": {
+                "desc": "2 lessons",
+                "price": "$36.00"
+              },
+              "20_lesson": {
+                "desc": "3 lessons",
+                "price": "$46.00"
+              }
+            },
+            "high": {
+              "duration": "50 mins",
+              "01_lesson": {
+                "desc": "1 lesson",
+                "price": "$36.00"
+              },
+              "10_lesson": {
+                "desc": "2 lessons",
+                "price": "$46.00"
+              },
+              "20_lesson": {
+                "desc": "3 lessons",
+                "price": "$56.00"
+              }
+            }
           }
         },
-        "body": {
-          "title": "",
-          "text": ""
+        "link": {
+          "label": "{{name}}"
         },
-        "footer": {
-          "link": {
-            "label": "",
-            "title": ""
+        "buttons": {
+          "booking": {
+            "label": "Book A Session"
           },
-          "button": {
-            "label": ""
+          "info": {
+            "label": "Contact Us"
           }
         }
       },
       "teacher_03": {
-        "header": {
-          "title": "",
-          "image": {
-            "alt": "IELTS7 teacher {{name}} image"
+        "image": {
+          "alt": "IELTS7 teacher {{name}} image"
+        },
+        "profile": {
+          "name": "Kate Licup",
+          "country": "ph",
+          "bio": "Kate has TESOL certificate in English teaching...",
+          "rates": {
+            "low": {
+              "duration": "25 mins",
+              "01_lesson": {
+                "desc": "1 lesson",
+                "price": "$26.00"
+              },
+              "10_lesson": {
+                "desc": "2 lessons",
+                "price": "$36.00"
+              },
+              "20_lesson": {
+                "desc": "3 lessons",
+                "price": "$46.00"
+              }
+            },
+            "high": {
+              "duration": "50 mins",
+              "01_lesson": {
+                "desc": "1 lesson",
+                "price": "$36.00"
+              },
+              "10_lesson": {
+                "desc": "2 lessons",
+                "price": "$46.00"
+              },
+              "20_lesson": {
+                "desc": "3 lessons",
+                "price": "$56.00"
+              }
+            }
           }
         },
-        "body": {
-          "title": "",
-          "text": ""
+        "link": {
+          "label": "{{name}}"
         },
-        "footer": {
-          "link": {
-            "label": "",
-            "title": ""
+        "buttons": {
+          "booking": {
+            "label": "Book A Session"
           },
-          "button": {
-            "label": ""
+          "info": {
+            "label": "Contact Us"
           }
         }
       },
       "teacher_04": {
-        "header": {
-          "title": "",
-          "image": {
-            "alt": "IELTS7 teacher {{name}} image"
-          }
+        "image": {
+          "alt": "IELTS7 teacher {{name}} image"
         },
-        "body": {
+        "profile": {
           "title": "",
-          "text": ""
+          "bio": ""
         },
-        "footer": {
-          "link": {
-            "label": "",
-            "title": ""
+        "link": {
+          "label": "{{name}}"
+        },
+        "buttons": {
+          "booking": {
+            "label": "Book A Session"
           },
-          "button": {
-            "label": ""
+          "info": {
+            "label": "Contact Us"
           }
         }
       }

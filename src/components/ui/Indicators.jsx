@@ -22,7 +22,7 @@ export const Indicators = ({
       style={{ bottom: settings[variant].bottom }}
     >
       {[...Array(count).keys()].map((_, i) => (
-        <Button.Root
+        <Button.Base
           size="xsm"
           variant="base"
           key={i}
@@ -38,7 +38,7 @@ export const Indicators = ({
               indicators.includes(i) ? 'text-sky-600' : 'text-slate-200'
             }`}
           />
-        </Button.Root>
+        </Button.Base>
       ))}
     </div>
   );

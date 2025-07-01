@@ -1,12 +1,14 @@
 import { Link } from 'react-router-dom';
 import { Button } from '@components';
+import { usePathPrefix } from '@hooks';
+import { buildUrl } from '@utils';
 
-export const Teacher = ({
-  title,
-  header,
-  body,
-  footer,
-  cardWidth,
+const Teacher = ({
+  image,
+  profile,
+  link,
+  buttons,
+  type,
   isScrollable = false,
 }) => {
   const wrapperClasses = [
@@ -14,46 +16,54 @@ export const Teacher = ({
     'shadow-md',
     'rounded-2xl',
     'bg-slate-50',
-    'pb-4',
+    'p-4',
     isScrollable && 'flex-none snap-start',
   ]
     .filter(Boolean)
     .join(' ');
 
-  const { image } = header || {};
-  const { text } = body || {};
-  const { cta, link } = footer || {};
+  const prefix = usePathPrefix();
+
+  const url = buildUrl(link.to, {
+    prefix: prefix,
+    slug: type,
+  });
+
+  console.log(url);
 
   return (
     <div
       className={wrapperClasses}
-      style={isScrollable && { maxWidth: cardWidth }}
+      // style={isScrollable && { maxWidth: cardWidth }}
     >
       <div className="flex flex-col h-full gap-4">
         {/* Header */}
         <header className="w-full rounded-t-2xl border-slate-100">
-          {image?.src && (
+          {image && (
             <img
-              className="inline-block w-full h-auto mb-2 rounded-t-2xl"
+              className="max-w-28 max-h-28 w-full rounded-full bg-sky-200"
               src={image.src}
               alt={image.alt || 'Card image'}
             />
           )}
-          {title && (
+          {/* {title && (
             <h2 className="text-lg sm:text-sm md:text-base lg:text-lg font-semibold tracking-tight leading-snug text-stone-800 text-center bg-slate-50">
               {title}
             </h2>
-          )}
+          )} */}
         </header>
 
         {/* Body */}
         <div className="flex-1 flex flex-col justify-start bg-slate-50 tracking-tight leading-snug">
-          {text && <p className="px-4 sm:text-sm text-stone-700">{text}</p>}
+          {/* {text && <p className="px-4 sm:text-sm text-stone-700">{text}</p>} */}
         </div>
 
         {/* Footer */}
         <footer className="px-4 flex justify-evenly gap-2">
-          {link?.url && (
+          <Link to={url} state={{ data: { ...profile, image } }}>
+            <span>{profile.name}</span>
+          </Link>
+          {/* {link?.url && (
             <Link
               to={link.url}
               state={{ title }}
@@ -63,10 +73,12 @@ export const Teacher = ({
             </Link>
           )}
           {cta?.text && (
-            <Button.Root variant={cta.variant}>{cta.text}</Button.Root>
-          )}
+            <Button.Base variant={cta.variant}>{cta.text}</Button.Base>
+          )} */}
         </footer>
       </div>
     </div>
   );
 };
+
+export default Teacher;

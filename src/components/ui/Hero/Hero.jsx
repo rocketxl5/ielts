@@ -36,7 +36,7 @@ export const Hero = ({ slideList }) => {
         sideBtns.map((btn, i) => {
           const { type, className } = btn;
           return (
-            <Button.Root
+            <Button.Base
               key={i}
               className={`bg-slate-50/20 ${className}`}
               size="sm"
@@ -51,7 +51,7 @@ export const Hero = ({ slideList }) => {
                   variant="dark"
                 />
               }
-            </Button.Root>
+            </Button.Base>
           );
         })}
     </section>
