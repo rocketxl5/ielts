@@ -3,7 +3,7 @@ export const base = 'inline-flex items-center justify-center w-full font-semibol
 
 export const btnVariant = {
   bare: '',
-  arrow: 'absolute top-1/2 transform -translate-y-1/2 z-20 rounded-full bg-slate-50/20 flex items-center justify-center',
+  arrow: 'absolute top-1/2 transform -translate-y-1/2 z-20 rounded-full bg-slate-50/20 flex items-center justify-center z-20',
   nav: `bg-tranparent`,
   password: 'absolute right-0 px-3 top-1/2 -translate-y-1/2',
   cta: `${base} text-slate-50 bg-orange-400 hover:bg-orange-500 rounded`,

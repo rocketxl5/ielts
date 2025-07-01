@@ -39,19 +39,18 @@
         "image": {
           "src": "https://storage-school.ieltstaipei.com/ielts-dojo/production/user/ZDaTNQdqBQWPQVUS.png?t=0f58c8a"
         },
-        "profile": {
-          "rates": {
-            "low": [
-              { "type": "01_lesson" },
-              { "type": "10_lesson" },
-              { "type": "20_lesson" }
-            ],
-            "high": [
-              { "type": "01_lesson" },
-              { "type": "10_lesson" },
-              { "type": "20_lesson" }
-            ]
-          }
+        "about": {},
+        "rates": {
+          "low": [
+            { "type": "01_lesson" },
+            { "type": "10_lesson" },
+            { "type": "20_lesson" }
+          ],
+          "high": [
+            { "type": "01_lesson" },
+            { "type": "10_lesson" },
+            { "type": "20_lesson" }
+          ]
         },
 
         "link": {
@@ -74,19 +73,18 @@
         "image": {
           "src": "https://storage-school.ieltstaipei.com/ielts-dojo/production/user/5QXZ7HiiF7ER3rLM.png?t=0f58c8a"
         },
-        "profile": {
-          "rates": {
-            "low": [
-              { "type": "01_lesson" },
-              { "type": "10_lesson" },
-              { "type": "20_lesson" }
-            ],
-            "high": [
-              { "type": "01_lesson" },
-              { "type": "10_lesson" },
-              { "type": "20_lesson" }
-            ]
-          }
+        "about": {},
+        "rates": {
+          "low": [
+            { "type": "01_lesson" },
+            { "type": "10_lesson" },
+            { "type": "20_lesson" }
+          ],
+          "high": [
+            { "type": "01_lesson" },
+            { "type": "10_lesson" },
+            { "type": "20_lesson" }
+          ]
         },
         "link": {
           "className": "primary-btn",
@@ -108,19 +106,18 @@
         "image": {
           "src": "https://storage-school.ieltstaipei.com/ielts-dojo/production/user/D4nrCI0kapCx2FOk.jpg?t=0f58c8a"
         },
-        "profile": {
-          "rates": {
-            "low": [
-              { "type": "01_lesson" },
-              { "type": "10_lesson" },
-              { "type": "20_lesson" }
-            ],
-            "high": [
-              { "type": "01_lesson" },
-              { "type": "10_lesson" },
-              { "type": "20_lesson" }
-            ]
-          }
+        "about": {},
+        "rates": {
+          "low": [
+            { "type": "01_lesson" },
+            { "type": "10_lesson" },
+            { "type": "20_lesson" }
+          ],
+          "high": [
+            { "type": "01_lesson" },
+            { "type": "10_lesson" },
+            { "type": "20_lesson" }
+          ]
         },
         "link": {
           "className": "primary-btn",

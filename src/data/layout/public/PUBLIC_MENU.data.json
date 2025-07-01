@@ -75,27 +75,7 @@
         "type": "teachers",
         "url": "/teachers",
         "titleKey": "public.menu.teachers",
-        "titleStyle": "main-title",
-        "submenu": [
-          {
-            "type": "booking",
-            "url": "/teachers/booking",
-            "titleKey": "public.menu.teachers.submenu.booking",
-            "titleStyle": "main-title"
-          },
-          {
-            "type": "learning",
-            "url": "/teachers/learning",
-            "titleKey": "public.menu.teachers.submenu.learning",
-            "titleStyle": "main-title"
-          },
-          {
-            "type": "pricing",
-            "url": "/teachers/pricing",
-            "titleKey": "public.menu.teachers.submenu.pricing",
-            "titleStyle": "main-title"
-          }
-        ]
+        "titleStyle": "main-title"
       },
       {
         "type": "about",

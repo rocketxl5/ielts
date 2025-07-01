@@ -1,5 +1,6 @@
 export * from './auth'
 export * from './icon'
 export * from './menu'
+export * from './teacher'
 export * from './translation'
 export * from './viewport'

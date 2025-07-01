@@ -8,3 +8,4 @@ export { usePagination } from './usePagination';
 export { useRouteVisibility } from './useRouteVisibility';
 export { useScroller } from './useScroller';
 export { useSlider } from './useSlider';
+export { useTeacherProfile } from './useTeacherProfile'
