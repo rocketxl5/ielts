@@ -28,23 +28,13 @@ export const Navbar = ({ auth, isLargeViewport }) => {
         <Button.Translation />
         {/* Signin button */}
         {!auth && (
-          <Button.Base
-            type={'link'}
-            size={'fixedSm'}
-            variant={'nav'}
-            to={'/signin'}
-          >
+          <Button.Base type="link" size="fixedSm" variant="nav" to="/signin">
             {<Icon.Lucide type="signin" variant={'light'} size="full" />}
           </Button.Base>
         )}
         {/* Cart button */}
-        <Button.Base
-          type={'link'}
-          size={'fixedSm'}
-          variant={'nav'}
-          to={'/signin'}
-        >
-          {<Icon.Lucide type={'cart'} variant={'light'} size={'full'} />}
+        <Button.Base type="link" size="fixedSm" variant="nav" to="/signin">
+          {<Icon.Lucide type="cart" variant="light" size="full" />}
         </Button.Base>
         {/* Only render HamburgerBtn on mobile */}
         {isLargeViewport && <Button.Hamburger />}

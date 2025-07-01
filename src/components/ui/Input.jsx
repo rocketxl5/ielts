@@ -48,14 +48,14 @@ export const Input = ({
           type="button" // ✅ double safe
           name="toggle-password"
           variant="password"
+          size="fixedSm"
           aria-label={show ? 'Hide password' : 'Show password'}
           onClick={() => setShow(!show)}
         >
           <Icon.Lucide
             type={show ? 'show' : 'hide'}
-            className="h-6 w-6"
             variant="ghost"
-            size="full"
+            size="lg"
           />
         </Button.Base>
       )}

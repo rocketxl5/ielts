@@ -5,7 +5,7 @@ export const btnVariant = {
   bare: '',
   icon: 'absolute top-1/2 transform -translate-y-1/2 rounded-full bg-slate-50/20 flex items-center justify-center text-gray-300 z-20',
   nav: `bg-tranparent`,
-  password: 'absolute right-0 px-3 top-1/2 -translate-y-1/2 flex items-center justify-center',
+  password: 'absolute right-3 top-1/2 -translate-y-1/2 flex items-center justify-center rounded-full bg-white/20 backdrop-blur-sm',
   cta: `${base} text-slate-50 bg-orange-400 hover:bg-orange-500 rounded`,
   ghost: `${base} bg-transparent text-slate-700 hover:bg-slate-100 rounded`,
   link: `${base} border-sky-300 bg-stone-100 text-sky-600 border border-sky-300 rounded`,
