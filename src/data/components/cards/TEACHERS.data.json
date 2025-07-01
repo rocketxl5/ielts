@@ -29,7 +29,7 @@
         "type": "link",
         "variant": "feature",
         "to": "/teachers",
-        "titleKey": "teachers.cards.feature.button",
+        "titleKey": "teachers.cards.cards.feature.button",
         "titleStyle": "main-title"
       }
     },
@@ -56,7 +56,7 @@
         "link": {
           "className": "primary-btn",
           "to": "{{slug}}",
-          "titleKey": "teacher.cards.teacher_01.footer.link",
+          "titleKey": "teachers.cards.cards.teacher_01.footer.link",
           "titleStyle": "main-title"
         },
         "buttons": [
@@ -89,7 +89,7 @@
         "link": {
           "className": "primary-btn",
           "to": "{{slug}}",
-          "titleKey": "teacher.cards.teacher_02.footer.link",
+          "titleKey": "teachers.cards.cards.teacher_02.footer.link",
           "titleStyle": "main-title"
         },
         "buttons": [
@@ -122,7 +122,7 @@
         "link": {
           "className": "primary-btn",
           "to": "{{slug}}",
-          "titleKey": "teacher.cards.teacher_03.footer.link",
+          "titleKey": "teachers.cards.cards.teacher_03.footer.link",
           "titleStyle": "main-title"
         },
         "buttons": [

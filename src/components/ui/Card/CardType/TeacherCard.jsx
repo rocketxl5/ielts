@@ -3,25 +3,7 @@ import { Button } from '@components';
 import { usePathPrefix, useTeacherProfile } from '@hooks';
 import { buildUrl } from '@utils';
 
-const TeacherCard = ({
-  about,
-  image,
-  link,
-  buttons,
-  type,
-  isScrollable = false,
-}) => {
-  const wrapperClasses = [
-    'w-full',
-    'shadow-md',
-    'rounded-2xl',
-    'bg-slate-50',
-    'p-4',
-    isScrollable && 'flex-none snap-start',
-  ]
-    .filter(Boolean)
-    .join(' ');
-
+const TeacherCard = ({ about, image, link, buttons, type }) => {
   const prefix = usePathPrefix();
 
   const url = buildUrl(link.to, {
@@ -34,11 +16,8 @@ const TeacherCard = ({
   // const { name, bio, country } = about;
 
   return (
-    <div
-      className={wrapperClasses}
-      // style={isScrollable && { maxWidth: cardWidth }}
-    >
-      <div className="flex flex-col h-full gap-4">
+    <div className="w-full max-w-3xl shadow-md rounded-2xl bg-slate-50 p4">
+      <div className="flex flex-col h-full gap-4 ">
         {/* Header */}
         <header className="w-full rounded-t-2xl border-slate-100">
           {image && (

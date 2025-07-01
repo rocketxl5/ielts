@@ -1,14 +1,15 @@
-import { PageWrapper, Section, Grid } from '@components';
+import { Section, Grid } from '@components';
+import { Page } from '@pages';
 import { useTeacherProfile } from '@hooks';
 
-export const TeacherPage = () => {
+const TeacherPage = () => {
   const profile = useTeacherProfile();
-  console.log(profile);
+  // console.log(profile);
 
   const { image, about, rates, link, buttons } = profile;
   const { name, bio, country } = about;
   return (
-    <PageWrapper>
+    <Page hastitle={false}>
       <Grid.Grid3>
         {/* Left — Name, Country, Image */}
         <div className="flex flex-col items-center gap-4">
@@ -67,6 +68,8 @@ export const TeacherPage = () => {
           </div>
         </div>
       </Grid.Grid3>
-    </PageWrapper>
+    </Page>
   );
 };
+
+export default TeacherPage

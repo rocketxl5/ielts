@@ -13,7 +13,7 @@
             "variant": "cta",
             "flex": true,
             "to": "/mocktests/free-trial",
-            "titleKey": "mocktest.cards.free_trial.buttons.link",
+            "titleKey": "mocktests.cards.cards.free_trial.buttons.link",
             "titleStyle": "main-title"
           }
         ]
@@ -28,7 +28,7 @@
             "type": "link",
             "variant": "link",
             "to": "/mocktests/basic-account",
-            "titleKey": "mocktest.cards.basic_account.buttons.link",
+            "titleKey": "mocktests.cards.cards.basic_account.buttons.link",
             "titleStyle": "main-title"
           },
           {
@@ -48,7 +48,7 @@
             "type": "link",
             "variant": "link",
             "to": "/mocktests/premium-account",
-            "titleKey": "mocktest.cards.premium_account.buttons.link",
+            "titleKey": "mocktests.cards.cards.premium_account.buttons.link",
             "titleStyle": "main-title"
           },
           {

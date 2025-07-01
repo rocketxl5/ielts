@@ -1,8 +1,3 @@
 // Page/index.js
-import * as Public from './public';
-import * as Auth from './auth';
-
-export const Page = {
-    ...Public,
-    ...Auth
-};
+export { Page } from './Page';   // The layout + registry
+export { Pages } from './Pages'; // The plain namespace object (optional)

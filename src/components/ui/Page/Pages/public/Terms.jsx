@@ -1,13 +1,14 @@
-import { PageWrapper, Title } from '@components';
+import { Title } from '@components';
+import { Page } from '@pages';
 import { useTranslationContext } from '@contexts';
 
-export const Terms = () => {
+const Terms = () => {
   const { translate } = useTranslationContext();
   const terms = translate('terms.page');
   const { clauses } = terms;
 
   return (
-    <PageWrapper hasTitle={false}>
+    <Page hasTitle={false}>
       <div className="text-sm">
         <div className="flex flex-col gap-8 lg:px-4">
           {clauses.map((clause, i) => {
@@ -105,6 +106,8 @@ export const Terms = () => {
           })}
         </div>
       </div>
-    </PageWrapper>
+    </Page>
   );
 };
+
+export default Terms
