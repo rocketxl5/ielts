@@ -1,1 +1,1 @@
-export { TeachersFeature } from './TeachersFeature';
+export { TeachersFeature as Teachers } from './TeachersFeature';

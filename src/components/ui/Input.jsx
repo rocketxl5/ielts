@@ -53,7 +53,8 @@ export const Input = ({
         >
           <Icon.Lucide
             type={show ? 'show' : 'hide'}
-            className="h-6 w-6 text-gray-300"
+            className="h-6 w-6"
+            variant="ghost"
             size="full"
           />
         </Button.Base>

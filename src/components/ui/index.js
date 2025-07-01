@@ -21,6 +21,7 @@ export { Picture } from './Picture';
 export { PreloadImage } from './Image/PreloadImage';
 export { Section } from './Section';
 export { Scroller } from './Scroller/Scroller';
+export { SlideArrows } from './SlideArrows';
 export { Slide } from './Slide';
 export { SlideCard } from './SlideCard';
 export { Title } from './Title';

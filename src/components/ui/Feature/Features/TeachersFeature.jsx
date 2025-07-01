@@ -1,8 +1,8 @@
 import { Button, Icon } from '@components';
 export const TeachersFeature = ({ feature, cards }) => {
-  console.log(cards);
-  
-    const {icons, button, hook, title} = feature;
+  // console.log(cards);
+
+  const { icons, button, hook, title } = feature;
   const { label, ...rest } = button;
 
   return (
