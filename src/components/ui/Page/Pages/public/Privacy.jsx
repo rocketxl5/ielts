@@ -1,12 +1,13 @@
-import { PageWrapper, Title } from '@components';
+import { Title } from '@components';
+import {Page} from '@pages';
 import { useTranslationContext } from '@contexts';
 
-export const Privacy = () => {
+const Privacy = () => {
   const { translate } = useTranslationContext();
   const privacy = translate('privacy.page');
   const { clauses } = privacy;
   return (
-    <PageWrapper hasTitle={false}>
+    <Page hasTitle={false} >
       <div className="text-sm">
         <div className="flex flex-col gap-8 lg:px-4">
           {clauses.map((clause, i) => {
@@ -51,6 +52,8 @@ export const Privacy = () => {
           })}
         </div>
       </div>
-    </PageWrapper>
+    </Page>
   );
 };
+
+export default Privacy

@@ -15,8 +15,6 @@ export { Label } from './Label';
 export { ListItem } from './ListItem/ListItem';
 export { Loader } from './Loader';
 export { Logo } from './Logo';
-export { Page as PageWrapper } from './Page/Page';
-export { Page } from './Page';
 export { Picture } from './Picture';
 export { PreloadImage } from './Image/PreloadImage';
 export { Section } from './Section';

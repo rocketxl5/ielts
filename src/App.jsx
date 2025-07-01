@@ -1,8 +1,10 @@
 import { Route, Routes, Navigate } from 'react-router-dom';
 // Routes
 import { AuthRoutes, PublicRoutes } from '@routes';
+// Layouts
+import { RootLayout, PublicLayout, AuthLayout } from '@components';
 // Pages
-import { Page, RootLayout, PublicLayout, AuthLayout } from '@components';
+import { Page } from '@pages';
 // Styles
 import './styles/index.css';
 
@@ -24,7 +26,7 @@ export function App() {
             <Route path=":type" element={<Page.AuthForm />} />
             <Route path="teachers" element={<Page.Teachers />} />
             <Route path="teachers/:name" element={<Page.Teacher />} />
-            <Route path="careers" element={<Page.Careers />} />
+            <Route path="careers" element={<Page.Career />} />
             <Route path="terms" element={<Page.Terms />} />
             <Route path="privacy" element={<Page.Privacy />} />
             <Route path="faq" element={<Page.FAQ />} />

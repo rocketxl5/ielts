@@ -12,7 +12,7 @@
             "type": "link",
             "variant": "link",
             "to": "/courses/grammar-basics",
-            "titleKey": "course.cards.grammar_basics.buttons.link",
+            "titleKey": "courses.cards.cards.grammar_basics.buttons.link",
             "titleStyle": "main-title"
           },
           {
@@ -32,7 +32,7 @@
             "type": "link",
             "variant": "link",
             "to": "/courses/grammar-advanced",
-            "titleKey": "course.cards.grammar_advanced.buttons.link",
+            "titleKey": "courses.cards.cards.grammar_advanced.buttons.link",
             "titleStyle": "main-title"
           },
           {
@@ -52,7 +52,7 @@
             "type": "link",
             "variant": "link",
             "to": "/courses/grammar-advanced",
-            "titleKey": "course.cards.ielts_basics.buttons.link",
+            "titleKey": "courses.cards.cards.ielts_basics.buttons.link",
             "titleStyle": "main-title"
           },
           {
@@ -72,7 +72,7 @@
             "type": "link",
             "variant": "link",
             "to": "/courses/ielts-advanced",
-            "titleKey": "course.cards.ielts_advanced.buttons.link",
+            "titleKey": "courses.cards.cards.ielts_advanced.buttons.link",
             "titleStyle": "main-title"
           },
           {
@@ -92,7 +92,7 @@
             "type": "link",
             "variant": "link",
             "to": "/courses/ielts-scored-speaking",
-            "titleKey": "course.cards.ielts_scored_speaking.buttons.link",
+            "titleKey": "courses.cards.cards.ielts_scored_speaking.buttons.link",
             "titleStyle": "main-title"
           },
           {
@@ -112,7 +112,7 @@
             "type": "link",
             "variant": "link",
             "to": "/courses/ielts-scored-essay",
-            "titleKey": "course.cards.ielts_scored_essay.buttons.link",
+            "titleKey": "courses.cards.cards.ielts_scored_essay.buttons.link",
             "titleStyle": "main-title"
           },
           {

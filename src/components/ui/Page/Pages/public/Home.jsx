@@ -1,15 +1,8 @@
-import {
-  Card,
-  Grid,
-  Hero,
-  PageWrapper,
-  Section,
-  Scroller,
-  Feature,
-} from '@components';
+import { Card, Grid, Hero, Section, Scroller, Feature } from '@components';
+import { Page } from '@pages';
 import { useTeacherContext, useTranslationContext } from '@contexts';
 
-export const Home = () => {
+const Home = () => {
   const { translate } = useTranslationContext();
   const slides = translate('hero.slides');
   const courses = translate('courses.cards');
@@ -20,7 +13,7 @@ export const Home = () => {
     <div className="w-full">
       {/* Load Hero */}
       <Hero slideList={slides} />
-      <PageWrapper hasTitle={false}>
+      <Page hasTitle={false} layout="wide">
         {/* Load Scroller with courses cards */}
         <Section.Page title={courses.title}>
           <Scroller cards={courses.cards} type={courses.type} />
@@ -37,7 +30,9 @@ export const Home = () => {
         <Section.Feature title={title} variant="main">
           <Feature.Teachers feature={feature} cards={cards} />
         </Section.Feature>
-      </PageWrapper>
+      </Page>
     </div>
   );
 };
+
+export default Home

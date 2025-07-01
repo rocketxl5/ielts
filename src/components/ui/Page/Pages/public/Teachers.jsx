@@ -1,15 +1,20 @@
-import { Card, Grid, PageWrapper } from '@components';
+import { Card, Grid } from '@components';
+import { Page } from '@pages';
 import { useTeacherContext } from '@contexts';
 
-export const Teachers = () => {
+const Teachers = () => {
   const { cards } = useTeacherContext();
+  console.log(cards);
+  
   return (
-    <PageWrapper>
+    <Page hasTitle={false}>
       <Grid.Column>
         {cards.map((card, i) => (
           <Card.Teacher key={i} {...card} />
         ))}
       </Grid.Column>
-    </PageWrapper>
+    </Page>
   );
 };
+
+export default Teachers
