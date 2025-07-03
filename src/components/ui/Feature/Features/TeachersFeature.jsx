@@ -1,7 +1,9 @@
 import { Button, Icon } from '@components';
-export const TeachersFeature = ({ feature, cards }) => {
-  // console.log(cards);
+import { useProfileContext } from '@contexts';
 
+export const TeachersFeature = () => {
+  const { teachers } = useProfileContext();
+  const { feature } = teachers;
   const { icons, button, hook, title } = feature;
   const { label, ...rest } = button;
 
@@ -28,7 +30,7 @@ export const TeachersFeature = ({ feature, cards }) => {
         })}
       </div>
       <div className="my-8">
-        <Button.Base {...rest} data={cards} size={null}>
+        <Button.Base {...rest} size={null}>
           {label}
         </Button.Base>
       </div>

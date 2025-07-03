@@ -1,14 +1,12 @@
 import { Card, Grid, Hero, Section, Scroller, Feature } from '@components';
 import { Page } from '@pages';
-import { useTeacherContext, useTranslationContext } from '@contexts';
+import { useProfileContext, useTranslationContext } from '@contexts';
 
 const Home = () => {
   const { translate } = useTranslationContext();
   const slides = translate('hero.slides');
-  const courses = translate('courses.cards');
-  const mocktests = translate('mocktests.cards');
+  const { courses, mocktests, teachers } = useProfileContext();
 
-  const { cards, feature, title } = useTeacherContext();
   return (
     <div className="w-full">
       {/* Load Hero */}
@@ -27,8 +25,8 @@ const Home = () => {
           </Grid.ResponsiveRow>
         </Section.Page>
         {/* Load Teachers feature with courses cards */}
-        <Section.Feature title={title} variant="main">
-          <Feature.Teachers feature={feature} cards={cards} />
+        <Section.Feature title={teachers.title} variant="main">
+          <Feature.Teachers />
         </Section.Feature>
       </Page>
     </div>
