@@ -4,6 +4,7 @@ import { Input, Label, Loader, Logo } from '@components';
 import { useAuthForm, useCaptcha, useGoBack } from '@/hooks';
 import { useAuthContext } from '@contexts';
 import { logoDark } from '@images';
+import { CaptchaProvider } from '@helpers';
 import { submitAuthForm, validateAuthForm } from './utils';
 
 const Auth = ({
@@ -70,7 +71,7 @@ const Auth = ({
   return (
     <form
       onSubmit={handleSubmit}
-      className="max-w-sm mx-auto p-6 bg-white rounded-xl shadow space-y-4"
+      className="max-w-sm mx-auto p-6 bg-slate-50 rounded-xl shadow space-y-4"
       noValidate
     >
       {
