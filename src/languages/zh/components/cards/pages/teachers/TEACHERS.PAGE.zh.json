@@ -1,0 +1,188 @@
+{
+  "cards": {
+    "title": "IELTS7 專業師資",
+    "feature": {
+      "title": "認識您的教師",
+      "hook": "由經驗豐富且具有認證的 IELTS 講師授課，他們了解您的目標，並知道如何幫助您實現。",
+      "icons": {
+        "guide": {
+          "text": "個人化指導"
+        },
+        "schedule": {
+          "text": "專屬學習時程"
+        },
+        "global": {
+          "text": "多語言支援"
+        },
+        "tune": {
+          "text": "彈性收費方案"
+        }
+      },
+      "button": {
+        "label": "探索我們的教師 →",
+        "title": "教師"
+      }
+    },
+    "cards": {
+      "teacher_01": {
+        "image": {
+          "alt": "IELTS7 講師 Steven Tessier 的照片"
+        },
+        "about": {
+          "name": "Steven Tessier",
+          "country": "加拿大",
+          "bio": "Steven 擁有超過 30 年的教學經驗，專精於協助學生準備 IELTS 測驗..."
+        },
+        "rates": {
+          "low": {
+            "duration": "25 分鐘",
+            "01_lesson": {
+              "desc": "1 堂課",
+              "price": "$26.00"
+            },
+            "10_lesson": {
+              "desc": "2 堂課",
+              "price": "$36.00"
+            },
+            "20_lesson": {
+              "desc": "3 堂課",
+              "price": "$46.00"
+            }
+          },
+          "high": {
+            "duration": "50 分鐘",
+            "01_lesson": {
+              "desc": "1 堂課",
+              "price": "$36.00"
+            },
+            "10_lesson": {
+              "desc": "2 堂課",
+              "price": "$46.00"
+            },
+            "20_lesson": {
+              "desc": "3 堂課",
+              "price": "$56.00"
+            }
+          }
+        },
+        "link": {
+          "label": "{{name}}"
+        },
+        "buttons": {
+          "booking": {
+            "label": "預約課程"
+          },
+          "info": {
+            "label": "聯絡我們"
+          }
+        }
+      },
+      "teacher_02": {
+        "image": {
+          "alt": "IELTS7 講師 {{name}} 的照片"
+        },
+        "about": {
+          "name": "Shad Gilbert",
+          "country": "美國",
+          "bio": "Shad 是資深講師，擁有超過 20 年的教學經驗，曾在美國、中國與台灣任教..."
+        },
+        "rates": {
+          "low": {
+            "duration": "25 分鐘",
+            "01_lesson": {
+              "desc": "1 堂課",
+              "price": "$26.00"
+            },
+            "10_lesson": {
+              "desc": "2 堂課",
+              "price": "$36.00"
+            },
+            "20_lesson": {
+              "desc": "3 堂課",
+              "price": "$46.00"
+            }
+          },
+          "high": {
+            "duration": "50 分鐘",
+            "01_lesson": {
+              "desc": "1 堂課",
+              "price": "$36.00"
+            },
+            "10_lesson": {
+              "desc": "2 堂課",
+              "price": "$46.00"
+            },
+            "20_lesson": {
+              "desc": "3 堂課",
+              "price": "$56.00"
+            }
+          }
+        },
+        "link": {
+          "label": "{{name}}"
+        },
+        "buttons": {
+          "booking": {
+            "label": "預約課程"
+          },
+          "info": {
+            "label": "聯絡我們"
+          }
+        }
+      },
+      "teacher_03": {
+        "image": {
+          "alt": "IELTS7 講師 {{name}} 的照片"
+        },
+        "about": {
+          "name": "Kate Licup",
+          "country": "菲律賓",
+          "bio": "Kate 擁有 TESOL 國際英語教學證書..."
+        },
+        "rates": {
+          "low": {
+            "duration": "25 分鐘",
+            "01_lesson": {
+              "desc": "1 堂課",
+              "price": "$26.00"
+            },
+            "10_lesson": {
+              "desc": "2 堂課",
+              "price": "$36.00"
+            },
+            "20_lesson": {
+              "desc": "3 堂課",
+              "price": "$46.00"
+            }
+          },
+          "high": {
+            "duration": "50 分鐘",
+            "01_lesson": {
+              "desc": "1 堂課",
+              "price": "$36.00"
+            },
+            "10_lesson": {
+              "desc": "2 堂課",
+              "price": "$46.00"
+            },
+            "20_lesson": {
+              "desc": "3 堂課",
+              "price": "$56.00"
+            }
+          }
+        },
+        "link": {
+          "label": "{{name}}"
+        },
+        "buttons": {
+          "booking": {
+            "label": "預約課程"
+          },
+          "info": {
+            "label": "聯絡我們"
+          }
+        }
+      }
+    }
+  }
+}

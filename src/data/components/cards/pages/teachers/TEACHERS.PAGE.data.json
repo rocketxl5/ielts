@@ -1,0 +1,139 @@
+{
+  "cards": {
+    "type": "teacher",
+    "feature": {
+      "type": "feature",
+      "icons": [
+        {
+          "type": "guide",
+          "variant": "blue",
+          "size": "md"
+        },
+        {
+          "type": "schedule",
+          "variant": "green",
+          "size": "md"
+        },
+        {
+          "type": "global",
+          "variant": "violet",
+          "size": "md"
+        },
+        {
+          "type": "tune",
+          "variant": "orange",
+          "size": "md"
+        }
+      ],
+      "button": {
+        "type": "link",
+        "variant": "feature",
+        "to": "/teachers",
+        "titleKey": "teachers.cards.cards.feature.button",
+        "titleStyle": "main-title"
+      }
+    },
+    "cards": [
+      {
+        "type": "teacher_01",
+        "image": {
+          "src": "https://storage-school.ieltstaipei.com/ielts-dojo/production/user/ZDaTNQdqBQWPQVUS.png?t=0f58c8a"
+        },
+        "about": {},
+        "rates": {
+          "low": [
+            { "type": "01_lesson" },
+            { "type": "10_lesson" },
+            { "type": "20_lesson" }
+          ],
+          "high": [
+            { "type": "01_lesson" },
+            { "type": "10_lesson" },
+            { "type": "20_lesson" }
+          ]
+        },
+
+        "link": {
+          "className": "primary-btn",
+          "to": "{{slug}}",
+          "titleKey": "teachers.cards.cards.teacher_01.footer.link",
+          "titleStyle": "main-title"
+        },
+        "buttons": [
+          {
+            "type": "booking"
+          },
+          {
+            "type": "info"
+          }
+        ]
+      },
+      {
+        "type": "teacher_02",
+        "image": {
+          "src": "https://storage-school.ieltstaipei.com/ielts-dojo/production/user/5QXZ7HiiF7ER3rLM.png?t=0f58c8a"
+        },
+        "about": {},
+        "rates": {
+          "low": [
+            { "type": "01_lesson" },
+            { "type": "10_lesson" },
+            { "type": "20_lesson" }
+          ],
+          "high": [
+            { "type": "01_lesson" },
+            { "type": "10_lesson" },
+            { "type": "20_lesson" }
+          ]
+        },
+        "link": {
+          "className": "primary-btn",
+          "to": "{{slug}}",
+          "titleKey": "teachers.cards.cards.teacher_02.footer.link",
+          "titleStyle": "main-title"
+        },
+        "buttons": [
+          {
+            "type": "booking"
+          },
+          {
+            "type": "info"
+          }
+        ]
+      },
+      {
+        "type": "teacher_03",
+        "image": {
+          "src": "https://storage-school.ieltstaipei.com/ielts-dojo/production/user/D4nrCI0kapCx2FOk.jpg?t=0f58c8a"
+        },
+        "about": {},
+        "rates": {
+          "low": [
+            { "type": "01_lesson" },
+            { "type": "10_lesson" },
+            { "type": "20_lesson" }
+          ],
+          "high": [
+            { "type": "01_lesson" },
+            { "type": "10_lesson" },
+            { "type": "20_lesson" }
+          ]
+        },
+        "link": {
+          "className": "primary-btn",
+          "to": "{{slug}}",
+          "titleKey": "teachers.cards.cards.teacher_03.footer.link",
+          "titleStyle": "main-title"
+        },
+        "buttons": [
+          {
+            "type": "booking"
+          },
+          {
+            "type": "info"
+          }
+        ]
+      }
+    ]
+  }
+}

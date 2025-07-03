@@ -4,10 +4,9 @@ import { useTeacherProfile } from '@hooks';
 
 const TeacherPage = () => {
   const profile = useTeacherProfile();
-  // console.log(profile);
-
   const { image, about, rates, link, buttons } = profile;
   const { name, bio, country } = about;
+  
   return (
     <Page hastitle={false}>
       <Grid.Grid3>

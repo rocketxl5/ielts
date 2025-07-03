@@ -16,7 +16,6 @@ export const Page = ({ children, hasTitle = true, layout = 'large' }) => {
   const location = useLocation();
   const { titleKey, titleStyle } = location.state || {};
   const { translate } = useTranslationContext();
-  console.log(location.state);
 
   return (
     <main className={`${pageLayout[layout]} min-h-screen mx-auto my-8 px-4`}>

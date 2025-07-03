@@ -11,10 +11,6 @@ const TeacherCard = ({ about, image, link, buttons, type }) => {
     slug: type,
   });
 
-  // const profile = useTeacherProfile();
-  // const { image, about, rates, link, buttons } = profile;
-  // const { name, bio, country } = about;
-
   return (
     <div className="w-full max-w-3xl shadow-md rounded-2xl bg-slate-50 p4">
       <div className="flex flex-col h-full gap-4 ">
