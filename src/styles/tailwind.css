@@ -29,8 +29,8 @@
   .btn-lg {
     @apply text-responsive-md min-h-btn-lg min-w-btn-lg px-btn-lg;
   }
-  .btn-xlg {
-    @apply text-responsive-md min-h-btn-xlg min-w-btn-xlg px-btn-xlg;
+  .btn-xl {
+    @apply text-responsive-md min-h-btn-xl min-w-btn-xl px-btn-xl;
   }
   /* OLD */
 

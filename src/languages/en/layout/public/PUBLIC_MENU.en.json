@@ -6,12 +6,12 @@
         "title": "Courses",
         "submenu": {
           "grammar_basics": {
-            "label": "Grammar Basics",
-            "title": "Grammar Basics"
+            "label": "IELTS Grammar Basics",
+            "title": "IELTS Grammar Basics"
           },
           "grammar_advanced": {
-            "label": "Grammar Advanced",
-            "title": "Grammar Advanced"
+            "label": "IELTS Grammar Advanced",
+            "title": "IELTS Grammar Advanced"
           },
           "ielts_basics": {
             "label": "IELTS Basics",
@@ -20,14 +20,6 @@
           "ielts_advanced": {
             "label": "IELTS Advanced",
             "title": "IELTS Advanced"
-          },
-          "scored_speaking": {
-            "label": "Scored Speaking",
-            "title": "Scored Speakin"
-          },
-          "scored_essay": {
-            "label": "Scored Essay",
-            "title": "Scored Essay"
           }
         }
       },

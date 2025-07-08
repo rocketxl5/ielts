@@ -1,4 +1,5 @@
 export { Anchor } from './Anchor';
+export { Banner } from './Banner';
 export { BlurImage } from './Image/BlurImage';
 export { Bullet } from './Bullet';
 export { Button } from './Button';
@@ -15,6 +16,7 @@ export { Label } from './Label';
 export { ListItem } from './ListItem/ListItem';
 export { Loader } from './Loader';
 export { Logo } from './Logo';
+export { Page } from './Page/Page';
 export { Picture } from './Picture';
 export { PreloadImage } from './Image/PreloadImage';
 export { Section } from './Section';

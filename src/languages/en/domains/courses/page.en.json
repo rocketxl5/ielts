@@ -1,0 +1,98 @@
+{
+  "page": {
+    "banner": {
+      "title": "Learn at Your Own Pace, Progress Anytime",
+      "text": "Complete online course system that lets you learn at your own rhythm",
+      "features": {
+        "feature_01": {
+          "hook": "1000+",
+          "text": "Practice Questions"
+        },
+        "feature_02": {
+          "hook": "50+",
+          "text": "Tutorial Videos"
+        },
+        "feature_03": {
+          "hook": "24/7",
+          "text": "Always Available"
+        },
+        "feature_04": {
+          "hook": "AI",
+          "text": "Smart Grading"
+        }
+      },
+      "button": {
+        "label": "Start Free Trial Now",
+        "title": "Courses Free Trial"
+      }
+    },
+    "sections": {
+      "section_01": {
+        "title": "Choose Your Learning Path",
+        "features": {
+          "feature_01": {
+            "title": "Beginner",
+            "text": "",
+            "icon": {
+              
+            }
+          },
+          "feature_02": {
+            "title": "Advanced",
+            "text": "",
+            "icon": {
+             
+            }
+          }
+        }
+      },
+      "section_02": {
+        "title": "Powerful Learning Features",
+        "features": {
+          "feature_01": {
+            "title": "Smart Progress Tracking",
+            "text": "Real-time tracking of learning progress, understand your strengths and areas for improvement",
+            "icon": {
+              "text": "📊"
+            }
+          },
+          "feature_02": {
+            "title": "Personalized Practice",
+            "text": "Based on your learning performance, the system automatically recommends the most suitable practice questions",
+            "icon": {
+              "text": "🎯"
+            },
+            "feature_03": {
+              "title": "Achievement System",
+              "text": "Complete learning goals to earn achievement badges, making learning more fun",
+              "icon": {
+                "text": "🏆"
+              }
+            }
+          }
+        },
+        "section_03": {
+          "title": "Learning Results at a Glance",
+          "features": {
+            "feature_01": {
+              "title": "95%",
+              "text": "Average Completion Rate"
+            },
+            "feature_02": {
+              "title": "89%",
+              "text": "Learning Satisfaction"
+            },
+            "feature_03": {
+              "title": "7.2",
+              "text": "Average Score Improvement"
+            },
+            "feature_04": {
+              "title": "30 days",
+              "text": "Average Completion Time"
+            }
+          }
+        }
+      }
+    }
+  }
+}

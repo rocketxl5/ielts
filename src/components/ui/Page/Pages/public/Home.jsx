@@ -13,8 +13,11 @@ const Home = () => {
       <Hero slideList={slides} />
       <Page hasTitle={false} layout="wide">
         {/* Load Scroller with courses cards */}
-        <Section.Page title={courses.title}>
-          <Scroller cards={courses.cards} type={courses.type} />
+        <Section.Page title={courses.feature.title}>
+          <Scroller
+            cards={courses.feature.cards}
+            cardType={courses.feature.cardType}
+          />
         </Section.Page>
         {/* Load Grid layout with mocktests cards */}
         <Section.Page title={mocktests.title}>

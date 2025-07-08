@@ -30,18 +30,6 @@
             "url": "/courses/ielts-advanced",
             "titleKey": "public.menu.courses.submenu.ielts_advanced",
             "titleStyle": "main-title"
-          },
-          {
-            "type": "scored_speaking",
-            "url": "/courses/scored-speaking",
-            "titleKey": "public.menu.courses.submenu.scored_speaking",
-            "titleStyle": "main-title"
-          },
-          {
-            "type": "scored_essay",
-            "url": "/courses/scored-essay",
-            "titleKey": "public.menu.courses.submenu.scored_essay",
-            "titleStyle": "main-title"
           }
         ]
       },

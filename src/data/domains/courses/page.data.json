@@ -1,0 +1,110 @@
+{
+  "page": {
+    "type": "courses",
+    "banner": {
+      "layout": "split",
+      "variant": "blend",
+      "features": [
+        {
+          "type": "feature_01",
+          "className": "",
+          "variant": ""
+        },
+        {
+          "type": "feature_02",
+          "className": "",
+          "variant": ""
+        },
+        {
+          "type": "feature_03",
+          "className": "",
+          "variant": ""
+        },
+        {
+          "type": "feature_04",
+          "className": "",
+          "variant": ""
+        }
+      ],
+      "button": {
+        "type": "link",
+        "variant": "cta",
+        "to": "/courses/free-trial",
+        "titleKey": "courses.page.banner.button",
+        "titleStyle": "main-title"
+      }
+    },
+    "sections": [
+      {
+        "type": "section_01",
+        "features": [
+          {
+            "type": "feature_01",
+            "tile": "",
+            "text": "",
+            "icon": {
+              "type": ""
+            }
+          },
+          {
+            "type": "feature_02",
+            "tile": "",
+            "text": "",
+            "icon": {
+              "type": ""
+            }
+          }
+        ]
+      },
+      {
+        "type": "section_02",
+        "title": "Choose Your Learning Path",
+        "section": {
+          "features": [
+            {
+              "type": "feature_01",
+              "icon": {
+                "type": "",
+                "className": ""
+              }
+            },
+            {
+              "type": "feature_02",
+              "icon": {
+                "type": "",
+                "className": ""
+              }
+            },
+            {
+              "type": "feature_03",
+              "icon": {
+                "type": "",
+                "className": ""
+              }
+            }
+          ]
+        }
+      },
+      {
+        "type": "section_03",
+        "title": "Choose Your Learning Path",
+        "section": {
+          "features": [
+            {
+              "type": "feature_01"
+            },
+            {
+              "type": "feature_02"
+            },
+            {
+              "type": "feature_03"
+            },
+            {
+              "type": "feature_04"
+            }
+          ]
+        }
+      }
+    ]
+  }
+}

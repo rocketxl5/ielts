@@ -23,25 +23,13 @@ export const btnSize = {
   md: 'text-responsive-base min-h-[clamp(2.25rem,4vw,2.75rem)] px-[clamp(0.65rem,2.5vw,0.9rem)]',
   base: 'text-responsive-base min-h-[clamp(2.5rem,4.5vw,3rem)] px-[clamp(0.7rem,2.8vw,1rem)]', // ⭐️ new base size
   lg: 'text-responsive-md   min-h-[clamp(2.75rem,5vw,3.25rem)] px-[clamp(0.8rem,3vw,1.2rem)]',
-  xlg: 'text-responsive-md   min-h-[clamp(3rem,6vw,3.5rem)] px-[clamp(1rem,4vw,1.5rem)]',
+  xl: 'text-responsive-md   min-h-[clamp(3rem,6vw,3.5rem)] px-[clamp(1rem,4vw,1.5rem)]',
   fixedSm: 'w-8 h-8 min-w-8 min-h-8',
   fixedBase: 'w-12 h-12 min-w-12 min-h-12',
   fixedMd: 'w-[3.5rem] h-[3.5rem] min-w-[3.5rem] min-h-[3.5rem]',
   fixedLg: 'w-14 h-14 min-w-14 min-h-14',
   fixedLg: 'w-20 h-20 min-w-20 min-h-20',
 };
-// export const btnSize = {
-//   xsm: 'text-responsive-xsm min-h-[clamp(2rem,3vw,2.25rem)] min-w-[clamp(2.5rem,8vw,3.5rem)]',
-//   sm: 'text-responsive-sm  min-h-[clamp(2rem,3.2vw,2.4rem)] min-w-[clamp(3rem,10vw,4rem)]',
-//   md: 'text-responsive-base min-h-[clamp(2.25rem,3.5vw,2.5rem)] min-w-[clamp(3.5rem,12vw,5rem)]',
-//   base: 'text-responsive-base min-h-[clamp(2.4rem,4vw,2.65rem)] min-w-[clamp(4rem,14vw,6rem)]',
-//   lg: 'text-responsive-md   min-h-[clamp(2.5rem,4.5vw,2.75rem)] min-w-[clamp(5rem,16vw,7rem)]',
-//   xlg: 'text-responsive-md   min-h-[clamp(2.5rem,5vw,2.75rem)]  min-w-[clamp(6rem,18vw,8rem)]',
-//   fixedSm: 'w-8 h-8 min-w-8 min-h-8 text-sm',
-//   fixedMd: 'w-10 h-10 min-w-10 min-h-10 text-base',
-//   fixedLg: 'w-12 h-12 min-w-12 min-h-12 text-lg',
-// };
-
 
 export const getBtnClasses = ({
   variant = 'primary',

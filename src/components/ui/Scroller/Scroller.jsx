@@ -2,7 +2,7 @@ import { SlideArrows, Indicators, Title } from '@components';
 import { useScroller } from '@hooks';
 import { useViewportContext } from '@contexts';
 
-export const Scroller = ({ type, cards }) => {
+export const Scroller = ({ cards, cardType }) => {
   const {
     containerRef,
     indicators,
@@ -11,7 +11,7 @@ export const Scroller = ({ type, cards }) => {
     currentCards,
     marginFix,
     gapOffset,
-  } = useScroller(cards, type);
+  } = useScroller(cards, cardType);
   const { isWideViewport } = useViewportContext();
 
   return (
