@@ -1,0 +1,87 @@
+{
+  "feature": {
+    "cardType": "course",
+    "cards": [
+      {
+        "type": "grammar_basics",
+        "image": {
+          "src": "https://storage.ieltstaipei.com/public/images/home/product-course-grammar-beginner.png?t=4e99648"
+        },
+        "buttons": [
+          {
+            "type": "link",
+            "variant": "link",
+            "to": "/courses/grammar-basics",
+            "titleKey": "courses.feature.cards.grammar_basics.buttons.link",
+            "titleStyle": "main-title"
+          },
+          {
+            "type": "button",
+            "variant": "ternary",
+            "product": "grammar_basics_id"
+          }
+        ]
+      },
+      {
+        "type": "grammar_advanced",
+        "image": {
+          "src": "https://storage.ieltstaipei.com/public/images/home/product-course-grammar-advanced.png?t=4e99648"
+        },
+        "buttons": [
+          {
+            "type": "link",
+            "variant": "link",
+            "to": "/courses/grammar-advanced",
+            "titleKey": "courses.feature.cards.grammar_advanced.buttons.link",
+            "titleStyle": "main-title"
+          },
+          {
+            "type": "button",
+            "variant": "ternary",
+            "product": "grammar_basics_id"
+          }
+        ]
+      },
+      {
+        "type": "ielts_basics",
+        "image": {
+          "src": "https://storage.ieltstaipei.com/public/images/home/product-course-ielts-beginner.png?t=4e99648"
+        },
+        "buttons": [
+          {
+            "type": "link",
+            "variant": "link",
+            "to": "/courses/grammar-advanced",
+            "titleKey": "courses.feature.cards.ielts_basics.buttons.link",
+            "titleStyle": "main-title"
+          },
+          {
+            "type": "button",
+            "variant": "ternary",
+            "product": "ielts_basics_id"
+          }
+        ]
+      },
+      {
+        "type": "ielts_advanced",
+        "image": {
+          "src": "https://storage.ieltstaipei.com/public/images/home/product-course-ielts-advanced.png?t=4e99648"
+        },
+        "buttons": [
+          {
+            "type": "link",
+            "variant": "link",
+            "to": "/courses/ielts-advanced",
+            "titleKey": "courses.feature.cards.ielts_advanced.buttons.link",
+            "titleStyle": "main-title"
+          },
+          {
+            "type": "button",
+            "variant": "ternary",
+            "product": "ielts_advanced_id"
+          }
+        ]
+      }
+    ]
+  }
+}

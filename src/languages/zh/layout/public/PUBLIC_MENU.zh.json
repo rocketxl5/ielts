@@ -20,14 +20,6 @@
           "ielts_advanced": {
             "label": "高階雅思",
             "title": "高階雅思"
-          },
-          "scored_speaking": {
-            "label": "口說分數",
-            "title": "口說分數"
-          },
-          "scored_essay": {
-            "label": "寫作分數",
-            "title": "寫作分數"
           }
         }
       },

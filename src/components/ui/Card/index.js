@@ -1,15 +1,15 @@
 import { lazy } from 'react';
 import { withSuspense } from '@hoc';
-import * as CardType from './CardType'
+import * as Cards from './Cards'
 import { FallbackLoader } from '@helpers';
 
 export const Card = {
-  Course: withSuspense(lazy(() => import('./CardType/CourseCard')),
+  Course: withSuspense(lazy(() => import('./Cards/CourseCard')),
     FallbackLoader),
-  Teacher: withSuspense(lazy(() => import('./CardType/TeacherCard')),
+  Teacher: withSuspense(lazy(() => import('./Cards/TeacherCard')),
     FallbackLoader),
-  Mocktest: withSuspense(lazy(() => import('./CardType/MocktestCard')),
+  Mocktest: withSuspense(lazy(() => import('./Cards/MocktestCard')),
     FallbackLoader),
-  Testimonial: withSuspense(lazy(() => import('./CardType/TestimonialCard')),
+  Testimonial: withSuspense(lazy(() => import('./Cards/TestimonialCard')),
     FallbackLoader),
 };

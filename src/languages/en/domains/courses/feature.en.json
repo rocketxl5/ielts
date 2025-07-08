@@ -1,0 +1,71 @@
+{
+  "feature": {
+    "title": "IELTS Courses",
+    "cards": {
+      "grammar_basics": {
+        "title": "IELTS Grammar Basics",
+        "image": {
+          "alt": "IELTS beginners grammar course image"
+        },
+        "text": "<span class=\"font-semibold\">IELTS Grammar Basics</span> is the ideal course for beginners. Build a solid foundation in essential vocabulary and grammar.",
+        "buttons": {
+          "link": {
+            "label": "Explore ✨",
+            "title": "IELTS Grammar Basics"
+          },
+          "button": {
+            "label": "Add to Cart"
+          }
+        }
+      },
+      "grammar_advanced": {
+        "title": "IELTS Grammar Advanced",
+        "image": {
+          "alt": "IELTS Grammar Advanced course image"
+        },
+        "text": "<span class=\"font-semibold\">IELTS Grammar Advanced</span> is the next step to build essential vocabulary and gain a deeper understanding of English grammar.",
+        "buttons": {
+          "link": {
+            "label": "Explore ✨",
+            "title": "IELTS Grammar Advanced"
+          },
+          "button": {
+            "label": "Add to Cart"
+          }
+        }
+      },
+      "ielts_basics": {
+        "title": "IELTS Basics",
+        "image": {
+          "alt": "IELTS Basics course image"
+        },
+        "text": "<span class=\"font-semibold\">IELTS Basics</span> offers a step-by-step method to master IELTS reading, speaking, listening, and essay writing.",
+        "buttons": {
+          "link": {
+            "label": "Explore ✨",
+            "title": "IELTS Basics"
+          },
+          "button": {
+            "label": "Add to Cart"
+          }
+        }
+      },
+      "ielts_advanced": {
+        "title": "IELTS Advanced",
+        "image": {
+          "alt": "IELTS Advanced course image"
+        },
+        "text": "<span class=\"font-semibold\">IELTS Advanced</span> provides in-depth materials and expert techniques to help you reach level 7 and higher.",
+        "buttons": {
+          "link": {
+            "label": "Explore ✨",
+            "title": "IELTS Advanced"
+          },
+          "button": {
+            "label": "Add to Cart"
+          }
+        }
+      }
+    }
+  }
+}
