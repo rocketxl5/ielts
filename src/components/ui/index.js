@@ -1,5 +1,5 @@
 export { Anchor } from './Anchor';
-export { Banner } from './Banner';
+export { Banner } from './Banner/';
 export { BlurImage } from './Image/BlurImage';
 export { Bullet } from './Bullet';
 export { Button } from './Button';
