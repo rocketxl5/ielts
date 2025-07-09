@@ -33,16 +33,12 @@
           "feature_01": {
             "title": "Beginner",
             "text": "",
-            "icon": {
-              
-            }
+            "icon": {}
           },
           "feature_02": {
             "title": "Advanced",
             "text": "",
-            "icon": {
-             
-            }
+            "icon": {}
           }
         }
       },
@@ -70,26 +66,26 @@
               }
             }
           }
-        },
-        "section_03": {
-          "title": "Learning Results at a Glance",
-          "features": {
-            "feature_01": {
-              "title": "95%",
-              "text": "Average Completion Rate"
-            },
-            "feature_02": {
-              "title": "89%",
-              "text": "Learning Satisfaction"
-            },
-            "feature_03": {
-              "title": "7.2",
-              "text": "Average Score Improvement"
-            },
-            "feature_04": {
-              "title": "30 days",
-              "text": "Average Completion Time"
-            }
+        }
+      },
+      "section_03": {
+        "title": "Learning Results at a Glance",
+        "features": {
+          "feature_01": {
+            "title": "95%",
+            "text": "Average Completion Rate"
+          },
+          "feature_02": {
+            "title": "89%",
+            "text": "Learning Satisfaction"
+          },
+          "feature_03": {
+            "title": "7.2",
+            "text": "Average Score Improvement"
+          },
+          "feature_04": {
+            "title": "30 days",
+            "text": "Average Completion Time"
           }
         }
       }

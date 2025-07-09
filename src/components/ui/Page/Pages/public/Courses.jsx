@@ -5,12 +5,18 @@ const Courses = () => {
   const { courses } = useProfileContext();
   const page = courses.page;
   const { banner, sections } = page;
-  console.log(banner);
-  // const { button, features, layout, text, title, titleSize, variant } = banner;
+  console.log(sections);
+
+  // const {}
   return (
     <Page hasTitle={false} layout="wide">
       <Banner.Courses {...banner} />
-      <div className="grid grid-cols-2 gap-4"></div>
+      <div className="grid grid-cols-2 gap-4">
+        {sections.map((section, i) => {
+          // const {title, features}
+          <section key={i}></section>;
+        })}
+      </div>
     </Page>
   );
 };

@@ -58,52 +58,46 @@
       },
       {
         "type": "section_02",
-        "title": "Choose Your Learning Path",
-        "section": {
-          "features": [
-            {
-              "type": "feature_01",
-              "icon": {
-                "type": "",
-                "className": ""
-              }
-            },
-            {
-              "type": "feature_02",
-              "icon": {
-                "type": "",
-                "className": ""
-              }
-            },
-            {
-              "type": "feature_03",
-              "icon": {
-                "type": "",
-                "className": ""
-              }
+        "features": [
+          {
+            "type": "feature_01",
+            "icon": {
+              "type": "",
+              "className": ""
             }
-          ]
-        }
+          },
+          {
+            "type": "feature_02",
+            "icon": {
+              "type": "",
+              "className": ""
+            }
+          },
+          {
+            "type": "feature_03",
+            "icon": {
+              "type": "",
+              "className": ""
+            }
+          }
+        ]
       },
       {
         "type": "section_03",
-        "title": "Choose Your Learning Path",
-        "section": {
-          "features": [
-            {
-              "type": "feature_01"
-            },
-            {
-              "type": "feature_02"
-            },
-            {
-              "type": "feature_03"
-            },
-            {
-              "type": "feature_04"
-            }
-          ]
-        }
+        "features": [
+          {
+            "type": "feature_01"
+          },
+          {
+            "type": "feature_02"
+          },
+          {
+            "type": "feature_03"
+          },
+          {
+            "type": "feature_04"
+          }
+        ]
       }
     ]
   }

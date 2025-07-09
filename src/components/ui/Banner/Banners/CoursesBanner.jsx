@@ -8,7 +8,10 @@ const CoursesBanner = ({button, features, layout, text, title, titleSize, varian
       <div className="h-full">
         <div className="grid grid-cols-2 gap-6 h-full">
           {features.map((feature, i) => (
-            <div className="flex justify-center items-center bg-white/20 rounded-lg text-center">
+            <div
+              key={i}
+              className="flex justify-center items-center bg-white/20 rounded-lg text-center"
+            >
               <div>
                 <div className="text-3xl font-bold">{feature.hook}</div>
                 <div className="text-base">{feature.text}</div>
@@ -17,7 +20,7 @@ const CoursesBanner = ({button, features, layout, text, title, titleSize, varian
           ))}
         </div>
       </div>
-          <div>
+      <div>
         <Title variant="banner">{title}</Title>
         <p className="text-xl mb-6">{text}</p>
         <Button.Base
