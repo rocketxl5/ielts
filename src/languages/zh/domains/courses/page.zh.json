@@ -1,1 +1,94 @@
-{}
+{
+  "page": {
+    "banner": {
+      "title": "隨時隨地自主學習，進步無限制",
+      "text": "完整線上課程系統，讓你依照自己的節奏學習",
+      "features": {
+        "feature_01": {
+          "hook": "1000+",
+          "text": "練習題目"
+        },
+        "feature_02": {
+          "hook": "50+",
+          "text": "教學影片"
+        },
+        "feature_03": {
+          "hook": "24/7",
+          "text": "全天候可用"
+        },
+        "feature_04": {
+          "hook": "AI",
+          "text": "智能批改"
+        }
+      },
+      "button": {
+        "label": "立即開始免費試用",
+        "title": "課程免費試用"
+      }
+    },
+    "sections": {
+      "section_01": {
+        "title": "選擇你的學習路線",
+        "features": {
+          "feature_01": {
+            "title": "初學者",
+            "text": "",
+            "icon": {}
+          },
+          "feature_02": {
+            "title": "進階者",
+            "text": "",
+            "icon": {}
+          }
+        }
+      },
+      "section_02": {
+        "title": "強大學習功能",
+        "features": {
+          "feature_01": {
+            "title": "智慧進度追蹤",
+            "text": "即時追蹤學習進度，了解你的強項與待加強的地方",
+            "icon": {
+              "text": "📊"
+            }
+          },
+          "feature_02": {
+            "title": "個人化練習",
+            "text": "依據學習表現，自動推薦最適合的練習題",
+            "icon": {
+              "text": "🎯"
+            },
+            "feature_03": {
+              "title": "成就系統",
+              "text": "完成學習目標可獲得成就徽章，讓學習更有趣",
+              "icon": {
+                "text": "🏆"
+              }
+            }
+          }
+        }
+      },
+      "section_03": {
+        "title": "學習成果一目了然",
+        "features": {
+          "feature_01": {
+            "title": "95%",
+            "text": "平均完成率"
+          },
+          "feature_02": {
+            "title": "89%",
+            "text": "學習滿意度"
+          },
+          "feature_03": {
+            "title": "7.2",
+            "text": "平均分數提升"
+          },
+          "feature_04": {
+            "title": "30 天",
+            "text": "平均完成時間"
+          }
+        }
+      }
+    }
+  }
+}

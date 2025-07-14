@@ -32,6 +32,10 @@
   .btn-xl {
     @apply text-responsive-md min-h-btn-xl min-w-btn-xl px-btn-xl;
   }
+
+    .title-lg__center--dark {
+    @apply text-3xl sm:text-4xl font-extrabold tracking-tight text-center;
+  }
   /* OLD */
 
   /* BASE CLASS */
