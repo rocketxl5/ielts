@@ -1,4 +1,4 @@
-import { Banner, Button, Page, Title } from '@components';
+import { Banner, Button, Page } from '@components';
 import { useProfileContext } from '@contexts';
 
 const Courses = () => {

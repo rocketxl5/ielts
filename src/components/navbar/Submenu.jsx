@@ -11,14 +11,14 @@ export const Submenu = ({ index, isOpen = false, options, variant }) => {
       role="menu"
     >
       {options.map((option, i) => {
-        const { label, titleKey, titleStyle, url } = option;
+        const { label, titleKey, url } = option;
         const isActive = location.pathname === url;
         return (
           <ListItem key={i} variant={variant}>
             <NavLink
               className={styles.subLink}
               to={url}
-              state={{ titleKey: titleKey, titleStyle: titleStyle }}
+              state={{ titleKey: titleKey }}
             >
               <span className="flex items-center gap-2 w-full h-full leading-none px-4">
                 <Bullet type={isActive && 'active'} />

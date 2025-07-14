@@ -7,8 +7,12 @@ export const Title = ({
   align,
   weight,
   color,
+  lineHeight,
+  padding,
+  margin,
   underline,
   className = '',
+  isBase = false,
   children,
   ...props
 }) => {
@@ -19,7 +23,11 @@ export const Title = ({
     align,
     weight,
     color,
+    lineHeight,
+    padding,
+    margin,
     underline,
+    isBase,
     className,
   });
 
@@ -29,3 +37,4 @@ export const Title = ({
     </Tag>
   );
 };
+

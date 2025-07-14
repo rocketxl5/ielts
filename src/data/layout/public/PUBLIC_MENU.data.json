@@ -5,31 +5,26 @@
         "type": "courses",
         "url": "/courses",
         "titleKey": "public.menu.courses",
-        "titleStyle": "main-title",
         "submenu": [
           {
             "type": "grammar_basics",
             "url": "/courses/grammar-basics",
-            "titleKey": "public.menu.courses.submenu.grammar_basics",
-            "titleStyle": "main-title"
+            "titleKey": "public.menu.courses.submenu.grammar_basics"
           },
           {
             "type": "grammar_advanced",
             "url": "/courses/grammar-advanced",
-            "titleKey": "public.menu.courses.submenu.grammar_advanced",
-            "titleStyle": "main-title"
+            "titleKey": "public.menu.courses.submenu.grammar_advanced"
           },
           {
             "type": "ielts_basics",
             "url": "/courses/ielts-basics",
-            "titleKey": "public.menu.courses.submenu.ielts_basics",
-            "titleStyle": "main-title"
+            "titleKey": "public.menu.courses.submenu.ielts_basics"
           },
           {
             "type": "ielts_advanced",
             "url": "/courses/ielts-advanced",
-            "titleKey": "public.menu.courses.submenu.ielts_advanced",
-            "titleStyle": "main-title"
+            "titleKey": "public.menu.courses.submenu.ielts_advanced"
           }
         ]
       },
@@ -37,45 +32,38 @@
         "type": "mocktests",
         "url": "/mocktests",
         "titleKey": "public.menu.mocktests",
-        "titleStyle": "main-title",
         "submenu": [
           {
             "type": "free_trial",
             "url": "/mocktests/free-trial",
-            "titleKey": "public.menu.mocktests.submenu.free_trial",
-            "titleStyle": "main-title"
+            "titleKey": "public.menu.mocktests.submenu.free_trial"
           },
           {
             "type": "basic_account",
             "url": "/mocktests/basic-account",
-            "titleKey": "public.menu.mocktests.submenu.basic_account",
-            "titleStyle": "main-title"
+            "titleKey": "public.menu.mocktests.submenu.basic_account"
           },
           {
             "type": "premium_account",
             "url": "/mocktests/premium-account",
-            "titleKey": "public.menu.mocktests.submenu.premium_account",
-            "titleStyle": "main-title"
+            "titleKey": "public.menu.mocktests.submenu.premium_account"
           }
         ]
       },
       {
         "type": "teachers",
         "url": "/teachers",
-        "titleKey": "public.menu.teachers",
-        "titleStyle": "main-title"
+        "titleKey": "public.menu.teachers"
       },
       {
         "type": "about",
         "url": "/about",
-        "titleKey": "public.menu.about",
-        "titleStyle": "main-title"
+        "titleKey": "public.menu.about"
       },
       {
         "type": "contact",
         "url": "/contact",
-        "titleKey": "public.menu.contact",
-        "titleStyle": "main-title"
+        "titleKey": "public.menu.contact"
       }
     ]
   }

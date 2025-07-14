@@ -1,4 +1,4 @@
-import { NewTitle } from '@components';
+import { Title } from '@components';
 import { Page } from '@pages';
 import { useTranslationContext } from '@contexts';
 
@@ -16,9 +16,9 @@ const Terms = () => {
             // console.log(paragraph);
             return (
               <div key={i} className="flex flex-col gap-4">
-                <NewTitle preset="section" align="center">
+                <Title preset="section" align="center" margin="none">
                   {title}
-                </NewTitle>
+                </Title>
                 <div>
                   <p
                     dangerouslySetInnerHTML={{ __html: paragraph }}
@@ -30,9 +30,9 @@ const Terms = () => {
                       // console.log(article);
                       return (
                         <article key={j} className="mb-8 px-4 sm:px-8">
-                          <NewTitle preset="article" underline="medium">
+                          <Title preset="article" underline="medium">
                             {title}
-                          </NewTitle>
+                          </Title>
                           <div>
                             <p
                               dangerouslySetInnerHTML={{ __html: paragraph }}
@@ -44,9 +44,7 @@ const Terms = () => {
                               const { paragraph, enumeration, title } = section;
                               return (
                                 <section key={k} className="px-4 sm:px-8">
-                                  <NewTitle preset="paragraph">
-                                    {title}
-                                  </NewTitle>
+                                  <Title preset="paragraph">{title}</Title>
                                   <div>
                                     <p
                                       dangerouslySetInnerHTML={{
@@ -61,9 +59,7 @@ const Terms = () => {
                                       return (
                                         <div key={l} className="px-4 sm:px-8">
                                           {title && (
-                                            <NewTitle preset="list">
-                                              {title}
-                                            </NewTitle>
+                                            <Title preset="item">{title}</Title>
                                           )}
                                           <div className="flex flex-col gap-2 pl-4 pb-4 text-responsive-xsm">
                                             {list.map((item, m) => {

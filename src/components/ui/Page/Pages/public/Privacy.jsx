@@ -1,5 +1,5 @@
 import { Title } from '@components';
-import {Page} from '@pages';
+import { Page } from '@pages';
 import { useTranslationContext } from '@contexts';
 
 const Privacy = () => {
@@ -7,17 +7,17 @@ const Privacy = () => {
   const privacy = translate('privacy.page');
   const { clauses } = privacy;
   return (
-    <Page hasTitle={false} >
+    <Page hasTitle={false}>
       <div className="text-sm">
         <div className="flex flex-col gap-8 lg:px-4">
           {clauses.map((clause, i) => {
             const { enumeration = null, paragraph, title } = clause;
             return (
               <div key={i} className="flex flex-col gap-4">
-                <Title as="h1" className="title-lg__center--dark">
+                <Title preset="section" align="center">
                   {title}
                 </Title>
-                <div>
+                <div className="px-4 sm:px-8">
                   <p
                     dangerouslySetInnerHTML={{ __html: paragraph }}
                     className="pl-2"
@@ -27,7 +27,7 @@ const Privacy = () => {
                   enumeration.map((item, j) => {
                     const { list, paragraph } = item;
                     return (
-                      <div key={j}>
+                      <div key={j} className="px-4 sm:px-8">
                         <p
                           dangerouslySetInnerHTML={{ __html: paragraph }}
                           className="pl-2"
@@ -56,4 +56,4 @@ const Privacy = () => {
   );
 };
 
-export default Privacy
+export default Privacy;

@@ -12,8 +12,7 @@
             "type": "link",
             "variant": "link",
             "to": "/courses/grammar-basics",
-            "titleKey": "courses.feature.cards.grammar_basics.buttons.link",
-            "titleStyle": "main-title"
+            "titleKey": "courses.feature.cards.grammar_basics.buttons.link"
           },
           {
             "type": "button",
@@ -32,8 +31,7 @@
             "type": "link",
             "variant": "link",
             "to": "/courses/grammar-advanced",
-            "titleKey": "courses.feature.cards.grammar_advanced.buttons.link",
-            "titleStyle": "main-title"
+            "titleKey": "courses.feature.cards.grammar_advanced.buttons.link"
           },
           {
             "type": "button",
@@ -52,8 +50,7 @@
             "type": "link",
             "variant": "link",
             "to": "/courses/grammar-advanced",
-            "titleKey": "courses.feature.cards.ielts_basics.buttons.link",
-            "titleStyle": "main-title"
+            "titleKey": "courses.feature.cards.ielts_basics.buttons.link"
           },
           {
             "type": "button",
@@ -72,8 +69,7 @@
             "type": "link",
             "variant": "link",
             "to": "/courses/ielts-advanced",
-            "titleKey": "courses.feature.cards.ielts_advanced.buttons.link",
-            "titleStyle": "main-title"
+            "titleKey": "courses.feature.cards.ielts_advanced.buttons.link"
           },
           {
             "type": "button",

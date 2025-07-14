@@ -1,8 +1,16 @@
 import { Button, Title } from '@components';
 import { Banner } from '../Banner';
 
-const CoursesBanner = ({button, features, layout, text, title, titleSize, variant }) => {
-//   const {  } = banner;
+const CoursesBanner = ({
+  button,
+  features,
+  layout,
+  text,
+  title,
+  titleSize,
+  variant,
+}) => {
+  //   const {  } = banner;
   return (
     <Banner layout={layout} variant={variant}>
       <div className="h-full">
@@ -21,8 +29,10 @@ const CoursesBanner = ({button, features, layout, text, title, titleSize, varian
         </div>
       </div>
       <div>
-        <Title variant="banner">{title}</Title>
-        <p className="text-xl mb-6">{text}</p>
+        <Title preset="hero" color="light">
+          {title}
+        </Title>
+        <p className="text-responsive-base mb-6 text-center">{text}</p>
         <Button.Base
           size="xl"
           type={button.type}

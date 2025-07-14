@@ -9,7 +9,7 @@ export const DesktopMenu = ({ options }) => {
   return (
     <ul className={styles.desktopMenu} onClick={() => setOpenIndex(null)}>
       {options.map((option, i) => {
-        const { label, submenu, titleKey, titleStyle, url } = option;
+        const { label, submenu, titleKey, url } = option;
         return (
           <ListItem
             key={i}
@@ -22,7 +22,7 @@ export const DesktopMenu = ({ options }) => {
                 `${styles.navLink} ${isActive ? 'active-link' : ''}`
               }
               to={url}
-              state={{ titleKey: titleKey, titleStyle: titleStyle }}
+              state={{ titleKey: titleKey }}
             >
               {label}
             </NavLink>

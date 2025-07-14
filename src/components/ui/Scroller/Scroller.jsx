@@ -1,4 +1,4 @@
-import { SlideArrows, Indicators, Title } from '@components';
+import { SlideArrows, Indicators } from '@components';
 import { useScroller } from '@hooks';
 import { useViewportContext } from '@contexts';
 

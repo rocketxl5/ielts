@@ -24,5 +24,4 @@ export { Scroller } from './Scroller/Scroller';
 export { SlideArrows } from './SlideArrows';
 export { Slide } from './Slide';
 export { SlideCard } from './SlideCard';
-export { Title } from './Title';
-export { Title as NewTitle } from './Title/Title'
+export { Title } from './Title/Title'
