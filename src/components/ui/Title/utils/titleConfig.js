@@ -151,7 +151,7 @@ export const titlePresets = {
 
 
 export const getTitleClasses = ({
-  preset = '',
+  variant = '',
   as,
   align,
   color,
@@ -164,7 +164,7 @@ export const getTitleClasses = ({
   isBase = false,
   className = '',
 }) => {
-  const presetStyles = titlePresets[preset] || {};
+  const presetStyles = titlePresets[variant] || {};
 
   const settings = {
     size: size ?? presetStyles.size,

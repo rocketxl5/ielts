@@ -14,7 +14,7 @@ const Privacy = () => {
             const { enumeration = null, paragraph, title } = clause;
             return (
               <div key={i} className="flex flex-col gap-4">
-                <Title preset="section" align="center">
+                <Title variant="section" align="center">
                   {title}
                 </Title>
                 <div className="px-4 sm:px-8">

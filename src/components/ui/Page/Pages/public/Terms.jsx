@@ -16,7 +16,7 @@ const Terms = () => {
             // console.log(paragraph);
             return (
               <div key={i} className="flex flex-col gap-4">
-                <Title preset="section" align="center" margin="none">
+                <Title variant="section" align="center" margin="none">
                   {title}
                 </Title>
                 <div>
@@ -30,7 +30,7 @@ const Terms = () => {
                       // console.log(article);
                       return (
                         <article key={j} className="mb-8 px-4 sm:px-8">
-                          <Title preset="article" underline="medium">
+                          <Title variant="article" underline="medium">
                             {title}
                           </Title>
                           <div>
@@ -44,7 +44,7 @@ const Terms = () => {
                               const { paragraph, enumeration, title } = section;
                               return (
                                 <section key={k} className="px-4 sm:px-8">
-                                  <Title preset="paragraph">{title}</Title>
+                                  <Title variant="paragraph">{title}</Title>
                                   <div>
                                     <p
                                       dangerouslySetInnerHTML={{
@@ -59,7 +59,9 @@ const Terms = () => {
                                       return (
                                         <div key={l} className="px-4 sm:px-8">
                                           {title && (
-                                            <Title preset="item">{title}</Title>
+                                            <Title variant="item">
+                                              {title}
+                                            </Title>
                                           )}
                                           <div className="flex flex-col gap-2 pl-4 pb-4 text-responsive-xsm">
                                             {list.map((item, m) => {
