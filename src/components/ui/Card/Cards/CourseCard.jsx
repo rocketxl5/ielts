@@ -28,7 +28,7 @@ const CourseCard = ({ btnSize, card, cardWidth, isScrollable = false }) => {
           />
         </header>
         <div className="flex flex-col h-full my-4">
-          {/* <Title preset="card" isBase={false}>
+          {/* <Title variant="card" isBase={false}>
             {title}
           </Title> */}
           <p

@@ -25,7 +25,7 @@ const MocktestCard = ({ card, cardWidth, isScrollable = false }) => {
           />
         </header>
         <div className="flex flex-col gap-4 h-full">
-          <Title preset="card">{title}</Title>
+          <Title variant="card">{title}</Title>
           <p className="px-4 py-2 sm:text-sm text-stone-700 leading-snug">
             {text}
           </p>

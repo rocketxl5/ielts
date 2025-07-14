@@ -29,7 +29,7 @@ const CoursesBanner = ({
         </div>
       </div>
       <div>
-        <Title preset="hero" color="light">
+        <Title variant="hero" color="light">
           {title}
         </Title>
         <p className="text-responsive-base mb-6 text-center">{text}</p>

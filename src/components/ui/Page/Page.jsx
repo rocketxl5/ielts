@@ -20,7 +20,7 @@ export const Page = ({ children, hasTitle = true, layout = 'large' }) => {
   return (
     <main className={`${pageLayout[layout]} min-h-screen mx-auto my-8 px-4`}>
       {hasTitle && (
-        <Title preset="main">
+        <Title variant="main">
           {titleKey ? translate(titleKey)?.title : ''}
         </Title>
       )}

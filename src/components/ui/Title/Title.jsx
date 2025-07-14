@@ -1,7 +1,7 @@
 import { getTitleClasses, titleConfig } from './utils/titleConfig';
 
 export const Title = ({
-  preset = '',
+  variant = '',
   as,
   size,
   align,
@@ -17,7 +17,7 @@ export const Title = ({
   ...props
 }) => {
   const { className: combinedClassName, as: Tag } = getTitleClasses({
-    preset,
+    variant,
     as,
     size,
     align,
