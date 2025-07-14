@@ -16,8 +16,7 @@
           "type": "cart",
           "className": "light-icon",
           "url": "../cart",
-          "titleKey": "app.icon.public.cart",
-          "titleStyle": "main-title"
+          "titleKey": "app.icon.public.cart"
         }
       },
       "auth": {
@@ -25,15 +24,13 @@
           "type": "logout",
           "className": "light-icon",
           "url": "../logout",
-          "titleKey": "app.icon.auth.logout",
-          "titleStyle": "main-title"
+          "titleKey": "app.icon.auth.logout"
         },
         "profile": {
           "type": "profile",
           "className": "light-icon",
           "url": "../profile",
-          "titleKey": "app.icon.auth.profile",
-          "titleStyle": "main-title"
+          "titleKey": "app.icon.auth.profile"
         }
       }
     }

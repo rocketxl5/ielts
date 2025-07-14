@@ -16,7 +16,7 @@ const Terms = () => {
             // console.log(paragraph);
             return (
               <div key={i} className="flex flex-col gap-4">
-                <Title as="h2" className="title-lg__center--dark">
+                <Title preset="section" align="center" margin="none">
                   {title}
                 </Title>
                 <div>
@@ -29,11 +29,8 @@ const Terms = () => {
                       const { paragraph, sections, title } = article;
                       // console.log(article);
                       return (
-                        <article key={j} className="mb-8">
-                          <Title
-                            as="h3"
-                            className="2xsm:title-sm__bold--dark title-md__left--dark"
-                          >
+                        <article key={j} className="mb-8 px-4 sm:px-8">
+                          <Title preset="article" underline="medium">
                             {title}
                           </Title>
                           <div>
@@ -46,13 +43,8 @@ const Terms = () => {
                               // console.log(section);
                               const { paragraph, enumeration, title } = section;
                               return (
-                                <section key={k} className="pl-2">
-                                  <Title
-                                    as="h4"
-                                    className="title-sm__semi--dark"
-                                  >
-                                    {title}
-                                  </Title>
+                                <section key={k} className="px-4 sm:px-8">
+                                  <Title preset="paragraph">{title}</Title>
                                   <div>
                                     <p
                                       dangerouslySetInnerHTML={{
@@ -65,14 +57,9 @@ const Terms = () => {
                                       const { list, paragraph, title } = item;
                                       // console.log(paragraph);
                                       return (
-                                        <div key={l} className="2xsm:pl-1 pl-6">
+                                        <div key={l} className="px-4 sm:px-8">
                                           {title && (
-                                            <Title
-                                              as="h5"
-                                              className="title-sm__bold--dark"
-                                            >
-                                              {title}
-                                            </Title>
+                                            <Title preset="item">{title}</Title>
                                           )}
                                           <div className="flex flex-col gap-2 pl-4 pb-4 text-responsive-xsm">
                                             {list.map((item, m) => {
@@ -110,4 +97,4 @@ const Terms = () => {
   );
 };
 
-export default Terms
+export default Terms;

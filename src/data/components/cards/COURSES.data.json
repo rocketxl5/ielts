@@ -12,8 +12,7 @@
             "type": "link",
             "variant": "link",
             "to": "/courses/grammar-basics",
-            "titleKey": "courses.cards.cards.grammar_basics.buttons.link",
-            "titleStyle": "main-title"
+            "titleKey": "courses.cards.cards.grammar_basics.buttons.link"
           },
           {
             "type": "button",
@@ -32,8 +31,7 @@
             "type": "link",
             "variant": "link",
             "to": "/courses/grammar-advanced",
-            "titleKey": "courses.cards.cards.grammar_advanced.buttons.link",
-            "titleStyle": "main-title"
+            "titleKey": "courses.cards.cards.grammar_advanced.buttons.link"
           },
           {
             "type": "button",
@@ -52,8 +50,7 @@
             "type": "link",
             "variant": "link",
             "to": "/courses/grammar-advanced",
-            "titleKey": "courses.cards.cards.ielts_basics.buttons.link",
-            "titleStyle": "main-title"
+            "titleKey": "courses.cards.cards.ielts_basics.buttons.link"
           },
           {
             "type": "button",
@@ -72,8 +69,7 @@
             "type": "link",
             "variant": "link",
             "to": "/courses/ielts-advanced",
-            "titleKey": "courses.cards.cards.ielts_advanced.buttons.link",
-            "titleStyle": "main-title"
+            "titleKey": "courses.cards.cards.ielts_advanced.buttons.link"
           },
           {
             "type": "button",
@@ -92,8 +88,7 @@
             "type": "link",
             "variant": "link",
             "to": "/courses/ielts-scored-speaking",
-            "titleKey": "courses.cards.cards.ielts_scored_speaking.buttons.link",
-            "titleStyle": "main-title"
+            "titleKey": "courses.cards.cards.ielts_scored_speaking.buttons.link"
           },
           {
             "type": "button",
@@ -112,8 +107,7 @@
             "type": "link",
             "variant": "link",
             "to": "/courses/ielts-scored-essay",
-            "titleKey": "courses.cards.cards.ielts_scored_essay.buttons.link",
-            "titleStyle": "main-title"
+            "titleKey": "courses.cards.cards.ielts_scored_essay.buttons.link"
           },
           {
             "type": "button",

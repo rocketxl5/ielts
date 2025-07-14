@@ -7,7 +7,7 @@ const Social = ({ children, title }) => {
 
   return (
     <section>
-      <Title as="h3" className="title-md__left--light">
+      <Title preset="section" color="light" underline="light" margin="xl">
         {title}
       </Title>
       <ul className="flex gap-8 pl-2 mb-4">
@@ -15,14 +15,14 @@ const Social = ({ children, title }) => {
           const { key, href, text, type } = icon;
           return (
             <a
-              className="w-8 h-8"
+              className="w-8 sm:w-12"
               key={key}
               href={href}
               aria-label={text}
               target="_blank"
               rel="noreferrer"
             >
-              <Icon.React type={type} variant={'light'} size={'xl'} />
+              <Icon.React type={type} variant={'light'} size={'xxl'} />
             </a>
           );
         })}

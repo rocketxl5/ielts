@@ -13,14 +13,14 @@ export const MobileMenu = ({ options }) => {
       }`}
     >
       {options.map((option, i) => {
-        const { label, submenu, titleKey, titleStyle, url } = option;
+        const { label, submenu, titleKey, url } = option;
         return (
           <ListItem key={i}>
             <div className="flex items-center justify-between w-full">
               <NavLink
                 className={styles.navLink}
                 to={url}
-                state={{ titleKey: titleKey, titleStyle: titleStyle }}
+                state={{ titleKey: titleKey }}
               >
                 <span className="text-xl font-semibold text-slate-900">
                   {label}

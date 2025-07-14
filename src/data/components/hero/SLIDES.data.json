@@ -10,8 +10,7 @@
           "variant": "cta",
           "className": "btn-base",
           "to": "./mocktests/free-trial",
-          "titleKey": "hero.slide.trial.card.button",
-          "titleStyle": "main-title"
+          "titleKey": "hero.slide.trial.card.button"
         }
       },
       "image": {
@@ -51,8 +50,7 @@
           "variant": "link",
           "className": "btn-base",
           "to": "./courses",
-          "titleKey": "hero.slide.courses.card.button",
-          "titleStyle": "main-title"
+          "titleKey": "hero.slide.courses.card.button"
         }
       },
       "image": {

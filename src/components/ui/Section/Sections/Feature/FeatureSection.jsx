@@ -8,7 +8,7 @@ const featureVariant = {
 const FeatureSection = ({ children, title, variant = base }) => {
   return (
     <section className={`${featureVariant[variant]}`}>
-      <Title as="h2" className="title-lg__center--dark my-8">
+      <Title preset="section" align="center">
         {title}
       </Title>
       {children}

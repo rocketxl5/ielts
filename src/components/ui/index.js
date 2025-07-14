@@ -1,5 +1,5 @@
 export { Anchor } from './Anchor';
-export { Banner } from './Banner';
+export { Banner } from './Banner/';
 export { BlurImage } from './Image/BlurImage';
 export { Bullet } from './Bullet';
 export { Button } from './Button';
@@ -24,4 +24,4 @@ export { Scroller } from './Scroller/Scroller';
 export { SlideArrows } from './SlideArrows';
 export { Slide } from './Slide';
 export { SlideCard } from './SlideCard';
-export { Title } from './Title';
+export { Title } from './Title/Title'

@@ -27,10 +27,10 @@ const CourseCard = ({ btnSize, card, cardWidth, isScrollable = false }) => {
             {...image}
           />
         </header>
-        <div className="flex flex-col h-full mb-4">
-          <Title as="h3" className="card-title mb-2">
+        <div className="flex flex-col h-full my-4">
+          {/* <Title preset="card" isBase={false}>
             {title}
-          </Title>
+          </Title> */}
           <p
             dangerouslySetInnerHTML={{
               __html: text,

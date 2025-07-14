@@ -3,7 +3,7 @@ import { Anchor, Title } from '@components';
 const Contact = ({ children, title, anchor }) => {
   return (
     <section>
-      <Title as="h3" className="title-md__left--light">
+      <Title preset="section" color="light" underline="light" margin="lg">
         {title}
       </Title>
       <div className="px-2">

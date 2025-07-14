@@ -14,13 +14,13 @@ const pageLayout = {
 
 export const Page = ({ children, hasTitle = true, layout = 'large' }) => {
   const location = useLocation();
-  const { titleKey, titleStyle } = location.state || {};
+  const { titleKey } = location.state || {};
   const { translate } = useTranslationContext();
 
   return (
     <main className={`${pageLayout[layout]} min-h-screen mx-auto my-8 px-4`}>
       {hasTitle && (
-        <Title as="h1" className={titleStyle}>
+        <Title preset="main">
           {titleKey ? translate(titleKey)?.title : ''}
         </Title>
       )}

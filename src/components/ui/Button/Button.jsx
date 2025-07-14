@@ -20,10 +20,9 @@ export const Button = forwardRef(
     const classes = getBtnClasses({ flex, variant, size, wide, className });
 
     if (type === 'link') {
-      const { titleKey, titleStyle, ...rest } = props;
+      const { titleKey, ...rest } = props;
       const state = {
         titleKey,
-        titleStyle,
       };
 
       return (

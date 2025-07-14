@@ -1,4 +1,4 @@
-import { Section, Grid } from '@components';
+import { Grid } from '@components';
 import { Page } from '@pages';
 import { useTeacherProfile } from '@hooks';
 
@@ -6,7 +6,7 @@ const TeacherPage = () => {
   const profile = useTeacherProfile();
   const { image, about, rates, link, buttons } = profile;
   const { name, bio, country } = about;
-  
+
   return (
     <Page hastitle={false}>
       <Grid.Grid3>
@@ -71,4 +71,4 @@ const TeacherPage = () => {
   );
 };
 
-export default TeacherPage
+export default TeacherPage;

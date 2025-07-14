@@ -3,55 +3,46 @@
     "section": [
       {
         "type": "legal",
-        "titleStyle": "main-title",
         "links": [
           {
             "type": "contact",
             "url": "../contact",
-            "titleKey": "footer.section.legal.links.contact",
-            "titleStyle": "main-title"
+            "titleKey": "footer.section.legal.links.contact"
           },
           {
             "type": "about",
             "url": "../about",
-            "titleKey": "footer.section.legal.links.about",
-            "titleStyle": "main-title"
+            "titleKey": "footer.section.legal.links.about"
           },
           {
             "type": "faq",
             "url": "../faq",
-            "titleKey": "footer.section.legal.links.faq",
-            "titleStyle": "main-title"
+            "titleKey": "footer.section.legal.links.faq"
           },
           {
             "type": "terms",
             "url": "../terms",
-            "titleKey": "footer.section.legal.links.terms",
-            "titleStyle": "main-title"
+            "titleKey": "footer.section.legal.links.terms"
           },
           {
             "type": "privacy",
             "url": "../privacy",
-            "titleKey": "footer.section.legal.links.privacy",
-            "titleStyle": "main-title"
+            "titleKey": "footer.section.legal.links.privacy"
           },
           {
             "type": "careers",
             "url": "../careers",
-            "titleKey": "footer.section.legal.links.careers",
-            "titleStyle": "main-title"
+            "titleKey": "footer.section.legal.links.careers"
           },
           {
             "type": "sitemap",
             "url": "../sitemap",
-            "titleKey": "footer.section.legal.links.sitemap",
-            "titleStyle": "main-title"
+            "titleKey": "footer.section.legal.links.sitemap"
           }
         ]
       },
       {
         "type": "contact",
-        "titleStyle": "main-title",
         "anchor": {
           "className": "inline-block px-4 w-full text-center bg-slate-100 text-stone-800 rounded-xl py-2 font-bold shadow-sm hover:bg-slate-200 transition",
           "href": "info@ielts7.online"
@@ -59,22 +50,18 @@
       },
       {
         "type": "social",
-        "titleStyle": "main-title",
         "icons": [
           {
             "type": "facebook",
-            "titleKey": "social.icon.facebook",
-            "titleStyle": "main-title"
+            "titleKey": "social.icon.facebook"
           },
           {
             "type": "instagram",
-            "titleKey": "social.icon.instagram",
-            "titleStyle": "main-title"
+            "titleKey": "social.icon.instagram"
           },
           {
             "type": "youtube",
-            "titleKey": "social.icon.youtube",
-            "titleStyle": "main-title"
+            "titleKey": "social.icon.youtube"
           }
         ]
       }
